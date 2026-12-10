@@ -1,0 +1,25 @@
+{
+  "name": "ShatterLib | OctoLib",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "RH2KUdKJ",
+      "slug": "shatterbyte-lib",
+      "versionId": "V7etoqpZ",
+      "versionNumber": "0.7.0-beta.1+26.2",
+      "filename": "shatterlib-fabric-0.7.0-beta.1+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/V7etoqpZ/shatterlib-fabric-0.7.0-beta.1%2B26.2.jar",
+      "sha1": "44d6bd841b238595bedc255ce3a8cdbe97c98650",
+      "sha512": "2e896d49133a841cfcf6950cc51bac5d3c8bf928007c2d412d554bb8afde691781046925d5792e702073714e16ce288e147e926c67a9dbd5967d659d74159386",
+      "fileSize": 416197
+    }
+  },
+  "dependents": [
+    "bQh7xzFq"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

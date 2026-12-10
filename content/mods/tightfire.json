@@ -1,0 +1,23 @@
+{
+  "name": "Tightfire",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jExZM2Rj",
+      "slug": "tightfire",
+      "versionId": "zVkPirP8",
+      "versionNumber": "1.0-SNAPSHOT",
+      "filename": "tightfire-26.2-1.0-SNAPSHOT.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jExZM2Rj/versions/zVkPirP8/tightfire-26.2-1.0-SNAPSHOT.jar",
+      "sha1": "ee1eec02b1f8da6ac59c4bd04b6f4184b26c7332",
+      "sha512": "7c254ac667ee0d0d5bd75a2f621205f25c3f11c0969cd79d9a404242ec4e9ece91fb579f886df4a40bd5e9a1b070e9453760548d6938d944c3feb7e53c748023",
+      "fileSize": 9945
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

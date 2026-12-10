@@ -62,7 +62,7 @@
     },
     {
       "path": "content/mods/collective.json",
-      "sha1": "7b284f2ad8e7da87756afc48cef02ce38b99e5e9"
+      "sha1": "1ff1b6797556afbb70bb829a1fb7b8c743b1ee50"
     },
     {
       "path": "content/mods/combustible-depths.json",
@@ -71,6 +71,10 @@
     {
       "path": "content/mods/comforts.json",
       "sha1": "4582a6215b40fa500bbbdc3a21bd56a0d6198c72"
+    },
+    {
+      "path": "content/mods/consumableoptimizer.json",
+      "sha1": "213a92631c383742f25f0a4a316e6cd8d7219493"
     },
     {
       "path": "content/mods/continents.json",
@@ -154,11 +158,11 @@
     },
     {
       "path": "content/mods/fabric-api.json",
-      "sha1": "c8933c5ca04cd117affaa31a6793d4f318de5c0f"
+      "sha1": "c031697b90df9328d6bd60dcc871d8b8b6adace8"
     },
     {
       "path": "content/mods/fabric-language-kotlin.json",
-      "sha1": "cb8a6e52b5ba958b586eab21c89ae2b770d3d79e"
+      "sha1": "4b2fbacb9dfc35a86435e173c6a15a232b5880f5"
     },
     {
       "path": "content/mods/farmtweaks.json",
@@ -169,16 +173,8 @@
       "sha1": "2c61b4b21f2f177136caa7c3079142ba47242540"
     },
     {
-      "path": "content/mods/first-person-model.json",
-      "sha1": "ed2b1749bda2ad0525d0c73bb4fc9347daaa201a"
-    },
-    {
-      "path": "content/mods/fish-n-ships.json",
-      "sha1": "d8f8b9777c5626b8c398f1585596b96ad20db51a"
-    },
-    {
       "path": "content/mods/forge-config-api-port.json",
-      "sha1": "0be2ff18b9a1bf7ea08379690278ca5faad63965"
+      "sha1": "c387c846a1c967d618240c3f160ea16d8e50c672"
     },
     {
       "path": "content/mods/forgiving-void.json",
@@ -198,7 +194,7 @@
     },
     {
       "path": "content/mods/geckolib.json",
-      "sha1": "fc873546046c1a4fbc46b8c57c58966c57698f0a"
+      "sha1": "d3c911c381d36b3463ca59b79161c84114ce1915"
     },
     {
       "path": "content/mods/ghast-pedal-continued.json",
@@ -222,7 +218,7 @@
     },
     {
       "path": "content/mods/hybrid-api.json",
-      "sha1": "059bb7669e86d9be28eae6e62097290211805532"
+      "sha1": "2fc00f9146bd94d2ffb1501dcce56bca24595a46"
     },
     {
       "path": "content/mods/immersive-horse-riding.json",
@@ -306,7 +302,11 @@
     },
     {
       "path": "content/mods/not-enough-animations.json",
-      "sha1": "1b100a69b38d399bc3abbe9df9e51880dda4859f"
+      "sha1": "77a120e1f19102d666e708300a77c37abef8c31a"
+    },
+    {
+      "path": "content/mods/notenoughrecipebook.json",
+      "sha1": "62291327c8a74b5562502c731e0c834bbb29beb8"
     },
     {
       "path": "content/mods/offgrid.json",
@@ -338,7 +338,7 @@
     },
     {
       "path": "content/mods/puzzles-lib.json",
-      "sha1": "84966a74f9acce04a8bf65943e49564aa56656db"
+      "sha1": "0595a6303df61cbcf2c8f5867ef0a9dc334dd4ff"
     },
     {
       "path": "content/mods/reach-behind.json",
@@ -383,6 +383,10 @@
     {
       "path": "content/mods/shadow-drop.json",
       "sha1": "cb2e6c6e3d618aa1f92373e1ee64b36f73ccc8e4"
+    },
+    {
+      "path": "content/mods/shatterbyte-lib.json",
+      "sha1": "94a76be7b856b0cf99def8a516b0ec505142bd6d"
     },
     {
       "path": "content/mods/sheep-variety.json",
@@ -449,6 +453,10 @@
       "sha1": "1a9e337af9a8dcb6aef380e147a37cb41e1d3665"
     },
     {
+      "path": "content/mods/tightfire.json",
+      "sha1": "075a8f05f8ddb1bb8e84f3122bf10a725d8f3e29"
+    },
+    {
       "path": "content/mods/tnt-breaks-bedrock.json",
       "sha1": "86b5f89ee9e916433c6d11217c836622392edc87"
     },
@@ -465,16 +473,16 @@
       "sha1": "e56b0863fee50d6fb666dc6637e733f64de77e4a"
     },
     {
-      "path": "content/mods/visual-workbench.json",
-      "sha1": "3994267f2c42e29e0effe9bd73977d61facbf4bf"
-    },
-    {
       "path": "content/mods/walksylib.json",
-      "sha1": "1a5925d9d54bd20abd2827fb0d0beb238d7c6b71"
+      "sha1": "92c9f869ee69f460ee64b627c4ff4c88d3ca5965"
     },
     {
       "path": "content/mods/waxedicons.json",
       "sha1": "97bd594d4dd5b99bbb42c5d0c6f187e2f5bdac67"
+    },
+    {
+      "path": "content/mods/weaker-spiderwebs.json",
+      "sha1": "392ade8448cf557fa5c4133e0303766341df1b2b"
     },
     {
       "path": "content/mods/wilder-flowers.json",
@@ -666,15 +674,15 @@
     },
     {
       "path": "overrides/config/enhancedcelestials2core/translations-cache/en_us.json",
-      "sha1": "47baa473bfe84d11701ae30de1131bed3a76fa95"
+      "sha1": "ec1bffcb569139711c9664813c11877283857ab2"
     },
     {
       "path": "overrides/config/enhancedcelestials2defaultlunarevents/translations-cache/en_us.json",
-      "sha1": "7c700fd1914386078d7a5dc8a02c7465d6240bb1"
+      "sha1": "2431c9cd8f8d1ce4437c01cf6cc9d9a10d1aab24"
     },
     {
       "path": "overrides/config/enhancedcelestials2shaders/translations-cache/en_us.json",
-      "sha1": "c1b99489b39511e1b4fd61650fa3cfbf6a56a387"
+      "sha1": "2a7402dd7e8db116342e3a327031abc2cdb9e4c6"
     },
     {
       "path": "overrides/config/farmersdelight-client.json",
@@ -766,7 +774,7 @@
     },
     {
       "path": "overrides/config/invmove/unrecognized.json",
-      "sha1": "56638c35e557fc81b29affe8739e1990ccd36444"
+      "sha1": "f313441f7e9b19e7c094f4b75f69836701ddc646"
     },
     {
       "path": "overrides/config/invmove/vanilla.json",
@@ -778,7 +786,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "82493b07afe665378805c381e1eafab97b1263b7"
+      "sha1": "819fa4ee1477c0c6f8a7098435947a2ababa8693"
     },
     {
       "path": "overrides/config/lithostitched.json",
@@ -934,7 +942,7 @@
     },
     {
       "path": "overrides/config/scalablelux.properties",
-      "sha1": "3fb8c0d8d518a400f8ab7e80a0b8e75dc07e9a2e"
+      "sha1": "2c968f7e09847209bc571f6c19017ca11f00233c"
     },
     {
       "path": "overrides/config/scholar-client.toml",
@@ -1094,7 +1102,7 @@
     },
     {
       "path": "overrides/essential/cache/uuid-skin-map.bin",
-      "sha1": "aaa7e4d46dcf6aba95f747a0896f086e06888350"
+      "sha1": "4a1bdbbc0cfae3542efa3f5ff71d3b042ede362d"
     },
     {
       "path": "overrides/essential/config.toml",
@@ -7877,6 +7885,10 @@
       "sha1": "698fee2404a11ac59942606b9369b54d9e3b4f0f"
     },
     {
+      "path": "overrides/essential/cosmetic-cache/b/c/f9594e4087fe2bcd37d355051527e1ef462694d29b30a4191e4f674e389b6b",
+      "sha1": "db3cf4e2974987428e5b597c913856f07faec3f3"
+    },
+    {
       "path": "overrides/essential/cosmetic-cache/b/d/13068be8d78171a17a614722524f5382a2fd8753335af659dd5177269014e8",
       "sha1": "0f3fae9c56b09c5c135dfa92d5021b22ee62065b"
     },
@@ -10642,7 +10654,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "ad89b5240d0d92c6430ffc565b5680e800da4e1c"
+      "sha1": "5f2ff18753dfef69c720df5b46d4f436151f39bc"
     },
     {
       "path": "overrides/servers.dat",

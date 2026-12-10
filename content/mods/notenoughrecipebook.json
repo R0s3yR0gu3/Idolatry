@@ -1,0 +1,23 @@
+{
+  "name": "Not Enough Recipe Book [NERB]",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "bQh7xzFq",
+      "slug": "notenoughrecipebook",
+      "versionId": "vzHsnu7X",
+      "versionNumber": "0.6.2+26.2",
+      "filename": "nerb-fabric-0.6.2+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/bQh7xzFq/versions/vzHsnu7X/nerb-fabric-0.6.2%2B26.2.jar",
+      "sha1": "0189d4e88875f7bef75beee85218d8ed4e947756",
+      "sha512": "500c13bd4bd2be65c1bf17a261eebdfb6ce6cbf651e606ef2165f8ffd46c17633f9ae78b3fb4b1c8a58f3fb5e7b828b22c2a7201d4e96e031082d09174677c2a",
+      "fileSize": 41009
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

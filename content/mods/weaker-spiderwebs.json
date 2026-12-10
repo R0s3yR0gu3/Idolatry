@@ -1,0 +1,23 @@
+{
+  "name": "Weaker Spiderwebs",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "7L1HalIW",
+      "slug": "weaker-spiderwebs",
+      "versionId": "Tq7jhUlp",
+      "versionNumber": "26.2.0-4.0-fabric+forge+neo",
+      "filename": "weakerspiderwebs-26.2.0-4.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7L1HalIW/versions/Tq7jhUlp/weakerspiderwebs-26.2.0-4.0.jar",
+      "sha1": "3c1c263e0998647b6c0ae8a620abd0170ff5710b",
+      "sha512": "682143ff2830ed1eb10157c852757460180890ec56c956f90383a0784ceacb6335c901893c4f84af669a621e7725aa1e7d3834ec499484f618b718a74f1b7401",
+      "fileSize": 44515
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

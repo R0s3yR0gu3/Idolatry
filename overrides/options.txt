@@ -189,7 +189,6 @@ key_figura.config.popup_button:key.keyboard.r
 key_figura.config.reload_button:key.keyboard.unknown
 key_figura.config.panic_button:key.keyboard.unknown
 key_figura.config.wardrobe_button:key.keyboard.unknown
-key_key.firstperson.toggle:key.keyboard.f6
 key_keybind.invmove.toggleMove:key.keyboard.unknown
 key_key.modmenu.open_menu:key.keyboard.unknown
 key_key.origins.primary_active:key.keyboard.g

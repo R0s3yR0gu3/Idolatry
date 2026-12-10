@@ -1,0 +1,23 @@
+{
+  "name": "Consumable Optimizer",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4alTd2ag",
+      "slug": "consumableoptimizer",
+      "versionId": "zonEBaFl",
+      "versionNumber": "2.2.3+26.2",
+      "filename": "ConsumableOptimizer-2.2.3+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4alTd2ag/versions/zonEBaFl/ConsumableOptimizer-2.2.3%2B26.2.jar",
+      "sha1": "1734d55ccd678dca5a9b7628fc8a2208124e42a4",
+      "sha512": "af17265affeb37d7a9c58a0355492e25468b4daeb4d5f43b9724c5a7cdeb6d52eff1e5965ab8c093911359fcdf0f7b6f8bf5dd537a9b5fec35e02f7a4d6c6f2f",
+      "fileSize": 142884
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

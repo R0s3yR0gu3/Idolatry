@@ -1,6 +1,6 @@
 # NEW server
 
-**Minecraft 26.2 · Fabric 0.20.1**, 123 mods, 7 resource packs
+**Minecraft 26.2 · Fabric 0.20.1**, 125 mods, 7 resource packs
 
 ## Contents
 
@@ -24,6 +24,7 @@
 - [Combustible Depths](https://modrinth.com/project/combustible-depths) `v1c-26.2`
 - [Comforts](https://modrinth.com/project/comforts) `16.0.0+26.2`
 - [Comforts Modernized](https://modrinth.com/project/comforts-modernized) `1.1`
+- [Consumable Optimizer](https://modrinth.com/project/consumableoptimizer) `2.2.3+26.2`
 - [Continents](https://modrinth.com/project/continents) `1.1.14`
 - [Cosy Critters & Creepy Crawlies](https://modrinth.com/project/cosy-critters) `v0.3.3+26.2-fabric`
 - [CPVP Begone](https://modrinth.com/project/cpvp-begone) `1.0+mod`
@@ -53,8 +54,6 @@
 - [FarmTweaks](https://modrinth.com/project/farmtweaks) `2.3b-26.1`
 - [Fast Noise](https://modrinth.com/project/zfastnoise) `1.1.1+26.2`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `9.0.0-fabric`
-- [First-person Model](https://modrinth.com/project/first-person-model) `2.7.3`
-- [Fish 'N' Ships](https://modrinth.com/project/fish-n-ships) `mc26.2-1.1.2-fabric`
 - [Forge Config API Port](https://modrinth.com/project/forge-config-api-port) `26.2.1`
 - [Forgiving Void](https://modrinth.com/project/forgiving-void) `26.2.0.2+fabric-26.2`
 - [From The Fog](https://modrinth.com/project/from-the-fog) `1.11.3`
@@ -89,6 +88,7 @@
 - [No Villages](https://modrinth.com/project/no-villages) `1.1.3+mod`
 - [NoFigura](https://modrinth.com/project/nofigura) `0.1.6.10+26.2`
 - [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.8`
+- [Not Enough Recipe Book [NERB]](https://modrinth.com/project/notenoughrecipebook) `0.6.2+26.2`
 - [Offgrid](https://modrinth.com/project/offgrid) `1.0.7+26.2-fabric`
 - [Omnidirectional Movement](https://modrinth.com/project/omnidirectional-movement) `1.2-OVERHAUL+26.2-fabric`
 - [Origins: Legacy](https://modrinth.com/project/origins-legacy) `1.12.20+26.2`
@@ -107,6 +107,7 @@
 - [ScalableLux](https://modrinth.com/project/scalablelux) `0.3.0-alpha.0.3+26.2`
 - [Scholar](https://modrinth.com/project/scholar) `1.2.10`
 - [Shadow Drop](https://modrinth.com/project/shadow-drop) `3.0.4+26.2-fabric`
+- [ShatterLib | OctoLib](https://modrinth.com/project/shatterbyte-lib) `0.7.0-beta.1+26.2`
 - [Sheep Variety](https://modrinth.com/project/sheep-variety) `26.2.0`
 - [Shield Banner Fix](https://modrinth.com/project/shield-banner-fix) `26.2.0.1`
 - [Shulker Box Tooltip](https://modrinth.com/project/shulkerboxtooltip) `5.4.3+26.2-fabric`
@@ -124,13 +125,14 @@
 - [TerraBlender](https://modrinth.com/project/terrablender) `26.2.0.0.2`
 - [Text Placeholder API](https://modrinth.com/project/placeholder-api) `3.1.0-beta.1+26.2`
 - [Thorny Bush Protection](https://modrinth.com/project/thorny-bush-protection) `26.2.0-1.7-fabric+forge+neo`
+- [Tightfire](https://modrinth.com/project/tightfire) `1.0-SNAPSHOT`
 - [TNT Breaks Bedrock](https://modrinth.com/project/tnt-breaks-bedrock) `26.2.0-3.7-fabric+forge+neo`
 - [TNT Logic - Realistic Explosion Physics](https://modrinth.com/project/tnt-logic-realistic-explosion-physics) `2.0.2`
 - [Trails and Trips](https://modrinth.com/project/trails-and-trips) `26.2v2-mod`
 - [Trim Patcher](https://modrinth.com/project/trim-patcher) `2.1-mc26.2-fabric`
-- [Visual Workbench](https://modrinth.com/project/visual-workbench) `26.2.1`
 - [WalksyLib](https://modrinth.com/project/walksylib) `2.0.8+26.2`
 - [WaxedIcons](https://modrinth.com/project/waxedicons) `1.2+26.2`
+- [Weaker Spiderwebs](https://modrinth.com/project/weaker-spiderwebs) `26.2.0-4.0-fabric+forge+neo`
 - [Wilder Flowers](https://modrinth.com/project/wilder-flowers) `1.3.1+26.1.2-fabric`
 - [YetAnotherConfigLib (YACL)](https://modrinth.com/project/yacl) `3.9.7+26.2-fabric`
 - [ZConfig](https://modrinth.com/project/zconfig) `1.0.0+26.x`

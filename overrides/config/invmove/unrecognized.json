@@ -7,13 +7,15 @@
     "dev.burning.commodities.client.GrinderScreen": true,
     "com.zurrtum.create.client.ponder.foundation.ui.PonderUI": true,
     "com.zurrtum.create.client.foundation.blockEntity.ValueSettingsScreen": true,
-    "com.zurrtum.create.client.content.logistics.packagePort.PackagePortScreen": true
+    "com.zurrtum.create.client.content.logistics.packagePort.PackagePortScreen": true,
+    "dev.hybridlabs.fishnships.client.gui.screen.ShipScreen": true
   },
   "hideBackground": {
     "coffee.paintingsgui.client.gui.PaintingSelectorScreen": true,
     "moriyashiine.enchancement.client.gui.screens.inventory.OverhauledEnchantmentScreen": true,
     "dev.emi.emi.screen.RecipeScreen": true,
     "dev.burning.commodities.client.GrinderScreen": true,
-    "com.zurrtum.create.client.content.logistics.packagePort.PackagePortScreen": true
+    "com.zurrtum.create.client.content.logistics.packagePort.PackagePortScreen": true,
+    "dev.hybridlabs.fishnships.client.gui.screen.ShipScreen": true
   }
 }
