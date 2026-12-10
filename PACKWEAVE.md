@@ -1,6 +1,6 @@
 # NEW server
 
-**Minecraft 26.2 · Fabric 0.20.1**, 128 mods, 7 resource packs
+**Minecraft 26.2 · Fabric 0.20.1**, 127 mods, 7 resource packs
 
 ## Contents
 
@@ -57,7 +57,6 @@
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `9.0.0-fabric`
 - [Forge Config API Port](https://modrinth.com/project/forge-config-api-port) `26.2.1`
 - [Forgiving Void](https://modrinth.com/project/forgiving-void) `26.2.0.2+fabric-26.2`
-- [From The Fog](https://modrinth.com/project/from-the-fog) `1.11.3`
 - [FrozenLib](https://modrinth.com/project/frozenlib) `3.0.3-mc26.2-fabric`
 - [Fzzy Config](https://modrinth.com/project/fzzy-config) `0.7.7+26.2`
 - [Geckolib](https://modrinth.com/project/geckolib) `5.5.8`
