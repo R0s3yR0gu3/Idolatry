@@ -88,7 +88,7 @@
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `26.2-2.31-fabric`
 - [No Villages](https://modrinth.com/project/no-villages) `1.1.3+mod`
 - [NoFigura](https://modrinth.com/project/nofigura) `0.1.6.10+26.2`
-- [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.7`
+- [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.8`
 - [Offgrid](https://modrinth.com/project/offgrid) `1.0.7+26.2-fabric`
 - [Omnidirectional Movement](https://modrinth.com/project/omnidirectional-movement) `1.2-OVERHAUL+26.2-fabric`
 - [Origins: Legacy](https://modrinth.com/project/origins-legacy) `1.12.20+26.2`
