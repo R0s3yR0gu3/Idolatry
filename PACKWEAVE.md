@@ -1,6 +1,6 @@
 # NEW server
 
-**Minecraft 26.2 · Fabric 0.20.1**, 125 mods, 7 resource packs
+**Minecraft 26.2 · Fabric 0.20.1**, 128 mods, 7 resource packs
 
 ## Contents
 
@@ -47,6 +47,7 @@
 - [Essential Mod](https://modrinth.com/project/essential) `1.5.2.1`
 - [Fabric API](https://modrinth.com/project/fabric-api) `0.161.1+26.2`
 - [Fabric Language Kotlin](https://modrinth.com/project/fabric-language-kotlin) `1.14.4+kotlin.2.5.0`
+- [FancyMenu](https://modrinth.com/project/fancymenu) `3.11.1-26.2-fabric`
 - [Farcr's Better Dirt](https://modrinth.com/project/farcrs-better-dirt) `V1.2`
 - [Farcr's Better Dirt - Modded Compat](https://modrinth.com/project/farcrs-better-dirt-modded-compat) `1.1`
 - [Farcr's Re-Crafted](https://modrinth.com/project/farcrs-re-crafted) `2.28.1`
@@ -71,10 +72,12 @@
 - [Instant Respawn Always](https://modrinth.com/project/instant-respawn-always) `1.0.4`
 - [InvMove](https://modrinth.com/project/invmove) `0.9.6+26.2-fabric`
 - [Iris Shaders](https://modrinth.com/project/iris) `1.11.4+26.2-fabric`
+- [Konkrete](https://modrinth.com/project/konkrete) `1.11.1-26.2-fabric`
 - [Lanostry's foxes](https://modrinth.com/project/lanostryfoxes) `4.2`
 - [Lithostitched](https://modrinth.com/project/lithostitched) `1.8.0-fabric-26.2`
 - [Logical Efficient Tools](https://modrinth.com/project/logical-efficient-tools) `1.0.2+mod`
 - [Mariposa](https://modrinth.com/project/mariposa) `1.3.2-26.2`
+- [Melody](https://modrinth.com/project/melody) `1.0.17-26.2-fabric`
 - [MidnightLib](https://modrinth.com/project/midnightlib) `1.10.0+26.2-fabric`
 - [Mob AI Tweaks](https://modrinth.com/project/mob-ai-tweaks) `1.11.0-beta`
 - [Mod Menu](https://modrinth.com/project/modmenu) `20.0.4`

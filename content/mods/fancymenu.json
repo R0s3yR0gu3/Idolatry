@@ -1,0 +1,23 @@
+{
+  "name": "FancyMenu",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Wq5SjeWM",
+      "slug": "fancymenu",
+      "versionId": "Z8dQsqE5",
+      "versionNumber": "3.11.1-26.2-fabric",
+      "filename": "fancymenu_fabric_3.11.1_MC_26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/Z8dQsqE5/fancymenu_fabric_3.11.1_MC_26.2.jar",
+      "sha1": "563b39d27ed90235616259ff39d011e7dfbd6d2a",
+      "sha512": "78260949315cecda099732fa1ba7359f9cef7af865b0a904cff9288c8e3d91a4e809ea9b72e98ba67ba82f9d482202fd3bb28fd16fef95bd9657f2c53a3bd42d",
+      "fileSize": 38263994
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

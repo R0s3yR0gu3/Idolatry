@@ -158,11 +158,15 @@
     },
     {
       "path": "content/mods/fabric-api.json",
-      "sha1": "c031697b90df9328d6bd60dcc871d8b8b6adace8"
+      "sha1": "acebbf178805046e8b63f6788bd6b8af6cd54f71"
     },
     {
       "path": "content/mods/fabric-language-kotlin.json",
       "sha1": "4b2fbacb9dfc35a86435e173c6a15a232b5880f5"
+    },
+    {
+      "path": "content/mods/fancymenu.json",
+      "sha1": "02a2cf7cd5a3eeeff2f6478ea9e400cc55bd7358"
     },
     {
       "path": "content/mods/farmtweaks.json",
@@ -241,6 +245,10 @@
       "sha1": "b630bac1c40e6d4ee8c4efa3f2d108ec81a6c3d0"
     },
     {
+      "path": "content/mods/konkrete.json",
+      "sha1": "0aa231014d97689acb57fe27c9e7dcee661a38ff"
+    },
+    {
       "path": "content/mods/lithostitched.json",
       "sha1": "78e54105d6223e2f16e4d96edc556b58e5340dd7"
     },
@@ -251,6 +259,10 @@
     {
       "path": "content/mods/mariposa.json",
       "sha1": "ba43be50e3c3023742519acdfe614993ce9c2124"
+    },
+    {
+      "path": "content/mods/melody.json",
+      "sha1": "0074aa7a42215c614499e949813aefe7c5c287ac"
     },
     {
       "path": "content/mods/midnightlib.json",
