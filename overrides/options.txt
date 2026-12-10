@@ -181,7 +181,7 @@ key_key.enchancement.boostInFluidHover:key.keyboard.space
 key_key.enchancement.chargeJump:key.keyboard.left.shift
 key_key.enchancement.directionBurst:key.keyboard.left.shift
 key_key.enchancement.eMeterHover:key.keyboard.space
-key_key.enchancement.rotationBurst:key.keyboard.left.control
+key_key.enchancement.rotationBurst:key.mouse.4
 key_key.enchancement.slam:key.keyboard.left.control
 key_key.enchancement.slide:key.keyboard.left.control
 key_figura.config.action_wheel_button:key.keyboard.b

@@ -589,6 +589,10 @@
       "sha1": "ef4545c14de17a9d3abedf1c6432fbc7de04373b"
     },
     {
+      "path": "overrides/config/consumableoptimizer.json",
+      "sha1": "7643b51d488606afdf908208e2c97f8d6d54270c"
+    },
+    {
       "path": "overrides/config/cosycritters.json",
       "sha1": "8ab60f6e72161c91456f164016fc1689abf82358"
     },
@@ -693,6 +697,62 @@
       "sha1": "2a7402dd7e8db116342e3a327031abc2cdb9e4c6"
     },
     {
+      "path": "overrides/config/fancymenu/custom_gui_screens.txt",
+      "sha1": "50b4602527a4e3cfea6016ec001f3b68ace1d65c"
+    },
+    {
+      "path": "overrides/config/fancymenu/customizablemenus.txt",
+      "sha1": "17448fdc6b8e32382c01b752a2b06d063e9aba96"
+    },
+    {
+      "path": "overrides/config/fancymenu/legacy_checklist.txt",
+      "sha1": "f1569161a6ad24cc61b02dece317ea16e351ff1e"
+    },
+    {
+      "path": "overrides/config/fancymenu/options.txt",
+      "sha1": "b4d2f796a8ac61d08fe96781f5543af09326e913"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/cherry_blossom.json",
+      "sha1": "9a453a566f041ddbc39e17918acdac90f6eaed38"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/cozy_campfire.json",
+      "sha1": "e7fbd4e11f3e969d20d7c713e61fa6d6cedd077e"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/dark.json",
+      "sha1": "50cf262abee1419409064d3f3cb08771eff71318"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/dark_high_contrast.json",
+      "sha1": "9583fa877b286337557aae3429f91d66682091b7"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/light.json",
+      "sha1": "5b9e9bc9d4d683584c919bcdae3b75581ae42f60"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/light_high_contrast.json",
+      "sha1": "8a290f6e1a0bdf2be972878e1c134a0c31f4a069"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/pumpkin_soup.json",
+      "sha1": "39c96a61bdeb936b151e38d0050b70abb78e3620"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/purple_void.json",
+      "sha1": "9e38ca299adfe6ab2ad331c6adb80e26ff823da8"
+    },
+    {
+      "path": "overrides/config/fancymenu/ui_themes/spooky_season.json",
+      "sha1": "9fa05d2794bdec26dee5224075c98bd7da9c1a0d"
+    },
+    {
+      "path": "overrides/config/fancymenu/user_variables.db",
+      "sha1": "b41f9d7688944b0d96eaa089a5a5bb74af28d258"
+    },
+    {
       "path": "overrides/config/farmersdelight-client.json",
       "sha1": "81a433049ebea128d4362d25321621c7572ac6d5"
     },
@@ -794,7 +854,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "819fa4ee1477c0c6f8a7098435947a2ababa8693"
+      "sha1": "fe309c16df7da639c293194409e1cbcb9fd5b95f"
     },
     {
       "path": "overrides/config/lithostitched.json",
@@ -867,6 +927,14 @@
     {
       "path": "overrides/config/natures_spirit.toml",
       "sha1": "69d2bed202e41a1fd1b159d105d77bcc09afdaec"
+    },
+    {
+      "path": "overrides/config/nerb-client.json5",
+      "sha1": "a5fb8a8473ae548e21262b51a0627209a9ee9185"
+    },
+    {
+      "path": "overrides/config/nerb-server.json5",
+      "sha1": "dacaa4b5554b9e9d63373e2ce9722e91917f8c69"
     },
     {
       "path": "overrides/config/notenoughanimations.json",
@@ -950,7 +1018,7 @@
     },
     {
       "path": "overrides/config/scalablelux.properties",
-      "sha1": "2c968f7e09847209bc571f6c19017ca11f00233c"
+      "sha1": "cc635944faf8b49e2877e20c4d4c5c932d1a52b2"
     },
     {
       "path": "overrides/config/scholar-client.toml",
@@ -975,6 +1043,10 @@
     {
       "path": "overrides/config/serilum/thornybushprotection.json",
       "sha1": "f2d6a818fd7f0a9d2bc5f2c3515f473e9c6da51c"
+    },
+    {
+      "path": "overrides/config/serilum/weakerspiderwebs.json",
+      "sha1": "412c41d58dd459b4b3f825cc15cb3c882020826c"
     },
     {
       "path": "overrides/config/shadowdrop.json",
@@ -10662,7 +10734,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "5f2ff18753dfef69c720df5b46d4f436151f39bc"
+      "sha1": "99ae250c9d673c93c5d9c24f6a805abefe34e00b"
     },
     {
       "path": "overrides/servers.dat",
