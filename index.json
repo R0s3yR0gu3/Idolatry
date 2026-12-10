@@ -346,11 +346,11 @@
     },
     {
       "path": "content/mods/reliable-recipes.json",
-      "sha1": "deaa3f260c54f70d82112457610539172c751928"
+      "sha1": "7c378c7ed413fe6cb9dcc749d1258b4ecde9ac2b"
     },
     {
       "path": "content/mods/reliable-remover.json",
-      "sha1": "1b06c2789fd85ad3e64bc350c602ef200c6da394"
+      "sha1": "275004a07e35b39b399ffc700fae01141236bc34"
     },
     {
       "path": "content/mods/respawning-animals.json",

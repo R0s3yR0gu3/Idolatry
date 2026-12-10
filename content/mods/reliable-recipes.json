@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "Hl4ARA1z",
       "slug": "reliable-recipes",
-      "versionId": "fgyM7URr",
-      "versionNumber": "3.9.0+26.2-fabric",
-      "filename": "reliable_recipes-3.9.0+26.2-fabric.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/Hl4ARA1z/versions/fgyM7URr/reliable_recipes-3.9.0%2B26.2-fabric.jar",
-      "sha1": "c9e478263cbb27af37871149831f460b5f15ecf0",
-      "sha512": "a5a340cfb9b072c6082b4b8b64f006994a6dcca1116440c28a20a8ce5aa8396b0e875e6b46bc7492a8bf3085fe5c76ec9c1f13648b68ccf8dd4de14259c9e127",
-      "fileSize": 211982
+      "versionId": "2f0uAOIv",
+      "versionNumber": "3.9.1+26.2-fabric",
+      "filename": "reliable_recipes-3.9.1+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Hl4ARA1z/versions/2f0uAOIv/reliable_recipes-3.9.1%2B26.2-fabric.jar",
+      "sha1": "270cad6146a4d4c9a328df86b6a5bb35312a488a",
+      "sha512": "5a140b11907b34b4f375cd1cb1005b037e5751153143e3c3406448c17c182b8669b11ceedcb89c5343681c222093a99e0dd6d23f940977a1868dc16c4b31b62d",
+      "fileSize": 212456
     }
   },
   "dependents": [

@@ -97,8 +97,8 @@
 - [Portfolio](https://modrinth.com/project/portfolio) `1.6.0-fabric`
 - [Puzzles Lib](https://modrinth.com/project/puzzles-lib) `26.2.5`
 - [Reach Behind](https://modrinth.com/project/reach-behind) `26.2.1`
-- [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.0+26.2-fabric`
-- [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.9.5+26.2-fabric`
+- [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.1+26.2-fabric`
+- [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.10.1+26.2-fabric`
 - [Respawning Animals](https://modrinth.com/project/respawning-animals) `26.2.0`
 - [Respawning Structures](https://www.curseforge.com/projects/969937) `respawningstructures-fabric-26.2-4.6.jar`
 - [Ride Together](https://modrinth.com/project/ride-together) `1.0.3-26.2`

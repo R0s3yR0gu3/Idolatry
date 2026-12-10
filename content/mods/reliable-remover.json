@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "pLxsKvNt",
       "slug": "reliable-remover",
-      "versionId": "ojPNPEYi",
-      "versionNumber": "3.9.5+26.2-fabric",
-      "filename": "reliable_remover-3.9.5+26.2-fabric.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/pLxsKvNt/versions/ojPNPEYi/reliable_remover-3.9.5%2B26.2-fabric.jar",
-      "sha1": "091e9c0f7c8bcaca2905e371fbbabd76a36fe191",
-      "sha512": "708a66639d79818d8b2196b3cd1f0bb620a180769b54ccbee9f77f91128ad55e0257ca5a2d09364a6a8cb27076b2fee942d9cca3db8321eb50298b564972c838",
-      "fileSize": 190476
+      "versionId": "izy5hcl7",
+      "versionNumber": "3.10.1+26.2-fabric",
+      "filename": "reliable_remover-3.10.1+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pLxsKvNt/versions/izy5hcl7/reliable_remover-3.10.1%2B26.2-fabric.jar",
+      "sha1": "af50bf4e4aeecfb51529bf320d7276e67537bcb5",
+      "sha512": "10908eb9069ec90d67185d32f2324a8f3ed18a84df61d361a5d22dbfdf56f0d4d36d72c17987a931063e981f2801ec9a879c38cbfe483d0bcdcd9ca00b904e74",
+      "fileSize": 190770
     }
   },
   "dependents": [],
