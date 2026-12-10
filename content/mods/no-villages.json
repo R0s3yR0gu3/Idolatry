@@ -1,0 +1,23 @@
+{
+  "name": "No Villages",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "hjzKARiX",
+      "slug": "no-villages",
+      "versionId": "2iqmiGlx",
+      "versionNumber": "1.1.3+mod",
+      "filename": "no-villages-1.1.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hjzKARiX/versions/2iqmiGlx/no-villages-1.1.3.jar",
+      "sha1": "ce65736fe04f050d0dfd01c36b7ff9436cb8ba01",
+      "sha512": "53e6b7427bf6706a838018201ed0793f6f59da2d34755d44a19f38ac625cf5fe2b010519a8e3db310f5d1c67bab3314e67344d1cf4d3075e454df2b20a6ac29d",
+      "fileSize": 9214
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

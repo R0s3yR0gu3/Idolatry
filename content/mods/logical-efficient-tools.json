@@ -1,0 +1,23 @@
+{
+  "name": "Logical Efficient Tools",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "hkYY1SfL",
+      "slug": "logical-efficient-tools",
+      "versionId": "mHm3mFMb",
+      "versionNumber": "1.0.2+mod",
+      "filename": "logical-efficient-tools-1.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hkYY1SfL/versions/mHm3mFMb/logical-efficient-tools-1.0.2.jar",
+      "sha1": "edab9aecee40220497c4b53c567d665ce0c11734",
+      "sha512": "43779a8f5bfc895ee08c4dd946794faf9cc8910cc53a916cea96287f23da213e36db19ca586db66db6564bea5acbc7bce83787385c43f615cf4ad6ccc1c9c919",
+      "fileSize": 14414
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

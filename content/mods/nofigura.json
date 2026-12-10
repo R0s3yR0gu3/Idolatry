@@ -1,0 +1,23 @@
+{
+  "name": "NoFigura",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "qMYudiOM",
+      "slug": "nofigura",
+      "versionId": "zgYKGP8s",
+      "versionNumber": "0.1.6.10+26.2",
+      "filename": "nofigura-0.1.6.10+26.2-fabric-mc.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qMYudiOM/versions/zgYKGP8s/nofigura-0.1.6.10%2B26.2-fabric-mc.jar",
+      "sha1": "e8939bcc56cd39a49b1aedc68e8b52df1a4fb659",
+      "sha512": "f370c680c92d6d95171ca61c50c30c1d83f3571afa1340fd08f63b83b239e3a2436b785f5b0af04737545517273a1965c0f45affec4b0fef1fbcd91ff033f3f8",
+      "fileSize": 2777652
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Horseman",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "qIv5FhAA",
+      "slug": "horseman",
+      "versionId": "j99qGE0O",
+      "versionNumber": "1.7.6",
+      "filename": "horseman-fabric-26.2-1.7.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qIv5FhAA/versions/j99qGE0O/horseman-fabric-26.2-1.7.6.jar",
+      "sha1": "23698a5f05364d36dbbea50b29dca14306a22f0d",
+      "sha512": "128d0cde595e78cfdf0c76263d1d0dcbe89355730fcbc927055035a43bd8dcf61b067a927cfdee57b5e19a4be14b7ec961b869835e726ae7ba56a310fd193afe",
+      "fileSize": 281623
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

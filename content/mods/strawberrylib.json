@@ -1,0 +1,26 @@
+{
+  "name": "StrawberryLib",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9Ya7Yyre",
+      "slug": "strawberrylib",
+      "versionId": "taWe52SL",
+      "versionNumber": "26.2-r5",
+      "filename": "strawberrylib-fabric-26.2-r5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9Ya7Yyre/versions/taWe52SL/strawberrylib-fabric-26.2-r5.jar",
+      "sha1": "9d57c39eb0706d84999eb72fd8dd1c4671d442f6",
+      "sha512": "5907cc3237986e72e6f952ac957fe99b720379d3a07ae9133d5fdaa1aed524b87129887be55e07be7078559a17bc35cbb799a42c7b61c629e073ef23f41da4e9",
+      "fileSize": 1034619
+    }
+  },
+  "dependents": [
+    "6hN1V6wJ",
+    "UIZkbR3j"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

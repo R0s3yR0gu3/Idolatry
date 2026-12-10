@@ -1,0 +1,23 @@
+{
+  "name": "TNT Logic - Realistic Explosion Physics",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4FSfWZJs",
+      "slug": "tnt-logic-realistic-explosion-physics",
+      "versionId": "yIV8LIPc",
+      "versionNumber": "2.0.2",
+      "filename": "tnt-logic-realistic-explosion-physics-fabric-26.2-2.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4FSfWZJs/versions/yIV8LIPc/tnt-logic-realistic-explosion-physics-fabric-26.2-2.0.2.jar",
+      "sha1": "a4f4082ee9c44f5a14e7c6311b84af5d1cdfe4e9",
+      "sha512": "41fb1a78d9b9f67f646cddbc2a734837e58d10a144460c1f498ce7826147d607fc9ede8841e918ea1a0e1d57b12048d2ae15facfd275e6350812332c3cb05c1c",
+      "fileSize": 58443
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

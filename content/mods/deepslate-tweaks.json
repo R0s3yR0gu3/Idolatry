@@ -1,0 +1,23 @@
+{
+  "name": "Deepslate Tweaks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Jc0FvX5i",
+      "slug": "deepslate-tweaks",
+      "versionId": "gn2tBqee",
+      "versionNumber": "26.2-2.2.0",
+      "filename": "deepslatetweaks-fabric-26.2-2.2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Jc0FvX5i/versions/gn2tBqee/deepslatetweaks-fabric-26.2-2.2.0.jar",
+      "sha1": "b875804a669578d66f8787dd183ba0ad3541361a",
+      "sha512": "9983a33b598f74ab53826e75afd52b66282f915696facda92733e37036c338d00709ca2f6879bf17dce9a5bba589cec8c87a1092138491d8fd54430a4aca0d73",
+      "fileSize": 105432
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,15 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Thorny Bush Protection -> Config",
+	"Enable Thorny Bush Protection": {
+		"//": "Whether Thorny Bush Protection is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"negateBushDamageForPlayers": {
+		"//": "Basically enables the mod. If players should not receive damage when walking through berry bushes.",
+		"value": true
+	},
+	"mustWearLeggingsToDisableDamage": {
+		"//": "If players should wear anything in the leggings armour slot in order to not receive damage from berry bushes.",
+		"value": true
+	}
+}

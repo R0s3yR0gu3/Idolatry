@@ -1,0 +1,23 @@
+{
+  "name": "Cristel Lib",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "cl223EMc",
+      "slug": "cristel-lib",
+      "versionId": "6cKPC8Up",
+      "versionNumber": "fabric-26.2-3.1.13",
+      "filename": "cristellib-fabric-26.2-3.1.13.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/cl223EMc/versions/6cKPC8Up/cristellib-fabric-26.2-3.1.13.jar",
+      "sha1": "e8f96d2d6d62a00a375c4f82eea7a310d22ac268",
+      "sha512": "15444c2166b7504cf88af4f15bc831dbc056d2cdbe7d5ae4c6d1980179ea70ddfbe5d3ce2cd1615a14741f7fe5d5ab7fff41dd26b78e3ef89866b28416ce895c",
+      "fileSize": 588321
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

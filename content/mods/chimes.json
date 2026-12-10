@@ -1,0 +1,23 @@
+{
+  "name": "Chimes",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "mjGOuygR",
+      "slug": "chimes",
+      "versionId": "djJczP1W",
+      "versionNumber": "2.1.2",
+      "filename": "Chimes-v2.1.2-26.2-Fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/mjGOuygR/versions/djJczP1W/Chimes-v2.1.2-26.2-Fabric.jar",
+      "sha1": "cff1cc16642344e0442c24332f7c2fc8c36ac6d9",
+      "sha512": "8a78139b02fbedc97ce6514d892ac06377dde80966927d74c5e52eefdfa389d57e0ff09bb088811a66d2760fe8f4330d26cfed753fe57196dfb218181c52d4fd",
+      "fileSize": 12494727
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

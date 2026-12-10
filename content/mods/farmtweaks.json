@@ -1,0 +1,23 @@
+{
+  "name": "FarmTweaks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "okvumKPb",
+      "slug": "farmtweaks",
+      "versionId": "hprEz3Xw",
+      "versionNumber": "2.3b-26.1",
+      "filename": "farmtweaks-2.3b-26.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/okvumKPb/versions/hprEz3Xw/farmtweaks-2.3b-26.1.jar",
+      "sha1": "dc9f22f6895d3e01e39b6d3dded1802f1c28c004",
+      "sha512": "aed763e2854700587778e44a495f0ecd0a27c3040fdbdef09c1186804b6e788c37a77196ab364846542c5e3abc54ee39b8f87fcb61c87b7d6cd865e1e05baa7b",
+      "fileSize": 103493
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

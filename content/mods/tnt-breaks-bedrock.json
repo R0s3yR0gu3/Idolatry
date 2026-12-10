@@ -1,0 +1,23 @@
+{
+  "name": "TNT Breaks Bedrock",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "eU2O6Xp1",
+      "slug": "tnt-breaks-bedrock",
+      "versionId": "Eq4KUCGA",
+      "versionNumber": "26.2.0-3.7-fabric+forge+neo",
+      "filename": "tntbreaksbedrock-26.2.0-3.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/eU2O6Xp1/versions/Eq4KUCGA/tntbreaksbedrock-26.2.0-3.7.jar",
+      "sha1": "974717660d827fed373cb89a6c7f6b0666dd5637",
+      "sha512": "03012306eb6134665976d3736a3400aaa39a9d16bd291cd61aaff0346fd4287df6ff1e8106c60998dffba6d5e0f07cd519c893d52ae9705a96d45848bcfe2407",
+      "fileSize": 34189
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

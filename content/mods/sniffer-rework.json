@@ -1,0 +1,23 @@
+{
+  "name": "Sniffer Rework",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "dHAUbDDr",
+      "slug": "sniffer-rework",
+      "versionId": "76MAjBCh",
+      "versionNumber": "1.0.0+26.2",
+      "filename": "sniffer_rework-1.0.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/dHAUbDDr/versions/76MAjBCh/sniffer_rework-1.0.0%2B26.2.jar",
+      "sha1": "f1b67c5071410b273fc16314d455ecc5364e0368",
+      "sha512": "815b28776e9a79f3941e3e714b002da766b7c6af9e85a4e197cb18901f37f8d6b29a5b9932efc89a6e1ff6be1738ccf967b9a78128432bea241a6101e38ba590",
+      "fileSize": 74770
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

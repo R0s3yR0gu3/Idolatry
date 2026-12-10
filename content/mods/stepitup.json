@@ -1,0 +1,23 @@
+{
+  "name": "StepItUp",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9ggA4qiy",
+      "slug": "stepitup",
+      "versionId": "wkrRH2Bd",
+      "versionNumber": "3.0-26.2-fabric",
+      "filename": "stepitup-3.0-26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9ggA4qiy/versions/wkrRH2Bd/stepitup-3.0-26.2-fabric.jar",
+      "sha1": "976b56b6fe2a8c27202eef9df536f782aaf1a47a",
+      "sha512": "cc7758d823947921dfbf571411b330d34e1f35c4af683a9d26e5bdb32cffee963b141f02df704402d87b2ffb718332476bc23d00ab0b2e4e4baff0b3e5ada49d",
+      "fileSize": 56274
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

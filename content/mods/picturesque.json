@@ -1,0 +1,23 @@
+{
+  "name": "Picturesque",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "YSo2MyeW",
+      "slug": "picturesque",
+      "versionId": "kwYBeyol",
+      "versionNumber": "26.2-1.2.3",
+      "filename": "picturesque-26.2-1.2.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/YSo2MyeW/versions/kwYBeyol/picturesque-26.2-1.2.3.jar",
+      "sha1": "0e23bed1fe1325abbb9abdc5ac41a1f5815e1821",
+      "sha512": "9cdb5041d74d0c6cd3e1159ac908a92ab18ddf34ca2233d1cca82669635c5a3e879f8fcb85bfd6af89d69d802202fa0d13cc2fe6e55d2fc3ca48d5cf2cb34530",
+      "fileSize": 968891
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

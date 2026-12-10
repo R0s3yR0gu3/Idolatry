@@ -1,0 +1,23 @@
+{
+  "name": "InvMove",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "REfW2AEX",
+      "slug": "invmove",
+      "versionId": "VFFU6Lfs",
+      "versionNumber": "0.9.6+26.2-fabric",
+      "filename": "InvMove-0.9.6+26.2-Fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/REfW2AEX/versions/VFFU6Lfs/InvMove-0.9.6%2B26.2-Fabric.jar",
+      "sha1": "0b5c1a3ac1a2638b32153f60bc32966be2d956aa",
+      "sha512": "bbe09e492c7c1f71be98347306d2472968cc09dead730e7cec20426eea7f9551ea7efeec195301c77d6a6f9a31e48000a6e4f5da2b99f4470848eaf7e45072aa",
+      "fileSize": 84300
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

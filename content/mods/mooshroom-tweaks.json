@@ -1,0 +1,23 @@
+{
+  "name": "Mooshroom Tweaks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "B10lMHiA",
+      "slug": "mooshroom-tweaks",
+      "versionId": "k6nUoG2N",
+      "versionNumber": "26.2.0-3.7-fabric+forge+neo",
+      "filename": "mooshroomtweaks-26.2.0-3.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/B10lMHiA/versions/k6nUoG2N/mooshroomtweaks-26.2.0-3.7.jar",
+      "sha1": "3b5f4b20fd56cdca4256af44247d27f4d4f1b106",
+      "sha512": "fc78533f04dc342f2ed480554a07ee3c39df4b76fe312b5b24f62794c6a363249f7433bbc9ce3d4f19c31f8b3e8800e379cc2edbbd734254730259b50392c729",
+      "fileSize": 37045
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

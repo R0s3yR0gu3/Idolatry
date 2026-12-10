@@ -1,0 +1,34 @@
+{
+  "name": "YetAnotherConfigLib (YACL)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1eAoo2KR",
+      "slug": "yacl",
+      "versionId": "DoR7RYgi",
+      "versionNumber": "3.9.7+26.2-fabric",
+      "filename": "yet_another_config_lib_v3-3.9.7+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1eAoo2KR/versions/DoR7RYgi/yet_another_config_lib_v3-3.9.7%2B26.2-fabric.jar",
+      "sha1": "79c8ee7f8a0e775190dfff59be1e505e2f432998",
+      "sha512": "f36d91a9506ad9addbaaeecaea01d2b0cb5b060f52486b17688746cb597f0f3b23a80f8441f7a73a9cb8cde85af8809fe54825984b56345325359d505a80e7f2",
+      "fileSize": 1125271
+    }
+  },
+  "dependents": [
+    "MmgRSJ2v",
+    "ZLBHdIxU",
+    "btCrWvHr",
+    "ranjG9Zq"
+  ],
+  "optionalDependents": [
+    "COZRUliI",
+    "Hl4ARA1z",
+    "OfKzpbRU",
+    "pLxsKvNt"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

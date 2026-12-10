@@ -1,0 +1,23 @@
+{
+  "name": "Crying Portals",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "3RkVNglH",
+      "slug": "crying-portals",
+      "versionId": "3oOJQHko",
+      "versionNumber": "26.2.0-3.0-fabric+forge+neo",
+      "filename": "cryingportals-26.2.0-3.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3RkVNglH/versions/3oOJQHko/cryingportals-26.2.0-3.0.jar",
+      "sha1": "d2a38d1c816bf88ba2d3426e797f144187afda91",
+      "sha512": "1a0dfaa74270d0719c386fed8a5cc05811eb4b5b4a86dfa511310111ef015d454a87f5f06562b8c7f95e586eeac893ca68571273cab6c0859a5a874d5ebf223a",
+      "fileSize": 35030
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

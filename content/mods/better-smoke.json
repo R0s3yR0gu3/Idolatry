@@ -1,0 +1,23 @@
+{
+  "name": "Better Smoke",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Effrh3ze",
+      "slug": "better-smoke",
+      "versionId": "8HF8DC7x",
+      "versionNumber": "0.1.2+26.2",
+      "filename": "bettersmoke-0.1.2+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Effrh3ze/versions/8HF8DC7x/bettersmoke-0.1.2%2B26.2.jar",
+      "sha1": "e26a65ba4d687a59dd8cce6e3b65d8828f6ff503",
+      "sha512": "4fbdaf85f3da2c6acbb09cb099410dc03cc36f003b0d8929046a092dc8027ff52b3f5109f7911b2ae4c607c8a15c7a33a061a1b2ab82dab4be7c9b60ae472045",
+      "fileSize": 236631
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

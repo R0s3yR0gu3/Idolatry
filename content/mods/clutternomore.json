@@ -1,0 +1,26 @@
+{
+  "name": "Clutter No More",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ewyjbmG4",
+      "slug": "clutternomore",
+      "versionId": "FwqzaAT0",
+      "versionNumber": "3.1.5+26.2-fabric",
+      "filename": "clutternomore-fabric-3.1.5+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ewyjbmG4/versions/FwqzaAT0/clutternomore-fabric-3.1.5%2B26.2.jar",
+      "sha1": "cafde22d746556ff06426efe88874940bd335222",
+      "sha512": "ae2c8093fa4ada488cbfd8bee82be7646bd936a41c894fcb8c3b2a8d31a3e139281b92fc7bfb43e2af9fde054b04a015bb593fce7fbc1447a86aa646e35cb49b",
+      "fileSize": 853860
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "vvgTqF0n"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Sheep Variety",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "D3buchWZ",
+      "slug": "sheep-variety",
+      "versionId": "72mMPqea",
+      "versionNumber": "26.2.0",
+      "filename": "SheepVariety-v26.2.0-mc26.2.x-Fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/D3buchWZ/versions/72mMPqea/SheepVariety-v26.2.0-mc26.2.x-Fabric.jar",
+      "sha1": "fa942267299a605dca817148701cf91c73586462",
+      "sha512": "aeed96ccfffccdc912b30bc5201369cbd69ab25167eefde32c4fc8ca790fd97316ec69ee8bef59f6a363a1a4270f46b6f3b244a25ea5cd82124bd14acb7dad8a",
+      "fileSize": 57671
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

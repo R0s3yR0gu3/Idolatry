@@ -1,0 +1,23 @@
+{
+  "name": "Essential Mod",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "k2ZPuTBm",
+      "slug": "essential",
+      "versionId": "1FX0rWou",
+      "versionNumber": "1.5.2.1",
+      "filename": "Essential_1-5-2-1_fabric_26-2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/1FX0rWou/Essential_1-5-2-1_fabric_26-2.jar",
+      "sha1": "c13a2c3da49b08e9a1a13f580bd3c1586db06170",
+      "sha512": "8b7120081e51b3804a13550243bd6d58955d078b622d19492d57ddd91e3f0644fdc278600097917bb0ff2d33a6c067eab4401b8c52bf88163d134a76ac5aa2ba",
+      "fileSize": 52754800
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

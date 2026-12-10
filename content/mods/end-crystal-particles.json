@@ -1,0 +1,23 @@
+{
+  "name": "End Crystal Particles",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "2dmD3P3q",
+      "slug": "end-crystal-particles",
+      "versionId": "bmx5pwCi",
+      "versionNumber": "v1.0+mod",
+      "filename": "end-crystal-particles-v1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/2dmD3P3q/versions/bmx5pwCi/end-crystal-particles-v1.0.jar",
+      "sha1": "536b8da7c074c81a4157694f66d52d7436d01f60",
+      "sha512": "76ef5a7ff63fd9b9fde108a01ded47587b71a4dcce3e6c90479ac5d14f697c0ae7c101bbf491f1c7871a4717a99dff6460e083db1f9abc6d46c107603004c9e2",
+      "fileSize": 7455
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

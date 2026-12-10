@@ -1,0 +1,25 @@
+{
+  "name": "Fzzy Config",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "hYykXjDp",
+      "slug": "fzzy-config",
+      "versionId": "tZ4vc79R",
+      "versionNumber": "0.7.7+26.2",
+      "filename": "fzzy_config-0.7.7+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hYykXjDp/versions/tZ4vc79R/fzzy_config-0.7.7%2B26.2.jar",
+      "sha1": "0edaa24407199f73895550a027455df6012c368b",
+      "sha512": "fb8f7f838eaf469e5e545132f264a9f6cdc36bb99a4a7e1ce77f9915a2aa7b7e630692103169a64f55dbe5e5c9a224e0b026a98a027c6c13a819727ef2dde57e",
+      "fileSize": 2395514
+    }
+  },
+  "dependents": [
+    "6txNkua3"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

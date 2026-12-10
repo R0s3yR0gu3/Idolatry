@@ -1,0 +1,23 @@
+{
+  "name": "SafeCrystal",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "bIwuevmG",
+      "slug": "safecrystals",
+      "versionId": "9yvZn85l",
+      "versionNumber": "1.1.0",
+      "filename": "safecrystal-1.1.0+mc26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/bIwuevmG/versions/9yvZn85l/safecrystal-1.1.0%2Bmc26.2.jar",
+      "sha1": "ea50426cf88bc41706959ba253db7a79c977cf67",
+      "sha512": "2d8df9ca6a528bf39594b2062240473a3b381c63f4408488064e79ec35137bf7f7b8602b149186d766f1e7790d6306d724e6f410ebfbce30feb58272b57660ff",
+      "fileSize": 129753
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

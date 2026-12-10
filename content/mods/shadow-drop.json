@@ -1,0 +1,23 @@
+{
+  "name": "Shadow Drop",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "COZRUliI",
+      "slug": "shadow-drop",
+      "versionId": "srY401EB",
+      "versionNumber": "3.0.4+26.2-fabric",
+      "filename": "shadowdrop-3.0.4+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/COZRUliI/versions/srY401EB/shadowdrop-3.0.4%2B26.2-fabric.jar",
+      "sha1": "abd925f57dda0e4f3f3f3f633a0ec49445161bf0",
+      "sha512": "5798e26c4aeae72060613ecc6ce421466bfa7c5bc8ff76228544a59bf71e901f632d53b15b0bef9a558a04afcb7156eea31b00232eba9afa7d09eaafbd86c06e",
+      "fileSize": 34743
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

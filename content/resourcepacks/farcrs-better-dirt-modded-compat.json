@@ -1,0 +1,23 @@
+{
+  "name": "Farcr's Better Dirt - Modded Compat",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "JdCxKRxl",
+      "slug": "farcrs-better-dirt-modded-compat",
+      "versionId": "5trvJpm8",
+      "versionNumber": "1.1",
+      "filename": "Farcrs Better Dirt - Modded Compat.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/JdCxKRxl/versions/5trvJpm8/Farcrs%20Better%20Dirt%20-%20Modded%20Compat.zip",
+      "sha1": "b7d859eeddd227f857fb4f1470f8b3518a0eebeb",
+      "sha512": "0937efe99fbcb1abb324c4a8644f6c877d369dfdb82eacd3e38ca723391aa890d9737680fe5eef1e950282a309b57ffc293c4779a3b53f8dbfd383588e63e18c",
+      "fileSize": 59477
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

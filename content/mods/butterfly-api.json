@@ -1,0 +1,25 @@
+{
+  "name": "Butterfly API",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "oqeAjL2h",
+      "slug": "butterfly-api",
+      "versionId": "Ku3sWUX4",
+      "versionNumber": "1.4.0+26.2",
+      "filename": "butterfly-api-1.4.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/oqeAjL2h/versions/Ku3sWUX4/butterfly-api-1.4.0%2B26.2.jar",
+      "sha1": "dafe73d798800c42706d2b160e8176ab42210cfe",
+      "sha512": "c97d302b62581a815b15e9f5531f46420acc22472c4deb88cff7f5f1f25e44d3bf814cb29fed4d54361e3e4f04a037d721aa8d873b268e46c74ca09e9722a916",
+      "fileSize": 400003
+    }
+  },
+  "dependents": [
+    "dHAUbDDr"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

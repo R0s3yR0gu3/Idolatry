@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Remover",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pLxsKvNt",
+      "slug": "reliable-remover",
+      "versionId": "ojPNPEYi",
+      "versionNumber": "3.9.5+26.2-fabric",
+      "filename": "reliable_remover-3.9.5+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pLxsKvNt/versions/ojPNPEYi/reliable_remover-3.9.5%2B26.2-fabric.jar",
+      "sha1": "091e9c0f7c8bcaca2905e371fbbabd76a36fe191",
+      "sha512": "708a66639d79818d8b2196b3cd1f0bb620a180769b54ccbee9f77f91128ad55e0257ca5a2d09364a6a8cb27076b2fee942d9cca3db8321eb50298b564972c838",
+      "fileSize": 190476
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

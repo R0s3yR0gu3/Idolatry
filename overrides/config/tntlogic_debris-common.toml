@@ -1,0 +1,121 @@
+#Rubble: blocks that fall in a collapse (TNT Logic) and debris thrown by explosions land as a pile of rubble.
+[rubble]
+	#Whether blocks falling after an explosion turn into rubble.
+	enabled = true
+	#Chance that a falling block survives whole (stays a block). 0 = always rubble.
+	#Range: 0.0 ~ 1.0
+	intactBlockChance = 0.15
+	#Smallest number of rubble layers (1-4) from one full block.
+	#Range: 1 ~ 4
+	minLayers = 2
+	#Largest number of rubble layers from one full block. Partial blocks (slabs, stairs...) give 1 layer.
+	#Range: 1 ~ 4
+	maxLayers = 3
+	#Whether hard blocks outside the known groups (e.g. from other mods) also crumble - into plain rubble.
+	#Vanilla building blocks (stones, bricks, wood, concrete, terracotta, wool, glass...) always have their own rubble.
+	#Ores, storage blocks, containers and metal never turn into rubble.
+	convertOtherBlocks = true
+	#Blocks that never turn into rubble, e.g. ["minecraft:stone_bricks", "minecraft:oak_planks"].
+	blacklist = []
+	#Dust and sound when rubble hits the ground.
+	landingEffects = true
+
+#Debris: some of the crater's blocks are thrown into the air and land around it as rubble.
+[ejecta]
+	enabled = true
+	#Share of the destroyed blocks thrown out as debris (instead of vanishing or dropping as items).
+	#Range: 0.0 ~ 1.0
+	chance = 0.12
+	#Most debris from one explosion.
+	#Range: 0 ~ 500
+	maxPerExplosion = 40
+	#How far debris flies (multiplier).
+	#Range: 0.1 ~ 4.0
+	speed = 1.0
+	#Whether debris hurts what it lands on.
+	hurtEntities = true
+
+#Glass: shattered glass falls to the ground as shards.
+[glass]
+	enabled = true
+	#Chance that a shattered glass block / pane leaves shards on the ground.
+	#Range: 0.0 ~ 1.0
+	chance = 0.6
+
+#Leaves: an explosion tears the leaves off nearby trees - they flutter in the air and settle as a layer on the ground.
+[leaves]
+	enabled = true
+	#Chance to tear off a leaf right next to the explosion (falls with distance, reach = 3 x explosion power, TNT: 12 blocks).
+	#Range: 0.0 ~ 1.0
+	stripChance = 0.8
+	#Chance that a torn-off leaf falls to the ground as a layer of leaves (the rest vanish in the air).
+	#Range: 0.0 ~ 1.0
+	fallChance = 0.35
+
+#Containers hit by an explosion (chests, barrels, furnaces...) leave a pile of belongings - right-click to look through it.
+#Shulker boxes behave as in vanilla.
+[itemPiles]
+	enabled = true
+	#Chance that a stack of items survives the explosion.
+	#Range: 0.0 ~ 1.0
+	keepChance = 0.75
+	#How much of a surviving stack can still be lost (0.3 = up to 30%).
+	#Range: 0.0 ~ 1.0
+	maxLoss = 0.3
+
+#Liquids: rubble also lies under water (always) - it sinks to the bottom and does not vanish.
+[liquids]
+	#Rubble and debris that fall into lava burn up with a hiss and smoke.
+	rubbleBurnsInLava = true
+	#An explosion near lava spatters it - burning drops can set things nearby on fire.
+	lavaSpatter = true
+	#Chance for each of the (at most 24) drops to set something on fire.
+	#Range: 0.0 ~ 1.0
+	lavaFireChance = 0.25
+	#An explosion under water breaks the bottom (weaker than on land) and hits creatures in the water harder.
+	#In vanilla, TNT under water breaks nothing - TNT cannons rely on that, so this is off by default.
+	underwaterBlast = false
+	#Destruction reach under water as a fraction of the explosion power (0.6 -> TNT breaks blocks within ~2.4).
+	#Range: 0.1 ~ 1.0
+	underwaterStrength = 0.6
+	#How much stronger the shockwave and concussion are for creatures under water (water carries pressure better).
+	#Range: 1.0 ~ 4.0
+	underwaterPressure = 1.5
+
+#Crater: the crater's edge gets scorched and cracked (grass -> dirt, stone -> cobblestone, bricks -> cracked bricks...).
+[crater]
+	enabled = true
+	#Chance to change each block on the crater's edge.
+	#Range: 0.0 ~ 1.0
+	chance = 0.6
+
+#Shockwave: pushes creatures and items away even beyond the reach of a normal explosion.
+[shockwave]
+	enabled = true
+	#Reach of the wave as a multiple of the explosion power (TNT = 4, so 4.0 -> 16 blocks).
+	#Range: 2.0 ~ 16.0
+	rangeMultiplier = 4.0
+	#Push strength at the edge of the normal explosion reach; it falls to zero at the end of the wave.
+	#Range: 0.0 ~ 4.0
+	strength = 0.6
+
+#Concussion: a player close to an explosion gets nausea and slowness, and right next to it - brief blindness.
+[concussion]
+	enabled = true
+	#Concussion reach as a multiple of the explosion power.
+	#Range: 0.5 ~ 10.0
+	rangeMultiplier = 2.5
+	#Longest nausea time (in ticks, 20 = 1 s) - right next to the explosion; shorter further away.
+	#Range: 0 ~ 1200
+	durationTicks = 140
+
+#Effects for players: camera shake, dust, distant rumble. Each player sets them for themselves in tntlogic_debris-client.toml.
+[clientEffects]
+	#Whether the server tells players about explosions at all (false = no shake and no dust for anyone).
+	enabled = true
+	#How far away players feel an explosion (blocks).
+	#Range: 16 ~ 1024
+	range = 192
+	#Weakest explosion that shakes the ground (power: ghast fireball = 1, creeper = 3, TNT = 4, End crystal = 6).
+	#Range: 0.0 ~ 100.0
+	minPower = 1.5

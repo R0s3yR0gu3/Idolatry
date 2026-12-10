@@ -1,0 +1,23 @@
+{
+  "name": "Here 'n' There",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "CdTnUpve",
+      "slug": "herenthere",
+      "versionId": "2lTSQwas",
+      "versionNumber": "1.103.0+26.2",
+      "filename": "herenthere-fabric-1.103.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/CdTnUpve/versions/2lTSQwas/herenthere-fabric-1.103.0%2B26.2.jar",
+      "sha1": "a304bd16d76bf3032341414deefb600915332599",
+      "sha512": "10c4b8451b7ddddb96b9d248e7816cfbea227e965ac510f8a9fac3bb0e62d1da310bae810c7ef2cc91f70744af95ed133fcd0387b961d999c984407ece7fdbf8",
+      "fileSize": 76165
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

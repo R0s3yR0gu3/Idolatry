@@ -1,0 +1,26 @@
+{
+  "name": "Enhanced Celestials 2: Core",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ugCWUHV9",
+      "slug": "enhanced-celestials-2-core",
+      "versionId": "t5ew98ea",
+      "versionNumber": "4.0.3.4-fabric",
+      "filename": "Enhanced-Celestials-2-Core-Fabric-26.2-4.0.3.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ugCWUHV9/versions/t5ew98ea/Enhanced-Celestials-2-Core-Fabric-26.2-4.0.3.4.jar",
+      "sha1": "7d66e68bf1d7f27f574ed68313590e3da2b5f17c",
+      "sha512": "194591cf157dab2d0b4b31fb8b0aba2b126285d90e787f4d55aa3e4296a89cbebab9f8196c28f5a58946c09a217e98aaffa5fd935967fc793ce3eb1775a19416",
+      "fileSize": 1113329
+    }
+  },
+  "dependents": [
+    "19P0GlZk",
+    "6cEnKtmZ"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

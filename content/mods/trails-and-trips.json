@@ -1,0 +1,23 @@
+{
+  "name": "Trails and Trips",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "QuKFEio7",
+      "slug": "trails-and-trips",
+      "versionId": "BUv758rX",
+      "versionNumber": "26.2v2-mod",
+      "filename": "trails-and-trips-26.2v2-mod.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/QuKFEio7/versions/BUv758rX/trails-and-trips-26.2v2-mod.jar",
+      "sha1": "c1e041c8c6d098e27a08d3fbeb8d609fc0d9ef00",
+      "sha512": "7f2c4ff1703fb32277196604b03ce03d1ff76d5fcd3bf75ebe539c3db905a1b09457e8bb16905b755987e56cc2cf1a8da298d017af3c7e680ef1997b06be2fa4",
+      "fileSize": 607743
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

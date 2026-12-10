@@ -1,0 +1,25 @@
+{
+  "name": "Trim Patcher",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "bNK1MS7o",
+      "slug": "trim-patcher",
+      "versionId": "VwpMfwIb",
+      "versionNumber": "2.1-mc26.2-fabric",
+      "filename": "Trim Patcher-2.1-mc26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/bNK1MS7o/versions/VwpMfwIb/Trim%20Patcher-2.1-mc26.2-fabric.jar",
+      "sha1": "682abe0f28d9d0656c3484636a50ff31372307c2",
+      "sha512": "198028325b74f18128692ea6739016e1d4e73d1bcfadcdc0f2cfb9df5362a4f2890d36c8751bfd88cecadfeb9a25a15f7bbf5030691c218c576374d28338127f",
+      "fileSize": 37816
+    }
+  },
+  "dependents": [
+    "btCrWvHr"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

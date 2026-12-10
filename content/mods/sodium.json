@@ -1,0 +1,30 @@
+{
+  "name": "Sodium",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "AANobbMI",
+      "slug": "sodium",
+      "versionId": "xJZxADzI",
+      "versionNumber": "mc26.2-0.9.2-fabric",
+      "filename": "sodium-fabric-0.9.2+mc26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar",
+      "sha1": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323",
+      "sha512": "9b7a7aade8824543ce2a804fddfd04e37f57d1f91c00574e7dc87e554eb1835d888313ee6f715a7599bd729840cf01fd74e02aeae87b4e5a3c10c34a016e407c",
+      "fileSize": 1885572
+    }
+  },
+  "dependents": [
+    "6cEnKtmZ",
+    "EIa1eiMm",
+    "YL57xq9U"
+  ],
+  "optionalDependents": [
+    "vvgTqF0n"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Geckolib",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "8BmcQJ2H",
+      "slug": "geckolib",
+      "versionId": "615kmd6B",
+      "versionNumber": "5.5.8",
+      "filename": "geckolib-fabric-26.2-5.5.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/615kmd6B/geckolib-fabric-26.2-5.5.8.jar",
+      "sha1": "fdd9b7b8657a67c7799011a7e5558bf4f99e261b",
+      "sha512": "bc1e164e01711d4560e2d4125e7758b614180a867b0d19a01a5b239fa2f8c14f9c2565043aea7ebb87d58b3fdba42c45ef5c5913886050566836b7e40b942b6d",
+      "fileSize": 1185008
+    }
+  },
+  "dependents": [
+    "dBB5hLnG",
+    "yv9f5EAG"
+  ],
+  "optionalDependents": [
+    "qMYudiOM"
+  ],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

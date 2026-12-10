@@ -1,0 +1,23 @@
+{
+  "name": "Instant Respawn Always",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4w3E5wrm",
+      "slug": "instant-respawn-always",
+      "versionId": "YBOE2L7g",
+      "versionNumber": "1.0.4",
+      "filename": "instant-respawn-v1.0.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4w3E5wrm/versions/YBOE2L7g/instant-respawn-v1.0.4.jar",
+      "sha1": "50330bb50251c786ab080833206bc0c7e08cb700",
+      "sha512": "c0fd478ac0ffae837f2ed0897be623bf1e6f16bd94611a9651ef177f3ca9ba3f37a5cb19c4eef94eca9f7b47f804341b77f9dcb6ce9e963e0990564ca612d04a",
+      "fileSize": 132109
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

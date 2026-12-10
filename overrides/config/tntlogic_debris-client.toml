@@ -1,0 +1,33 @@
+[camera]
+	#Camera shake from explosions.
+	shake = true
+	#Shake strength (multiplier). 0.5 = gentle, 2 = very strong.
+	#Range: 0.0 ~ 5.0
+	shakeIntensity = 1.0
+	#How far away the shake is felt, as a multiple of the explosion power (TNT = 4, so 16 -> 64 blocks).
+	#Range: 2.0 ~ 64.0
+	shakeRangeMultiplier = 16.0
+	#A short kick of the field of view when an explosion is close.
+	fovPunch = true
+
+[sound]
+	#A dull rumble from distant explosions that you would normally no longer hear.
+	distantRumble = true
+	#The shake and the rumble arrive with a delay that depends on the distance (as in real life).
+	delayBySpeedOfSound = true
+	#Speed of sound in blocks per tick. Real: ~17 (343 m/s). Lower = a more noticeable delay.
+	#Range: 1.0 ~ 1000.0
+	speedOfSound = 17.0
+
+[particles]
+	#Dust cloud, smoke and a wave of dust spreading along the ground.
+	dustCloud = true
+	#Flying pieces of blown-up blocks (plank splinters, stone chips, clods of earth) that land around the crater.
+	flyingChunks = true
+	#A column of water and spray for explosions on water, bubbles under water, lava drops near lava.
+	liquidEffects = true
+	#Number of particles (multiplier).
+	#Range: 0.0 ~ 4.0
+	amount = 1.0
+	#Dust falling from the ceiling above the player while the ground shakes.
+	ceilingDust = true

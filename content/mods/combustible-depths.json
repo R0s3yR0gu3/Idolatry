@@ -1,0 +1,23 @@
+{
+  "name": "Combustible Depths",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1vXphzfR",
+      "slug": "combustible-depths",
+      "versionId": "yv1ez3EJ",
+      "versionNumber": "v1c-26.2",
+      "filename": "combustible_depths-v1c-26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1vXphzfR/versions/yv1ez3EJ/combustible_depths-v1c-26.2.jar",
+      "sha1": "7e44ba82743a200b79a4ee46287be62e71bb96ca",
+      "sha512": "3003829571161956f7124185234c59c7b35ce04db58e48cf3c918d4845959f4548278748858ec3c34c3ece55e5d8bab91bf0210075425601a8b11fe731373e2f",
+      "fileSize": 206733
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

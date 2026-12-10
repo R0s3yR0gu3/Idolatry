@@ -1,0 +1,32 @@
+{
+  "name": "Forge Config API Port",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ohNO6lps",
+      "slug": "forge-config-api-port",
+      "versionId": "rSd3GiG8",
+      "versionNumber": "26.2.1",
+      "filename": "ForgeConfigAPIPort-v26.2.1-mc26.2.x-Fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ohNO6lps/versions/rSd3GiG8/ForgeConfigAPIPort-v26.2.1-mc26.2.x-Fabric.jar",
+      "sha1": "a4083de0d8e0c19b993d21f7a576216efb5ceb23",
+      "sha512": "948b8d83de61a11aad2fc0bb0744a8b4848c9b2f0663c9aa015389d9560b3fa78518e609c44ec90278de0e159a92ebd721ccbdebb453aa455c353e5cd19413bf",
+      "fileSize": 609550
+    }
+  },
+  "dependents": [
+    "D3buchWZ",
+    "Dk6su9JN",
+    "MDljZreW",
+    "QAGBst4M",
+    "WnwcSeWc",
+    "fX4dIQCo",
+    "kfqD1JRw",
+    "qIv5FhAA"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

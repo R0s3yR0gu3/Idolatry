@@ -1,0 +1,23 @@
+{
+  "name": "More Vanilla Paintings",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "QLV53Ahc",
+      "slug": "mvp",
+      "versionId": "4i04u39i",
+      "versionNumber": "1.1+mod",
+      "filename": "mvp-1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/QLV53Ahc/versions/4i04u39i/mvp-1.1.jar",
+      "sha1": "2807ea57242a1d1bd6341b5e71212684c39311c9",
+      "sha512": "070eee34d356c71d758f0e0b1e7c213f9f6a07d42f1b865034d0e7e46f1eddba01df6c63a88097c84cfbd7dae49ad7ac3ed85580607fb9ea849015b9794c0bd1",
+      "fileSize": 8992
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

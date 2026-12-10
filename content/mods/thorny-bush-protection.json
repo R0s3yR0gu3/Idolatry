@@ -1,0 +1,23 @@
+{
+  "name": "Thorny Bush Protection",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "hYGSXIE7",
+      "slug": "thorny-bush-protection",
+      "versionId": "eSZR9kSG",
+      "versionNumber": "26.2.0-1.7-fabric+forge+neo",
+      "filename": "thornybushprotection-26.2.0-1.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hYGSXIE7/versions/eSZR9kSG/thornybushprotection-26.2.0-1.7.jar",
+      "sha1": "f9d802fb14f12a03028b5e74d7e233ee746e5c7f",
+      "sha512": "8bde5b4334f1cdcfa14ee7f0b3186ce67335a55dafc325dd235daf7e95262815118e52f3f1d5ef839e339174991b3ebfaca53d10b611434d8a478770c698b408",
+      "fileSize": 39494
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

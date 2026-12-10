@@ -1,0 +1,23 @@
+{
+  "name": "Mariposa",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "udFHwV9z",
+      "slug": "mariposa",
+      "versionId": "9Y7oe4dl",
+      "versionNumber": "1.3.2-26.2",
+      "filename": "Mariposa-fabric-1.3.2-26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/udFHwV9z/versions/9Y7oe4dl/Mariposa-fabric-1.3.2-26.2.jar",
+      "sha1": "85a87bf270aecc5b0c13eae0d4d217556c435d5b",
+      "sha512": "375f3b00d667ba3ef1f0a3d38a64638ef6a14d66b910d91b6c600326b2012431cb7c919733ec7fca59213c8349cb1bcfea6a267ecb2e9a6a45e4c5b8f59bbf93",
+      "fileSize": 535356
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

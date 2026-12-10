@@ -1,0 +1,26 @@
+{
+  "name": "Balm",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "MBAkmtvl",
+      "slug": "balm",
+      "versionId": "Rc8wIC7l",
+      "versionNumber": "26.2.0.10+fabric-26.2",
+      "filename": "balm-fabric-26.2-26.2.0.10.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/MBAkmtvl/versions/Rc8wIC7l/balm-fabric-26.2-26.2.0.10.jar",
+      "sha1": "1b264ec6ffc5f2a7e6a23906628f472e39f747c5",
+      "sha512": "a16be67911c7aad128b5a3800bb94f311e1a44f3ff4af393b7d3079c141eb9c08bd9798536bdd6c3c390d749838858e4c9afe85ad288e63a6c9b0238b04b4a79",
+      "fileSize": 1198150
+    }
+  },
+  "dependents": [
+    "1vkzEZjE",
+    "HqKoXaXz"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

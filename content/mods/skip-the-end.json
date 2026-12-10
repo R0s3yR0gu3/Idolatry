@@ -1,0 +1,23 @@
+{
+  "name": "Skip The End",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Gnwjv3xw",
+      "slug": "skip-the-end",
+      "versionId": "uJQl2Anf",
+      "versionNumber": "3.2.0+26.2",
+      "filename": "skiptheend-3.2.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Gnwjv3xw/versions/uJQl2Anf/skiptheend-3.2.0%2B26.2.jar",
+      "sha1": "77a908c3509307cfe6b79566cf0da088c846982d",
+      "sha512": "c31951278161d8073d182c7114dd6254ded9829984eb8762e61015f0965672949b91af4c343269450c58417deff2c601f9d16504f48b6728ba0941ece86a6840",
+      "fileSize": 81694
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

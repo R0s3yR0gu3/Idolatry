@@ -1,0 +1,43 @@
+{
+  "name": "Mod Menu",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "mOgUt4GM",
+      "slug": "modmenu",
+      "versionId": "6Y7arWuG",
+      "versionNumber": "20.0.4",
+      "filename": "modmenu-20.0.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6Y7arWuG/modmenu-20.0.4.jar",
+      "sha1": "b61cf1b1308149a4d5c220ac6854210a415a05c4",
+      "sha512": "00bb958327190bc82955491e1df1b92ba09c67c79805ef6fd3244f3fdb79570c6110476cf2b916fe44ddb67fae845b31227110059ea24f8acc6e53df9992ccb0",
+      "fileSize": 858881
+    }
+  },
+  "dependents": [
+    "CdTnUpve",
+    "ranjG9Zq"
+  ],
+  "optionalDependents": [
+    "2M01OLQq",
+    "59ypHk8x",
+    "61PI8Hzj",
+    "6txNkua3",
+    "9KawNmQc",
+    "9ggA4qiy",
+    "COZRUliI",
+    "Hl4ARA1z",
+    "OfKzpbRU",
+    "REfW2AEX",
+    "aC3cM3Vq",
+    "bIwuevmG",
+    "ewyjbmG4",
+    "ohNO6lps",
+    "pLxsKvNt"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

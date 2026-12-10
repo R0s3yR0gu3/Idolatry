@@ -1,0 +1,24 @@
+{
+  "name": "Cupboard",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "326652",
+      "slug": "cupboard",
+      "versionId": "8888959",
+      "versionNumber": "cupboard-fabric-26.2-4.2.jar",
+      "filename": "cupboard-fabric-26.2-4.2.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8888/959/cupboard-fabric-26.2-4.2.jar",
+      "sha1": "2657d96dc9adb6292f6c7a2bfc60d98f24321911",
+      "fileSize": 38808
+    }
+  },
+  "dependents": [
+    "969937"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

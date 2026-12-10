@@ -1,0 +1,23 @@
+{
+  "name": "Swinging Lanterns",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "3IOcW74j",
+      "slug": "swinging-lanterns",
+      "versionId": "UPusEBuM",
+      "versionNumber": "26.2-2.1.2",
+      "filename": "swinginglanterns-fabric-26.2-2.1.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3IOcW74j/versions/UPusEBuM/swinginglanterns-fabric-26.2-2.1.2.jar",
+      "sha1": "36aa6930bb01f0c4fb508a0d0ad6269f3a20efda",
+      "sha512": "3054fbfbe0372e905000a84a6f2b9a7caaceb9ce4d933de58698c9c09d0d30bdfe13489ffeda4844410df8649778397fa8d2921095342d0a3a6d61b5fd28f40c",
+      "fileSize": 1928072
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

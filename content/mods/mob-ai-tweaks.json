@@ -1,0 +1,23 @@
+{
+  "name": "Mob AI Tweaks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "egIM2bKK",
+      "slug": "mob-ai-tweaks",
+      "versionId": "CExkBTN8",
+      "versionNumber": "1.11.0-beta",
+      "filename": "mob-ai-tweaks-1.11.0-beta.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/egIM2bKK/versions/CExkBTN8/mob-ai-tweaks-1.11.0-beta.jar",
+      "sha1": "e1e8c095be07a01b3550599acd942a46089aa428",
+      "sha512": "087e3707fcb2cb6ba9e6ca6f60f4df0800283d287f68d062b27ea10dce26b60e181b4037d04e94d314c8e58c93c5c7e2f22de8ce82dce55d917dd5b691d0d88d",
+      "fileSize": 662431
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

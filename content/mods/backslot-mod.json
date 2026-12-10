@@ -1,0 +1,23 @@
+{
+  "name": "Backslot Mod",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "FaerFwHL",
+      "slug": "backslot-mod",
+      "versionId": "ZCIgfZ2X",
+      "versionNumber": "1.2.3",
+      "filename": "backslot-1.2.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/FaerFwHL/versions/ZCIgfZ2X/backslot-1.2.3.jar",
+      "sha1": "d2817c8dc31129ec76f365bb8a49c755cb4942d8",
+      "sha512": "a85b2915f246da0e6ef5269ddefa6d8b63ad75451003a7927c90ac71a2026d6b9934b26e1f1e18f1d9e5199243f11c6c8e3ddae3a795d5e4f700ce4193840273",
+      "fileSize": 222038
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

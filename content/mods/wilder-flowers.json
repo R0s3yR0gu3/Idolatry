@@ -1,0 +1,23 @@
+{
+  "name": "Wilder Flowers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "8lUQapTY",
+      "slug": "wilder-flowers",
+      "versionId": "oQ7h9QHa",
+      "versionNumber": "1.3.1+26.1.2-fabric",
+      "filename": "wilderflowers-1.3.1+26.1.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8lUQapTY/versions/oQ7h9QHa/wilderflowers-1.3.1%2B26.1.2-fabric.jar",
+      "sha1": "9bf9178fd626fdb8f33c672e63ad2b9288440fd6",
+      "sha512": "628898cf4c6577609ba7a391bfe8e23a652a0629171f6406e72eb95d36376ff8cefbc4271cd31b4ad5ca1ea966bf4a5a6fa48bd11499a2bf79626302bd79adf3",
+      "fileSize": 3143760
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

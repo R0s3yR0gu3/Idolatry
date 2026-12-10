@@ -1,0 +1,23 @@
+{
+  "name": "PaintingsGUI",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "NIWH14Fu",
+      "slug": "paintingsgui",
+      "versionId": "1HnsT0m5",
+      "versionNumber": "1.1",
+      "filename": "PaintingsGUI-1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NIWH14Fu/versions/1HnsT0m5/PaintingsGUI-1.1.jar",
+      "sha1": "c153bba7a33e9ff3a7083f822c01a6b0b947364a",
+      "sha512": "bd9c1935903cc8bf89c79d0d30f40f3070039d6663beffed41578323eecdbb755969471a6b2ab61d12be768f54c6a1ccaa29cc718aa1d254270b0170fb223221",
+      "fileSize": 59615
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

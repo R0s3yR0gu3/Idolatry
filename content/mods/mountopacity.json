@@ -1,0 +1,23 @@
+{
+  "name": "Mount Opacity",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ranjG9Zq",
+      "slug": "mountopacity",
+      "versionId": "36d0mLL6",
+      "versionNumber": "1.2.8",
+      "filename": "mountopacity-1.2.8+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ranjG9Zq/versions/36d0mLL6/mountopacity-1.2.8%2B26.2-fabric.jar",
+      "sha1": "ea68d259456eb01ac8a65099210a732dc0205888",
+      "sha512": "b2af8478d5e32f9e2efd3bec9d093d7800c5e0a98a3ab8f2f952fe7de4b7e334bf2f6e53a994006128b281707de5de87b0fbe04a292c67b9d5eca636dd8964ac",
+      "fileSize": 39735
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

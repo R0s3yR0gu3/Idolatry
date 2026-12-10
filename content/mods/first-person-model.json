@@ -1,0 +1,23 @@
+{
+  "name": "First-person Model",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "H5XMjpHi",
+      "slug": "first-person-model",
+      "versionId": "f4rPoQxS",
+      "versionNumber": "2.7.3",
+      "filename": "firstperson-fabric-2.7.3-mc26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/H5XMjpHi/versions/f4rPoQxS/firstperson-fabric-2.7.3-mc26.2.jar",
+      "sha1": "9a5f7f95c274ce2aa110cf19297426d63955b561",
+      "sha512": "ce2d3df367b431eb0db33c64c95dc281581ad51d15f4776f7b1d0076588eb001dd087b535006dc6c3b8dbf57ba79d2952fb3a0811d35a9ec776b012c958b6052",
+      "fileSize": 1526783
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

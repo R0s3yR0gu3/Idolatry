@@ -1,0 +1,23 @@
+{
+  "name": "Comforts",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "SaCpeal4",
+      "slug": "comforts",
+      "versionId": "FBaK3TtW",
+      "versionNumber": "16.0.0+26.2",
+      "filename": "comforts-fabric-16.0.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/SaCpeal4/versions/FBaK3TtW/comforts-fabric-16.0.0%2B26.2.jar",
+      "sha1": "0f8a685c3c537e36d7180cacbf56e0060dcb86fa",
+      "sha512": "77195c223a7f8d42fe8cc69a9a38907d04ba4804b8392c08d6cab5de1721e7bbfa5424ded2fa0e38b0b61a6df3cec607e5a7a2c168d2061dfb853a905c1e1ae5",
+      "fileSize": 963314
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

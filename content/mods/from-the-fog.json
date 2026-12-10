@@ -1,0 +1,23 @@
+{
+  "name": "From The Fog",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "p1WH6sHr",
+      "slug": "from-the-fog",
+      "versionId": "wdgA7oeY",
+      "versionNumber": "1.11.3",
+      "filename": "From-The-Fog-Forge-Fabric-26.2-v1.11.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/p1WH6sHr/versions/wdgA7oeY/From-The-Fog-Forge-Fabric-26.2-v1.11.3.jar",
+      "sha1": "64695fbacfea0dcf98ba302ae5c3c1bac4673692",
+      "sha512": "1ebaac58a0379f9f5ab094b06eb0c13b3de38ab854c94e5a2c1bedac8c013f9c073da3ea04027106a3e3624e8670918e35f058a99bfc3753bc21630d17b10e88",
+      "fileSize": 20540475
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

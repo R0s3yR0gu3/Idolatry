@@ -1,0 +1,23 @@
+{
+  "name": "Respawning Animals",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "WnwcSeWc",
+      "slug": "respawning-animals",
+      "versionId": "KqYxDgHK",
+      "versionNumber": "26.2.0",
+      "filename": "RespawningAnimals-v26.2.0-mc26.2.x-Fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/WnwcSeWc/versions/KqYxDgHK/RespawningAnimals-v26.2.0-mc26.2.x-Fabric.jar",
+      "sha1": "a912756836e9c46d01b97104ca3d82dcad353fbd",
+      "sha512": "b272833b69294ca02383a0188478686d73fa90f83eb3b394da15bfb2e241cdc213224a2980a8cd5d3a2c43b6388c7799b28361dd4bc1d4e5505aaa576b200fb2",
+      "fileSize": 48150
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Comforts Modernized",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "BJoffwm5",
+      "slug": "comforts-modernized",
+      "versionId": "uFrHNRj0",
+      "versionNumber": "1.1",
+      "filename": "Comforts Modernized - V1.1.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/BJoffwm5/versions/uFrHNRj0/Comforts%20Modernized%20-%20V1.1.zip",
+      "sha1": "34cc0542c57aedc727ea5d3cf8947a14904caa3c",
+      "sha512": "8c6fd801241a778356d5af6acf17de8c5b33bb20bfdb39c7439a3305793cf260c23a12dcc48cb6f72b1f57c68a0c5245efe5875f2f239fa5b5a97a972516ec04",
+      "fileSize": 72956
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

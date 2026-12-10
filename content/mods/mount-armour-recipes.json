@@ -1,0 +1,23 @@
+{
+  "name": "Mount Armour Recipes",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HM3X2rOS",
+      "slug": "mount-armour-recipes",
+      "versionId": "FtajtJGf",
+      "versionNumber": "1.0",
+      "filename": "Mount_Armour.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HM3X2rOS/versions/FtajtJGf/Mount_Armour.jar",
+      "sha1": "183d08f6c7fa51edf35d5a9de96e54051ca62af0",
+      "sha512": "3a9a4e6c902fb44732b5c70336d1c4046f573e5e35dd7e94f74137a55abf85210f20bed72da5c5067e10dfc5d5a8b12ee8c2531d950eb7e4431eed843411faf7",
+      "fileSize": 16729
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

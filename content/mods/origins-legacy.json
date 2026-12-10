@@ -1,0 +1,23 @@
+{
+  "name": "Origins: Legacy",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "mc1uvRn8",
+      "slug": "origins-legacy",
+      "versionId": "UKXPjMl8",
+      "versionNumber": "1.12.20+26.2",
+      "filename": "Origins-Legacy-1.12.20+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/mc1uvRn8/versions/UKXPjMl8/Origins-Legacy-1.12.20%2B26.2.jar",
+      "sha1": "24423e9cc7071f9cf932908bc3388b93f6e7fc0d",
+      "sha512": "426c69901a7243539ef2f77e0843f225c5da53e489d1f262a8f8306ae16babf290114ec39db556b39a38500c95c9155a266f03bbd678f540883b86419d11c6f6",
+      "fileSize": 2781860
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

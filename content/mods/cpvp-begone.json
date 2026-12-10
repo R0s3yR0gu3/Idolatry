@@ -1,0 +1,23 @@
+{
+  "name": "CPVP Begone",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "je9Cti5H",
+      "slug": "cpvp-begone",
+      "versionId": "HrO1cCrT",
+      "versionNumber": "1.0+mod",
+      "filename": "cpvp-begone-1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/je9Cti5H/versions/HrO1cCrT/cpvp-begone-1.0.jar",
+      "sha1": "f8ab80424ea92806d1df6a980794a1483652e6e1",
+      "sha512": "811a5114650287e55b29c439a55cbb9a81f99ff9714bedc353bbd4b60d96aad2878ca798c694f7cbdb67fe1423ed543093cb662abdecb3b0c84438b47630050b",
+      "fileSize": 3995
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

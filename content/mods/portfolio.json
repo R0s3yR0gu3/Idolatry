@@ -1,0 +1,23 @@
+{
+  "name": "Portfolio",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "2k6aLirX",
+      "slug": "portfolio",
+      "versionId": "DdIuoIBl",
+      "versionNumber": "1.6.0-fabric",
+      "filename": "portfolio-26.x-1.6.0-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/2k6aLirX/versions/DdIuoIBl/portfolio-26.x-1.6.0-fabric.jar",
+      "sha1": "c708f40c5919f148da5dc2741278caccb5e6d2d7",
+      "sha512": "bc9cb382ce793d89f8515f422fbbbee86ebd940a749780c33c230359b5e0ff6e64ffbb50b8a87a82d8acb3e96c461d4c025a3a48d6a04328af4d810055b72b93",
+      "fileSize": 1046115
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Asphodel API",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ZLBHdIxU",
+      "slug": "asphodel-api",
+      "versionId": "1vBwsrvA",
+      "versionNumber": "1.4.2+26.2-fabric",
+      "filename": "asphodel_api-1.4.2+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/1vBwsrvA/asphodel_api-1.4.2%2B26.2-fabric.jar",
+      "sha1": "b2dc0b0093733c9f8a7c4e6d65c644ab78f6823a",
+      "sha512": "41b9affb2612badaa8ce74b9d67f23780ab3822d7242a2feae1929b0fff4645a01785beee90e601e326db41aa72da389739867b73af29a0f787be977ccbf228e",
+      "fileSize": 445086
+    }
+  },
+  "dependents": [
+    "8lUQapTY"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

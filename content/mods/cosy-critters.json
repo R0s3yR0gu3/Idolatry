@@ -1,0 +1,23 @@
+{
+  "name": "Cosy Critters & Creepy Crawlies",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "61PI8Hzj",
+      "slug": "cosy-critters",
+      "versionId": "BrSfHZnf",
+      "versionNumber": "v0.3.3+26.2-fabric",
+      "filename": "cosycritters-0.3.3+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/61PI8Hzj/versions/BrSfHZnf/cosycritters-0.3.3%2B26.2-fabric.jar",
+      "sha1": "860807019ce141c63e49284bdccf953c6fdaec10",
+      "sha512": "20d78f5f4acf60eea1cb5b16cb5f6fa828f19a51881d7a776578fd6270ea7e925e1e2d0c8b46ef06d52697b82afd5a1414cae8bac07f378d0d8b36d109fe95af",
+      "fileSize": 103703
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

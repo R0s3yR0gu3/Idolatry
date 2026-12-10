@@ -1,0 +1,23 @@
+{
+  "name": "Fish 'N' Ships",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "dBB5hLnG",
+      "slug": "fish-n-ships",
+      "versionId": "xwv4UrGV",
+      "versionNumber": "mc26.2-1.1.2-fabric",
+      "filename": "fish_n_ships-fabric-26.2-1.1.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/dBB5hLnG/versions/xwv4UrGV/fish_n_ships-fabric-26.2-1.1.2.jar",
+      "sha1": "c20100423302549ccb9081f0060af2bb853a357c",
+      "sha512": "181b56e66ee9279e74e841228bb95b2c733c77af21cb538f541f7d49eecb951f131f37604beac121be38ad1d783eadf32e4c5eadcca626884c27382f97ed8ef9",
+      "fileSize": 1428017
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

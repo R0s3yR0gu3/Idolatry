@@ -1,0 +1,23 @@
+{
+  "name": "Enderscape",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "btCrWvHr",
+      "slug": "enderscape",
+      "versionId": "D3G0MA8K",
+      "versionNumber": "3.0.6+mc26.2",
+      "filename": "enderscape-fabric-3.0.6+mc26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/btCrWvHr/versions/D3G0MA8K/enderscape-fabric-3.0.6%2Bmc26.2.jar",
+      "sha1": "db06e9bd91c8a546e8de79c8d0786a6c940754d4",
+      "sha512": "6860d09e311bf87da6a106b247b66496684d70e615a811be346062f10e00148c38ad2138b620c9535c851aa131e44f65a16930c02e927af434fe4a09c1ab9cb5",
+      "fileSize": 104162014
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

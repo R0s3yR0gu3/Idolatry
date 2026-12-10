@@ -1,0 +1,23 @@
+{
+  "name": "Stonecutter Damage",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jzn0KNd6",
+      "slug": "stonecutter-damage",
+      "versionId": "kOvkjueu",
+      "versionNumber": "mcmeta-95-107_26.1-26.2+mod",
+      "filename": "stonecutter-damage-mcmeta-95-107_26.1-26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jzn0KNd6/versions/kOvkjueu/stonecutter-damage-mcmeta-95-107_26.1-26.2.jar",
+      "sha1": "32af7e7a2011daa28ec8de75d1ea8c0540590040",
+      "sha512": "badbb2d0344b601da5a83da3da204e408df86d6febae7880ef8d0f4754c4fd666f1f02b22dc0bbb3a76538f1ff735662922260d496fb226a30f543d2eb2cf308",
+      "fileSize": 24678
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

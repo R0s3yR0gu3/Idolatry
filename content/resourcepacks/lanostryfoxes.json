@@ -1,0 +1,23 @@
+{
+  "name": "Lanostry's foxes",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ASGfyE78",
+      "slug": "lanostryfoxes",
+      "versionId": "FBRMnCXM",
+      "versionNumber": "4.2",
+      "filename": "lanostry_foxes.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/ASGfyE78/versions/FBRMnCXM/lanostry_foxes.zip",
+      "sha1": "c6b6efe5a34cf85ba99c6099f7c052d71c2ef36f",
+      "sha512": "0028beda4f110f15f1a29dbbbe370c57b8bdf73aea832d3d38d1020d12b75a1408ee67de798a7ebaaeba5ac98485d4b2f064e8a45aeb08d11b9b89cb7715d44d",
+      "fileSize": 210573
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

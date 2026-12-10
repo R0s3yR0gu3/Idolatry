@@ -1,0 +1,23 @@
+{
+  "name": "Ghast Pedal! - Continued",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HfZcdZSA",
+      "slug": "ghast-pedal-continued",
+      "versionId": "czWzv8z0",
+      "versionNumber": "1.1b+26.2+mod",
+      "filename": "ghast-pedal-continued-1.1b.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HfZcdZSA/versions/czWzv8z0/ghast-pedal-continued-1.1b.jar",
+      "sha1": "3ae881c1db646681f6f880fe72a6b93f59632a37",
+      "sha512": "8130994713484c4e1276cb2f88920807588c7c9eced62a54a5070e6cfeb3c13823a6e8080fd45a76506ece7eeb6bb03b0ebe4380312d66353f73cd200c910a12",
+      "fileSize": 6439
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

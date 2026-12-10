@@ -1,0 +1,23 @@
+{
+  "name": "deepslate dubble",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "U0okx0Jo",
+      "slug": "deepslatedubble",
+      "versionId": "GbGMCzqV",
+      "versionNumber": "2.0.2+mod",
+      "filename": "deepslatedubble-2.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/U0okx0Jo/versions/GbGMCzqV/deepslatedubble-2.0.2.jar",
+      "sha1": "9111d0d4c24c5d15c1bbb6ffd3ddc0b4946b6d7c",
+      "sha512": "cc50ec881930f81f7af44b05c8a27e7b3e59417ecf050dd9feb7372258db85e122834ceb86a66f476627de7d0aeca4b230a2681da2bbffe0f8369aea5dcad57e",
+      "fileSize": 41625
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

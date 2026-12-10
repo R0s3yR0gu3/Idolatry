@@ -1,0 +1,23 @@
+{
+  "name": "Immersive Paintings",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "6txNkua3",
+      "slug": "immersive-paintings",
+      "versionId": "TNhRih9c",
+      "versionNumber": "0.8.2+26.2",
+      "filename": "immersive_paintings-fabric-26.2-0.8.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/6txNkua3/versions/TNhRih9c/immersive_paintings-fabric-26.2-0.8.2.jar",
+      "sha1": "0c7588eebabee89746f1e545402ea56cd053d62b",
+      "sha512": "126c41250c42ae9357204050ca5c222edfd9c5c36b38ef26da19944fdfa72e9fb3ac1b7262ce6cdee5d4bbceb7915d84a4954a2c71e3cea431faf78dbcb60703",
+      "fileSize": 5588888
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

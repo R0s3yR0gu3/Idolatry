@@ -1,0 +1,25 @@
+{
+  "name": "WalksyLib",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "7P86n6Vg",
+      "slug": "walksylib",
+      "versionId": "SMev9hsw",
+      "versionNumber": "2.0.8+26.2",
+      "filename": "WalksyLib-2.0.8+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7P86n6Vg/versions/SMev9hsw/WalksyLib-2.0.8%2B26.2.jar",
+      "sha1": "6a43d1791caa6d31b17d446bb50ba21cf5bc462d",
+      "sha512": "82ffe3d0f7e366e7256bf79d552a030658fb5e79c224727a938db919f9b968a567b4b40e090aec81bb4f24379713cb68e39eec238cce897288fab7cec29cf833",
+      "fileSize": 1969439
+    }
+  },
+  "dependents": [
+    "EGAnNC6p"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

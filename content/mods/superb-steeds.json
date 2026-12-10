@@ -1,0 +1,23 @@
+{
+  "name": "Superb Steeds",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "UIZkbR3j",
+      "slug": "superb-steeds",
+      "versionId": "9GLebK9m",
+      "versionNumber": "26.2-r2",
+      "filename": "superb-steeds-fabric-26.2-r2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/UIZkbR3j/versions/9GLebK9m/superb-steeds-fabric-26.2-r2.jar",
+      "sha1": "5773c65ef3d837b58bd356d1589708077e4bf29c",
+      "sha512": "8a50223f5e5e53c87e2e59266d803f23f7bc6facb0fc5abc22439171a7e1383cc1ac5bb1d43ef71755ac8531ac5a638b4156fcf11f08adaac5d60f258eea68e1",
+      "fileSize": 45949
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

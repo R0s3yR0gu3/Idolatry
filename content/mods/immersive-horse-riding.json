@@ -1,0 +1,23 @@
+{
+  "name": "Immersive Horse Riding",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "MmgRSJ2v",
+      "slug": "immersive-horse-riding",
+      "versionId": "K0WC2Eym",
+      "versionNumber": "2.0.0",
+      "filename": "immersive_horse_riding-26.2-Fabric-2.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/MmgRSJ2v/versions/K0WC2Eym/immersive_horse_riding-26.2-Fabric-2.0.0.jar",
+      "sha1": "02689466592d61612321f18fd5a6375f879596c1",
+      "sha512": "48dd29e775d7397a9ff3a1de082a28612e122b8e3e26ad4445d3d22f1503c643a38e889bd0724aa08e32a522018fa32705d062f645cf9e7ee8c110ce18ab6639",
+      "fileSize": 142824
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

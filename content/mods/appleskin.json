@@ -1,0 +1,23 @@
+{
+  "name": "AppleSkin",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "EsAfCjCV",
+      "slug": "appleskin",
+      "versionId": "uo5bAN1Y",
+      "versionNumber": "3.0.10+mc26.2",
+      "filename": "appleskin-fabric-mc26.2-3.0.10.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uo5bAN1Y/appleskin-fabric-mc26.2-3.0.10.jar",
+      "sha1": "03a635bae2c5a5e66825a35ff130242752054b32",
+      "sha512": "ddf31d8fe239f66760632606221a9ea55d31907a9f7f8667331929cad348457ec2199cb90d410ee1a06e36bafc01a3bf152a06fd3c9b9e46f50841240875832b",
+      "fileSize": 181627
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

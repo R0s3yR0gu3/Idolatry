@@ -1,0 +1,23 @@
+{
+  "name": "ModernFix-mVUS",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "TjSm1wrD",
+      "slug": "modernfix-mvus",
+      "versionId": "L57PZeYe",
+      "versionNumber": "5.27.21-build.1",
+      "filename": "modernfix-5.27.21-build.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/TjSm1wrD/versions/L57PZeYe/modernfix-5.27.21-build.1.jar",
+      "sha1": "3c0af7b7fc7728667ef190b998adf26828a1bab6",
+      "sha512": "29748d1008fc6d5483cf66b3180bcce761207b3978a8ee76cbf85a0cc96c2ae149da14b107a5d897dafbcb2ebff831894fcad27c9648f1f979e3ee4f5bd0e7fd",
+      "fileSize": 1173968
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Coal Nuggets",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "iINPdcjW",
+      "slug": "coal-nuggets",
+      "versionId": "kSAcawBp",
+      "versionNumber": "1.1.0+26.2",
+      "filename": "coalnuggets-fabric-1.1.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/iINPdcjW/versions/kSAcawBp/coalnuggets-fabric-1.1.0%2B26.2.jar",
+      "sha1": "9506930d47486bb67ecaf3fb85d52e1e4dd5ebe9",
+      "sha512": "9e31b22e63680c57d12fe38129f3031bbc8443ae76193f7eadc1f4d145fa8605117316d8eebb3daa2a9b391df0c355b6c3a0f4a8ab1d01672c4693513b7c8444",
+      "fileSize": 116541
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

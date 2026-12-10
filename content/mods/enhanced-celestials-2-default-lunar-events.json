@@ -1,0 +1,23 @@
+{
+  "name": "Enhanced Celestials 2: Default Lunar Events",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "19P0GlZk",
+      "slug": "enhanced-celestials-2-default-lunar-events",
+      "versionId": "fAJvYwrB",
+      "versionNumber": "4.0.0.7-fabric",
+      "filename": "Enhanced-Celestials-2-Default-Lunar-Events-Fabric-26.2-4.0.0.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/19P0GlZk/versions/fAJvYwrB/Enhanced-Celestials-2-Default-Lunar-Events-Fabric-26.2-4.0.0.7.jar",
+      "sha1": "f3e563debe05c70477b8f7de3803383b7ab16b03",
+      "sha512": "f5b3b80615991ce113dda840811c77c28a8434d25ca0694c25f0e59b06e0f6070f9642e049025a6ef24e8e7cf455d78e32b635e9917817b79a6492291a0f5ce2",
+      "fileSize": 1507077
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

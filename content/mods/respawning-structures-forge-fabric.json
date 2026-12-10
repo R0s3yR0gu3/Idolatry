@@ -1,0 +1,22 @@
+{
+  "name": "Respawning Structures",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "969937",
+      "slug": "respawning-structures-forge-fabric",
+      "versionId": "9795633",
+      "versionNumber": "respawningstructures-fabric-26.2-4.6.jar",
+      "filename": "respawningstructures-fabric-26.2-4.6.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9795/633/respawningstructures-fabric-26.2-4.6.jar",
+      "sha1": "789146c60a9a6f116a8e9d93d64339004a3f4ec4",
+      "fileSize": 82665
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

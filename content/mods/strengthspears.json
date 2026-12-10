@@ -1,0 +1,23 @@
+{
+  "name": "StrengthSpears",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "FopNqsgQ",
+      "slug": "strengthspears",
+      "versionId": "XZGzoooQ",
+      "versionNumber": "1.0.0",
+      "filename": "strengthspears-1.0.0-unobfuscated.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/FopNqsgQ/versions/XZGzoooQ/strengthspears-1.0.0-unobfuscated.jar",
+      "sha1": "0c52f3a719c2cc7703c0962c5f08893bd588d704",
+      "sha512": "7f1eed409f6ac8e7d2d1ba435dfea0b4f109e3a1a041ca3e0e382928e0e5beea6ced2c4f9e9777b9f845fed9a06c8c1f11f9317d6c0715d6cfca577e3a05c75e",
+      "fileSize": 12045
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

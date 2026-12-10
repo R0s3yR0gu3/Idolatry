@@ -1,0 +1,25 @@
+{
+  "name": "Hybrid API [HAPI]",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "yv9f5EAG",
+      "slug": "hybrid-api",
+      "versionId": "1K9qFrsI",
+      "versionNumber": "mc26.2-1.2.1-fabric",
+      "filename": "hapi-fabric-26.2-1.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/yv9f5EAG/versions/1K9qFrsI/hapi-fabric-26.2-1.2.1.jar",
+      "sha1": "c2521c5472b015aed046f4e0e94fe03783ae7212",
+      "sha512": "cb7150c42fea81072b7787672fc6aa71574ace6324968595c85eb063489acdc33c2e83ac1f6050c7bef779adb28560f5455020a69689fb8cd684578b8b192fb6",
+      "fileSize": 783462
+    }
+  },
+  "dependents": [
+    "dBB5hLnG"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

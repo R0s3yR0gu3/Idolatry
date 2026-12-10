@@ -1,0 +1,23 @@
+{
+  "name": "Shield Banner Fix",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "XTAy8Fqs",
+      "slug": "shield-banner-fix",
+      "versionId": "tyVroQHB",
+      "versionNumber": "26.2.0.1",
+      "filename": "ShieldBannerFix-fabric-MC26.2-26.2.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/XTAy8Fqs/versions/tyVroQHB/ShieldBannerFix-fabric-MC26.2-26.2.0.1.jar",
+      "sha1": "33fc6921036369eccfaeb1c2294b37f2b785c6ee",
+      "sha512": "cc02da87ecdea8f2eb06d71541efb7aebe16ba549dd1f546a6719b85667317e68cc84d19a6fb5bd745ed79968e43acbeb6ce2dae727c97422012d46cd7958209",
+      "fileSize": 37617
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

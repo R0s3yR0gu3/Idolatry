@@ -1,0 +1,176 @@
+{
+  "categories": {
+    "minecraft:crafting": {
+      "enabled": true,
+      "priority": 1
+    },
+    "minecraft:furnace_burning": {
+      "enabled": true,
+      "priority": 50
+    },
+    "rrv:block_tag": {
+      "enabled": false,
+      "priority": 101
+    },
+    "rrv:item_tag": {
+      "enabled": true,
+      "priority": 100
+    },
+    "minecraft:composting": {
+      "enabled": true,
+      "priority": 50
+    },
+    "minecraft:brewing": {
+      "enabled": true,
+      "priority": 2
+    },
+    "minecraft:campfire_cooking": {
+      "enabled": true,
+      "priority": 3
+    },
+    "minecraft:furnace_blasting": {
+      "enabled": true,
+      "priority": 4
+    },
+    "minecraft:furnace_smelting": {
+      "enabled": true,
+      "priority": 5
+    },
+    "minecraft:furnace_smoking": {
+      "enabled": true,
+      "priority": 6
+    },
+    "minecraft:smithing": {
+      "enabled": true,
+      "priority": 7
+    },
+    "minecraft:stonecutting": {
+      "enabled": true,
+      "priority": 8
+    },
+    "create:automatic_brewing": {
+      "enabled": true,
+      "priority": 9
+    },
+    "create:automatic_packing": {
+      "enabled": true,
+      "priority": 10
+    },
+    "create:automatic_shapeless": {
+      "enabled": true,
+      "priority": 11
+    },
+    "create:block_cutting": {
+      "enabled": true,
+      "priority": 12
+    },
+    "create:crushing": {
+      "enabled": true,
+      "priority": 13
+    },
+    "create:deploying": {
+      "enabled": true,
+      "priority": 14
+    },
+    "create:draining": {
+      "enabled": true,
+      "priority": 15
+    },
+    "create:fan_blasting": {
+      "enabled": true,
+      "priority": 16
+    },
+    "create:fan_haunting": {
+      "enabled": true,
+      "priority": 17
+    },
+    "create:fan_smoking": {
+      "enabled": true,
+      "priority": 18
+    },
+    "create:fan_washing": {
+      "enabled": true,
+      "priority": 19
+    },
+    "create:item_application": {
+      "enabled": true,
+      "priority": 20
+    },
+    "create:mechanical_crafting": {
+      "enabled": true,
+      "priority": 21
+    },
+    "create:milling": {
+      "enabled": true,
+      "priority": 22
+    },
+    "create:mixing": {
+      "enabled": true,
+      "priority": 23
+    },
+    "create:mystery_conversion": {
+      "enabled": true,
+      "priority": 24
+    },
+    "create:packing": {
+      "enabled": true,
+      "priority": 25
+    },
+    "create:pressing": {
+      "enabled": true,
+      "priority": 26
+    },
+    "create:sandpaper_polishing": {
+      "enabled": true,
+      "priority": 27
+    },
+    "create:sawing": {
+      "enabled": true,
+      "priority": 28
+    },
+    "create:sequenced_assembly": {
+      "enabled": true,
+      "priority": 29
+    },
+    "create:spout_filling": {
+      "enabled": true,
+      "priority": 30
+    },
+    "enderscape:rustle": {
+      "enabled": true,
+      "priority": 31
+    },
+    "enderscape:void_lachryma": {
+      "enabled": true,
+      "priority": 32
+    },
+    "modestmagic:enchanting": {
+      "enabled": true,
+      "priority": 33
+    },
+    "modestmagic:infusing": {
+      "enabled": true,
+      "priority": 34
+    },
+    "modestmagic:summoning": {
+      "enabled": true,
+      "priority": 35
+    },
+    "rrv:anvil_combining": {
+      "enabled": true,
+      "priority": 36
+    },
+    "rrv:world_interaction": {
+      "enabled": true,
+      "priority": 37
+    },
+    "minecraft:entity_loot": {
+      "enabled": true,
+      "priority": 4
+    },
+    "minecraft:villager_trading": {
+      "enabled": true,
+      "priority": 10
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Forgiving Void",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1vkzEZjE",
+      "slug": "forgiving-void",
+      "versionId": "rGLo1kRe",
+      "versionNumber": "26.2.0.2+fabric-26.2",
+      "filename": "forgivingvoid-fabric-26.2-26.2.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1vkzEZjE/versions/rGLo1kRe/forgivingvoid-fabric-26.2-26.2.0.2.jar",
+      "sha1": "0365c5d62ea2bbc9c1a6bbb5c0f22d0fb1918f66",
+      "sha512": "008771b588a834b309b3d144059a3c67faa32d23aa967c60a57392b01b80f09f8098a1646d247ed9eb830947a24fe77b1e4b037207767777eccee6519e82adac",
+      "fileSize": 175173
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

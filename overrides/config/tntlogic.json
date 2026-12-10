@@ -1,0 +1,12 @@
+{
+  "maxFallingBlocksPerExplosion": 2500,
+  "enableLargeStructuresCollapse": true,
+  "physicsScatteringForce": 0.2,
+  "instabilityRadius": 5,
+  "maxCollapseRadius": 32,
+  "scanHeightAboveExplosion": 16,
+  "looseBlockChance": 0.35,
+  "dropExcessBlocksAsItems": false,
+  "containerCollapseMode": "FALL",
+  "configVersion": 2
+}

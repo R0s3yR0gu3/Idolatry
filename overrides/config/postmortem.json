@@ -1,0 +1,13 @@
+{
+  "break_after_minutes": 5,
+  "placement_horizontal_search": 8,
+  "placement_vertical_search": 8,
+  "placement_void_search": 64,
+  "placement_void_step": 8,
+  "store_experience": true,
+  "stored_experience_percent": -1,
+  "memorial_location_message": true,
+  "greyscale_skins": false,
+  "named_statue_skins": true,
+  "debug": false
+}

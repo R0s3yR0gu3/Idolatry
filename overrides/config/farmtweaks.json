@@ -1,0 +1,28 @@
+{
+  "fastLeafDecay": true,
+  "leafDecaySpeed": 3,
+  "allowAlternateHarvest": true,
+  "rangedAlternateHarvest": true,
+  "cropExperience": true,
+  "allowFarmlandTrampling": false,
+  "smartPathMaking": true,
+  "allowReplenishment": true,
+  "enhancedBonemeal": true,
+  "saplingsGrowSwampTrees": true,
+  "nonBonemealableBlocks": [
+    "minecraft:wither_rose",
+    "minecraft:torchflower",
+    "minecraft:pitcher_plant"
+  ],
+  "dispensableItems": [
+    "minecraft:wheat_seeds",
+    "minecraft:beetroot_seeds",
+    "minecraft:carrot",
+    "minecraft:potato",
+    "minecraft:melon_seeds",
+    "minecraft:pumpkin_seeds",
+    "minecraft:pitcher_pod",
+    "minecraft:torchflower_seeds",
+    "minecraft:nether_wart"
+  ]
+}

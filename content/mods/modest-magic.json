@@ -1,0 +1,23 @@
+{
+  "name": "Modest Magic",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "sWRvoDiO",
+      "slug": "modest-magic",
+      "versionId": "FYNOIJ7G",
+      "versionNumber": "1.4.2-26.1.2-fabric",
+      "filename": "modestmagic-fabric-26.1.2-1.4.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/sWRvoDiO/versions/FYNOIJ7G/modestmagic-fabric-26.1.2-1.4.2.jar",
+      "sha1": "422ba05c3f9cd05cf1a555ef8983c4de15d3630e",
+      "sha512": "1e6484738172fea993acdb7f750ca5ff222bfa1499f47b4a825ff7481707a243992a2b3e35f2852b985a7f841494372959bf7bd81e2cf2cb7a9e694bce880e4b",
+      "fileSize": 458064
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

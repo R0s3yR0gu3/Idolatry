@@ -1,0 +1,23 @@
+{
+  "name": "Brush & Juice",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ulXVKXEC",
+      "slug": "brush-and-juice",
+      "versionId": "ifftiiBx",
+      "versionNumber": "7.3.1",
+      "filename": "Brush & Juice.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/ulXVKXEC/versions/ifftiiBx/Brush%20%26%20Juice.zip",
+      "sha1": "53c15b40a5baf46dc5ca5ca5a0edead697eb917c",
+      "sha512": "7e92ba4806aecd6e09fe2afc07fb1ee856a5fe102623a3f32ea3dc760f78850cfbde690e0813e3f90f071eafbcefe1e9f96807d4228b8cce0fd4afa095a09274",
+      "fileSize": 581552
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

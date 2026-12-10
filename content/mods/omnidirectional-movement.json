@@ -1,0 +1,23 @@
+{
+  "name": "Omnidirectional Movement",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "FK8ma0OQ",
+      "slug": "omnidirectional-movement",
+      "versionId": "drhKBJtc",
+      "versionNumber": "1.2-OVERHAUL+26.2-fabric",
+      "filename": "omni-1.2-OVERHAUL+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/FK8ma0OQ/versions/drhKBJtc/omni-1.2-OVERHAUL%2B26.2-fabric.jar",
+      "sha1": "1dbc2ad6c786710bc8e0ac6f5cc6582a90aefdd0",
+      "sha512": "f0640321f6ab5c780f29d0c70d888608b4ce398504fc4f3695b994a3008a6a511fca773e9d1b889db1b081f96801cd84f7c9749e6e07ce42850c2bf68d6bb13e",
+      "fileSize": 56064
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

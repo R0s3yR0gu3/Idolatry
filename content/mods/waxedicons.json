@@ -1,0 +1,23 @@
+{
+  "name": "WaxedIcons",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pC9ELBuh",
+      "slug": "waxedicons",
+      "versionId": "ye2b3toA",
+      "versionNumber": "1.2+26.2",
+      "filename": "WaxedIcons-1.2+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pC9ELBuh/versions/ye2b3toA/WaxedIcons-1.2%2B26.2.jar",
+      "sha1": "36947d348abaaa05195f82d26f96b53948af5854",
+      "sha512": "86453e2a679410f23fdf9a7b29f98ba4cc3d507d4bce24bbb05d4dc64bcd51e166a36168c7bc3b3c2681446bd52e7ac4d799784ed0a2febf357a9774eae99628",
+      "fileSize": 60705
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

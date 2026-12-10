@@ -1,0 +1,23 @@
+{
+  "name": "Enhanced Celestials 2: Shader Support",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "6cEnKtmZ",
+      "slug": "enhanced-celestials-2-shader-support",
+      "versionId": "FBj4tNg0",
+      "versionNumber": "4.0.0.5-fabric",
+      "filename": "Enhanced-Celestials-2-Shaders-Fabric-26.2-4.0.0.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/6cEnKtmZ/versions/FBj4tNg0/Enhanced-Celestials-2-Shaders-Fabric-26.2-4.0.0.5.jar",
+      "sha1": "0279e01817c6d50aa6443f784f6ef890c8048965",
+      "sha512": "4fdf12707a340e9e376c3fae7e54f9621fade3b569b098a09bf34a81cc2e86728edb135e6ae03c9e65548f4e26aba6efb3cbc616973119595083edb3316c31be",
+      "fileSize": 117044
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

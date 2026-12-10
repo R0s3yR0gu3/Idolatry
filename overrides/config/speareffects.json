@@ -1,0 +1,386 @@
+{
+  "format": 2,
+  "categories": {
+    "General": {
+      "groups": {
+        "General": {
+          "expanded": true,
+          "options": {
+            "Mod Enabled": true,
+            "Show Own Effects": true,
+            "Hide in First Person": true,
+            "Pixel Resolution": 48
+          }
+        },
+        "Ghost Effects": {
+          "expanded": true,
+          "options": {
+            "Fade Over Time": true,
+            "Fading Life Time": 10,
+            "Capture Interval": 2,
+            "Use Player Skin": false
+          }
+        },
+        "Ghost Disperse": {
+          "expanded": true,
+          "options": {
+            "Disperse Enabled": false,
+            "Disperse Speed": 1.5,
+            "Disperse Max Distance": 1.0
+          }
+        },
+        "Ghost Model": {
+          "expanded": true,
+          "options": {
+            "Filled Model Enabled": true,
+            "Filled Model Color": {
+              "r": 137,
+              "g": 0,
+              "b": 255,
+              "a": 150,
+              "value": -1769406209,
+              "hue": 0.75620914,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Wireframe Enabled": true,
+            "Wireframe Color": {
+              "r": 100,
+              "g": 0,
+              "b": 255,
+              "a": 150,
+              "value": -1771831041,
+              "hue": 0.7320261,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Wireframe Thickness": 2.0
+          }
+        }
+      }
+    },
+    "Lunge Effects": {
+      "groups": {
+        "Lunge": {
+          "expanded": true,
+          "options": {
+            "Lunge Effects Enabled": true,
+            "Ghost Enabled": false,
+            "Fade Over Time": true
+          }
+        },
+        "Wind Streaks": {
+          "expanded": true,
+          "options": {
+            "Wind Streaks Enabled": false,
+            "Wind Streak Color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255,
+              "value": -1,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Streak Count": 3,
+            "Streak Lifetime": 8,
+            "Streak Length": 1.0,
+            "Streak Line Width": 3.0
+          }
+        },
+        "Droplet Trail": {
+          "expanded": true,
+          "options": {
+            "Droplets Enabled": true,
+            "Droplet Color": {
+              "r": 150,
+              "g": 50,
+              "b": 255,
+              "a": 255,
+              "value": -6933761,
+              "hue": 0.7479675,
+              "saturation": 0.8039216,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Droplet Size": 0.15,
+            "Droplet Count": 3,
+            "Droplet Lifetime": 20
+          }
+        },
+        "Heart": {
+          "expanded": true,
+          "options": {
+            "Heart Enabled": false,
+            "Heart Color": {
+              "r": 255,
+              "g": 100,
+              "b": 150,
+              "a": 220,
+              "value": -587242346,
+              "hue": 0.94623655,
+              "saturation": 0.60784316,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Heart Lifetime": 15,
+            "Heart Max Radius": 1.5,
+            "Heart Line Width": 1.5,
+            "Heart Capture Interval": 2
+          }
+        },
+        "Ring": {
+          "expanded": true,
+          "options": {
+            "Ring Enabled": false,
+            "Ring Color": {
+              "r": 0,
+              "g": 200,
+              "b": 255,
+              "a": 255,
+              "value": -16725761,
+              "hue": 0.53594774,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Ring Lifetime": 15,
+            "Ring Max Radius": 1.5,
+            "Ring Line Width": 1.5,
+            "Ring Segments": 64,
+            "Ring Capture Interval": 2
+          }
+        },
+        "Star": {
+          "expanded": true,
+          "options": {
+            "Star Enabled": false,
+            "Star Color": {
+              "r": 255,
+              "g": 220,
+              "b": 50,
+              "a": 220,
+              "value": -587211726,
+              "hue": 0.13821138,
+              "saturation": 0.8039216,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Star Lifetime": 15,
+            "Star Max Radius": 1.5,
+            "Star Line Width": 1.5,
+            "Star Points": 5,
+            "Inner Radius Fraction": 0.4,
+            "Star Capture Interval": 2
+          }
+        },
+        "Lightning Arcs": {
+          "expanded": true,
+          "options": {
+            "Lightning Arcs Enabled": false,
+            "Arc Color": {
+              "r": 255,
+              "g": 240,
+              "b": 80,
+              "a": 220,
+              "value": -587206576,
+              "hue": 0.15238096,
+              "saturation": 0.6862745,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Arc Count": 2,
+            "Arc Lifetime": 8,
+            "Arc Line Width": 3.0
+          }
+        }
+      }
+    },
+    "Charge Effects": {
+      "groups": {
+        "Charge Effect": {
+          "expanded": true,
+          "options": {
+            "Charge Effect Enabled": false,
+            "Ghost Enabled": false,
+            "Min Velocity": 0.26,
+            "Fade Over Time": true
+          }
+        },
+        "Wind Streaks": {
+          "expanded": true,
+          "options": {
+            "Wind Streaks Enabled": false,
+            "Wind Streak Color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255,
+              "value": -1,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Streak Count": 3,
+            "Streak Lifetime": 8,
+            "Streak Length": 1.0,
+            "Streak Line Width": 3.0
+          }
+        },
+        "Droplet Trail": {
+          "expanded": true,
+          "options": {
+            "Droplets Enabled": false,
+            "Droplet Color": {
+              "r": 150,
+              "g": 50,
+              "b": 255,
+              "a": 255,
+              "value": -6933761,
+              "hue": 0.7479675,
+              "saturation": 0.8039216,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Droplet Size": 0.15,
+            "Droplet Count": 3,
+            "Droplet Lifetime": 20
+          }
+        },
+        "Heart": {
+          "expanded": true,
+          "options": {
+            "Heart Enabled": false,
+            "Heart Color": {
+              "r": 255,
+              "g": 100,
+              "b": 150,
+              "a": 220,
+              "value": -587242346,
+              "hue": 0.94623655,
+              "saturation": 0.60784316,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Heart Lifetime": 15,
+            "Heart Max Radius": 1.5,
+            "Heart Line Width": 1.5,
+            "Heart Capture Interval": 2
+          }
+        },
+        "Ring": {
+          "expanded": true,
+          "options": {
+            "Ring Enabled": false,
+            "Ring Color": {
+              "r": 0,
+              "g": 200,
+              "b": 255,
+              "a": 255,
+              "value": -16725761,
+              "hue": 0.53594774,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Ring Lifetime": 15,
+            "Ring Max Radius": 1.5,
+            "Ring Line Width": 1.5,
+            "Ring Segments": 64,
+            "Ring Capture Interval": 2
+          }
+        },
+        "Star": {
+          "expanded": true,
+          "options": {
+            "Star Enabled": false,
+            "Star Color": {
+              "r": 255,
+              "g": 220,
+              "b": 50,
+              "a": 220,
+              "value": -587211726,
+              "hue": 0.13821138,
+              "saturation": 0.8039216,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Star Lifetime": 15,
+            "Star Max Radius": 1.5,
+            "Star Line Width": 1.5,
+            "Star Points": 5,
+            "Inner Radius Fraction": 0.4,
+            "Star Capture Interval": 2
+          }
+        },
+        "Lightning Arcs": {
+          "expanded": true,
+          "options": {
+            "Lightning Arcs Enabled": false,
+            "Arc Color": {
+              "r": 255,
+              "g": 240,
+              "b": 80,
+              "a": 220,
+              "value": -587206576,
+              "hue": 0.15238096,
+              "saturation": 0.6862745,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Arc Count": 2,
+            "Arc Lifetime": 8,
+            "Arc Line Width": 3.0
+          }
+        }
+      }
+    }
+  }
+}

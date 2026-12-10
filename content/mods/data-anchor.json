@@ -1,0 +1,27 @@
+{
+  "name": "Data Anchor",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "z2XEADmE",
+      "slug": "data-anchor",
+      "versionId": "kP6J65Se",
+      "versionNumber": "5.0.0.5-fabric",
+      "filename": "dataanchor-fabric-26.2-5.0.0.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/z2XEADmE/versions/kP6J65Se/dataanchor-fabric-26.2-5.0.0.5.jar",
+      "sha1": "20445d95060f7d177e43df1635f7c21c06bd1d50",
+      "sha512": "95f6ea1bbf87e76b89af7b44413d2e4ca6a1431a990430872394caf72b06c67f2b194b6bcbd082dad209bf12a27725880f4f7700a097de29d0c11337f661f4e4",
+      "fileSize": 132362
+    }
+  },
+  "dependents": [
+    "19P0GlZk",
+    "6cEnKtmZ",
+    "ugCWUHV9"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

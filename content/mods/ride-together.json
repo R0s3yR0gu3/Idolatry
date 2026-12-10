@@ -1,0 +1,23 @@
+{
+  "name": "Ride Together",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "5OpfEtF0",
+      "slug": "ride-together",
+      "versionId": "bksKy6z1",
+      "versionNumber": "1.0.3-26.2",
+      "filename": "ridetogether-fabric-1.0.3-26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5OpfEtF0/versions/bksKy6z1/ridetogether-fabric-1.0.3-26.2.jar",
+      "sha1": "4bc264a310b553b77e5ce16931e7345d7fba2f5f",
+      "sha512": "d6790b9755967060cc6a455496c030a5447c1a32195dd46b38b9edf2e2f6faf45b6127f91ac93b96d335f42895c832150b845a503bc93599aed2b44f643fc5e7",
+      "fileSize": 10652
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Offgrid",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vvgTqF0n",
+      "slug": "offgrid",
+      "versionId": "Zf1BRDSD",
+      "versionNumber": "1.0.7+26.2-fabric",
+      "filename": "offgrid-fabric-1.0.7+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vvgTqF0n/versions/Zf1BRDSD/offgrid-fabric-1.0.7%2B26.2.jar",
+      "sha1": "9149fb43f5cb83b4b974dbd49e905fd470a9368e",
+      "sha512": "6f120f6057ebf3aa69cb4856a4c9cfc86fefc14694106396e6c962d28ca29d29377f22c95e4cf91a72fc8adb8c1abe51d22f850f41d3f95b1c773ead056de79d",
+      "fileSize": 793519
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
