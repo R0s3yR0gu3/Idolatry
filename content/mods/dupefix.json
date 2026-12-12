@@ -1,0 +1,23 @@
+{
+  "name": "Dupe Fix",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1h0il2JD",
+      "slug": "dupefix",
+      "versionId": "JHZhVXBQ",
+      "versionNumber": "1.1.1+26.2",
+      "filename": "panda-anti-dupe-1.1.1+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1h0il2JD/versions/JHZhVXBQ/panda-anti-dupe-1.1.1%2B26.2.jar",
+      "sha1": "ad7eb6c01eb0062835ded3e00449efddab6d7bbf",
+      "sha512": "13cfd147a9637562c4b80883238c8c9e6657cbf43356330ef53f02e275b9494445e3c8fa1b83ec5adfda409a266121e8a3c97e111c7361c3f015c185a875a81c",
+      "fileSize": 29912
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

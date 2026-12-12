@@ -1,0 +1,23 @@
+{
+  "name": "Recreative",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "EBWdtRFr",
+      "slug": "recreative",
+      "versionId": "FzE92rDW",
+      "versionNumber": "3.2.0+26.2-fabric",
+      "filename": "recreative-3.2.0+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/EBWdtRFr/versions/FzE92rDW/recreative-3.2.0%2B26.2-fabric.jar",
+      "sha1": "caa51fa3a0c29b5bb285d02f519ae50198ab1457",
+      "sha512": "41977484e0e83b2d4d0e7dd307db706e597b224edb718be35965ac88bd707f2a19bf936b28214f4ecd20a801c382a6f797608c2000af45f35f2ccbbbb62e744f",
+      "fileSize": 232909
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

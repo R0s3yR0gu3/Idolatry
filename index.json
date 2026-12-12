@@ -125,6 +125,10 @@
       "sha1": "1035373ad04dc63fc8e9b02a6b20104330ffcf7f"
     },
     {
+      "path": "content/mods/dupefix.json",
+      "sha1": "f25084e5e12e6a1d20ada6d960b9c45401fcb3e8"
+    },
+    {
       "path": "content/mods/elytra-physics.json",
       "sha1": "cefa3d3cfae8a06e101f102b781f120d97b22165"
     },
@@ -158,7 +162,7 @@
     },
     {
       "path": "content/mods/fabric-api.json",
-      "sha1": "acebbf178805046e8b63f6788bd6b8af6cd54f71"
+      "sha1": "4df79608f2a62b0e92f614a12d4bd691f6d8dae0"
     },
     {
       "path": "content/mods/fabric-language-kotlin.json",
@@ -278,7 +282,7 @@
     },
     {
       "path": "content/mods/modmenu.json",
-      "sha1": "1ff5b0f1b9d8cd6d95078e49302b66c7f87daca0"
+      "sha1": "b48bba00b89a6da0d66fa39fc948d0f8f87fb43a"
     },
     {
       "path": "content/mods/mooshroom-tweaks.json",
@@ -333,6 +337,10 @@
       "sha1": "49a9073f9aa3445b3b39e0ff4dc0f58101eaec91"
     },
     {
+      "path": "content/mods/phantoms.json",
+      "sha1": "5c3d397c33bda1a2599c9a49ea6a56246ef0b87d"
+    },
+    {
       "path": "content/mods/picturesque.json",
       "sha1": "c782e4e9168940e22ebeeff44fce34724782da27"
     },
@@ -353,12 +361,24 @@
       "sha1": "4dcba23b82fcb719f1bcec1930531a31f4880ff9"
     },
     {
+      "path": "content/mods/recreative.json",
+      "sha1": "c6e18e6d7e977e98a72f776418b94f7894fe3ba0"
+    },
+    {
+      "path": "content/mods/reliable-advancements.json",
+      "sha1": "cf2913990b2e6e855f9055c7c49ed8cbe401bacc"
+    },
+    {
       "path": "content/mods/reliable-recipes.json",
       "sha1": "7c378c7ed413fe6cb9dcc749d1258b4ecde9ac2b"
     },
     {
       "path": "content/mods/reliable-remover.json",
       "sha1": "275004a07e35b39b399ffc700fae01141236bc34"
+    },
+    {
+      "path": "content/mods/reliable-replacer.json",
+      "sha1": "8e0afe39039ba3a4694e1ac98ab6344b290105b9"
     },
     {
       "path": "content/mods/respawning-animals.json",
@@ -498,7 +518,7 @@
     },
     {
       "path": "content/mods/yacl.json",
-      "sha1": "1a5caf5ff0454db737737a94fd5f3826e040e449"
+      "sha1": "912a30b6be6ce92938aa80f232bf34c3d11073e3"
     },
     {
       "path": "content/mods/zconfig.json",
@@ -543,6 +563,14 @@
     {
       "path": "overrides/config/MouseTweaks.cfg",
       "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794"
+    },
+    {
+      "path": "overrides/config/PandaAntiDupe.json",
+      "sha1": "8f69ffe9ff2ad644b4320803becba4ea05d2c243"
+    },
+    {
+      "path": "overrides/config/PandaNerfPhantoms.json",
+      "sha1": "b513f266936b1e2b7e537684bec6605e353570b4"
     },
     {
       "path": "overrides/config/WalksyLib/walksylib.json",
@@ -686,15 +714,15 @@
     },
     {
       "path": "overrides/config/enhancedcelestials2core/translations-cache/en_us.json",
-      "sha1": "ec1bffcb569139711c9664813c11877283857ab2"
+      "sha1": "97f1c180ec60a08967ac8e649e4981cae517f4fe"
     },
     {
       "path": "overrides/config/enhancedcelestials2defaultlunarevents/translations-cache/en_us.json",
-      "sha1": "2431c9cd8f8d1ce4437c01cf6cc9d9a10d1aab24"
+      "sha1": "dc58aff508355a49f9cdec128b6ce03849316e24"
     },
     {
       "path": "overrides/config/enhancedcelestials2shaders/translations-cache/en_us.json",
-      "sha1": "2a7402dd7e8db116342e3a327031abc2cdb9e4c6"
+      "sha1": "94548ec4b8af0cc041b838ded1c8b205346a4033"
     },
     {
       "path": "overrides/config/fancymenu/custom_gui_screens.txt",
@@ -854,7 +882,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "fe309c16df7da639c293194409e1cbcb9fd5b95f"
+      "sha1": "b9ef5b5283b3a78b91a08a388538f57b1280e7a0"
     },
     {
       "path": "overrides/config/lithostitched.json",
@@ -977,6 +1005,18 @@
       "sha1": "1de56a9166592b5150001cd5ab4e65c312284d71"
     },
     {
+      "path": "overrides/config/recreative/example_tabs.json.disabled",
+      "sha1": "91b00f35d0dc1b4cb00989a1aeac37052c069866"
+    },
+    {
+      "path": "overrides/config/recreative_settings.json",
+      "sha1": "8eb514d9af32a7a5f25289a6a571eac205325e77"
+    },
+    {
+      "path": "overrides/config/reliable_advancements.json",
+      "sha1": "6f07274f14e90332b7ef43f73a2f825a7e1b105f"
+    },
+    {
       "path": "overrides/config/reliable_recipes.json",
       "sha1": "383d48e93e779d7064fb6f7de087a7b40bc76513"
     },
@@ -991,6 +1031,18 @@
     {
       "path": "overrides/config/reliable_remover/removal_example.json.disabled",
       "sha1": "c24a0c8204ebf3f29a475b8157416b0fb233f1ba"
+    },
+    {
+      "path": "overrides/config/reliable_replacer.json",
+      "sha1": "1133f4e856244f84d12c590f7672524cd4f98cb4"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/example_rules.json.disabled",
+      "sha1": "1f9bf65ba5406180239d9a82a9b6b5c6e95e46ba"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/swapper.json",
+      "sha1": "90f90af2c9542d2b6bcfd0b0c9e8a90237a82e48"
     },
     {
       "path": "overrides/config/respawningstructures.json",
@@ -1018,7 +1070,7 @@
     },
     {
       "path": "overrides/config/scalablelux.properties",
-      "sha1": "cc635944faf8b49e2877e20c4d4c5c932d1a52b2"
+      "sha1": "8218ce90babdf64b5483340e531b1effcf2994d8"
     },
     {
       "path": "overrides/config/scholar-client.toml",
@@ -1182,7 +1234,7 @@
     },
     {
       "path": "overrides/essential/cache/uuid-skin-map.bin",
-      "sha1": "4a1bdbbc0cfae3542efa3f5ff71d3b042ede362d"
+      "sha1": "5789077fcefb434d64e827282f0ab397af1c0dca"
     },
     {
       "path": "overrides/essential/config.toml",
@@ -2239,6 +2291,10 @@
     {
       "path": "overrides/essential/cosmetic-cache/1/d/45c685f6454cf4b1eee557d5b50e744e245d6b3a1cb7da0f5a49c1302a5ef9",
       "sha1": "de137e0a392f559a98789b059cf606b608187841"
+    },
+    {
+      "path": "overrides/essential/cosmetic-cache/1/d/8c289b70072544ac2c82470ecbb96f0b3084275932e20a57829d7c36c05a8d",
+      "sha1": "e21e228fe3e9a537ec9a11285aa1b69581e43b98"
     },
     {
       "path": "overrides/essential/cosmetic-cache/1/d/acf1e2a7022d332ba5c42b5620789a2be3a08332f6e0d2998198b307ccbfe1",
@@ -3803,6 +3859,10 @@
     {
       "path": "overrides/essential/cosmetic-cache/4/a/aec603f7c199a346b017912ef66c785ac541820afe0e80309df9da62bcb1e2",
       "sha1": "8c1eb094ded4b07387a647566f2bcde22f1868c5"
+    },
+    {
+      "path": "overrides/essential/cosmetic-cache/4/a/be95d3587f08cb5b3141a45da09a6a94ecad571f830c258b2947e8322b0939",
+      "sha1": "9c106d388440bd9354bbdaab42b1143c97cd2d74"
     },
     {
       "path": "overrides/essential/cosmetic-cache/4/a/d210f422e488dcf8aa104dc6069eec9f68b3f0e76a23cc80d8f1bc0efd3946",
@@ -5639,6 +5699,10 @@
     {
       "path": "overrides/essential/cosmetic-cache/7/9/f31cc3e10b33d7b4dd2d9a949989c53c4cef61e7b3ea9a2fffd1357eb79fbb",
       "sha1": "53f9b9e1b4e7d659f6119d3660b870fce6be51fc"
+    },
+    {
+      "path": "overrides/essential/cosmetic-cache/7/9/f33847e9f6e756df76e9440e37a7aa98734dd97da24e62bd668090904fcbee",
+      "sha1": "c5e55e3d79add5dcdd1b2d9c15cd2499359d488c"
     },
     {
       "path": "overrides/essential/cosmetic-cache/7/a/2044d7f0d969753b28f41e136f5044b8747a6c902d239c5d8b50d77732ac45",
@@ -10621,20 +10685,12 @@
       "sha1": "77db0a2c2eed391b832fe3a0114dedc6cde9f9e9"
     },
     {
-      "path": "overrides/essential/local-resource-pack-cache/a6533920006f64d6bc54bf7b84ba7bf42b452600049a317def6c6d11ffce4b2c.zip",
-      "sha1": "52aeea1b297f7a29f00d88281c01b081babe3f9d"
-    },
-    {
       "path": "overrides/essential/local-resource-pack-cache/b917da82893987bb4850ae46bf3a9936a106ab32689a3e0b0257b8c0dbf63cbc.zip",
       "sha1": "543d16721782cec6220dfb8ef35aec014440e14d"
     },
     {
       "path": "overrides/essential/local-resource-pack-cache/d73ff532e88187684d64a39e84b68e338d4348c52943c9fbba2015147ccd4552.zip",
       "sha1": "0a88d92b1a89fb6767a014d3e738650740776bfc"
-    },
-    {
-      "path": "overrides/essential/local-resource-pack-index-cache/Brush & Juice.index",
-      "sha1": "a1ac116b50365c0b0a2d19d7ef8480ad996e9648"
     },
     {
       "path": "overrides/essential/local-resource-pack-index-cache/Brush & Juice.zip.index",
@@ -10723,6 +10779,10 @@
     {
       "path": "overrides/icon.png",
       "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
+    },
+    {
+      "path": "overrides/mods/IdolatryMovement-1.0.jar",
+      "sha1": "e44bac8b00d6fba20e58b4059bb480c205dfb738"
     },
     {
       "path": "overrides/mods/commodities-1.0.7.jar",

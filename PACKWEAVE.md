@@ -1,6 +1,6 @@
 # NEW server
 
-**Minecraft 26.2 · Fabric 0.20.1**, 127 mods, 7 resource packs
+**Minecraft 26.2 · Fabric 0.20.1**, 132 mods, 7 resource packs
 
 ## Contents
 
@@ -37,6 +37,7 @@
 - [Data Anchor](https://modrinth.com/project/data-anchor) `5.0.0.5-fabric`
 - [deepslate dubble](https://modrinth.com/project/deepslatedubble) `2.0.2+mod`
 - [Deepslate Tweaks](https://modrinth.com/project/deepslate-tweaks) `26.2-2.2.0`
+- [Dupe Fix](https://modrinth.com/project/dupefix) `1.1.1+26.2`
 - [Elytra Physics](https://modrinth.com/project/elytra-physics) `2.6.2_mc26.2`
 - [Enchancement](https://modrinth.com/project/enchancement) `26.2-r9`
 - [End Crystal Particles](https://modrinth.com/project/end-crystal-particles) `v1.0+mod`
@@ -95,12 +96,16 @@
 - [Omnidirectional Movement](https://modrinth.com/project/omnidirectional-movement) `1.2-OVERHAUL+26.2-fabric`
 - [Origins: Legacy](https://modrinth.com/project/origins-legacy) `1.12.20+26.2`
 - [PaintingsGUI](https://modrinth.com/project/paintingsgui) `1.1`
+- [Phantom Nerf](https://modrinth.com/project/phantoms) `1.0.2+26.2`
 - [Picturesque](https://modrinth.com/project/picturesque) `26.2-1.2.3`
 - [Portfolio](https://modrinth.com/project/portfolio) `1.6.0-fabric`
 - [Puzzles Lib](https://modrinth.com/project/puzzles-lib) `26.2.5`
 - [Reach Behind](https://modrinth.com/project/reach-behind) `26.2.1`
+- [Recreative](https://modrinth.com/project/recreative) `3.2.0+26.2-fabric`
+- [Reliable Advancements](https://modrinth.com/project/reliable-advancements) `6.4.0+26.2-fabric`
 - [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.1+26.2-fabric`
 - [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.10.1+26.2-fabric`
+- [Reliable Replacer](https://modrinth.com/project/reliable-replacer) `1.9.1+26.2-fabric`
 - [Respawning Animals](https://modrinth.com/project/respawning-animals) `26.2.0`
 - [Respawning Structures](https://www.curseforge.com/projects/969937) `respawningstructures-fabric-26.2-4.6.jar`
 - [Ride Together](https://modrinth.com/project/ride-together) `1.0.3-26.2`

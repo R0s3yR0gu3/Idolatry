@@ -1,0 +1,23 @@
+{
+  "name": "Phantom Nerf",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jTmrshRQ",
+      "slug": "phantoms",
+      "versionId": "EMhIV8OG",
+      "versionNumber": "1.0.2+26.2",
+      "filename": "panda-nerf-phantoms-1.0.2+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jTmrshRQ/versions/EMhIV8OG/panda-nerf-phantoms-1.0.2%2B26.2.jar",
+      "sha1": "f651fde2e91d2bb7182a8682cee55011588c68a0",
+      "sha512": "af7bd3a0a47de5430474b1e58d519ee4b919234977316fe823a34c70771c10d52f617a9dfa8f93e99cffab634acc6c7f1f9fc8022c556b9ccc0125525314da9d",
+      "fileSize": 17845
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

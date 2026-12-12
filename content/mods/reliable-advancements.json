@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Advancements",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xVwaUG1g",
+      "slug": "reliable-advancements",
+      "versionId": "nUZl0Sw6",
+      "versionNumber": "6.4.0+26.2-fabric",
+      "filename": "reliable_advancements-6.4.0+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xVwaUG1g/versions/nUZl0Sw6/reliable_advancements-6.4.0%2B26.2-fabric.jar",
+      "sha1": "0a420caa32ada67f3c8e30a27fcd7508dbdd2bce",
+      "sha512": "8de55a65790453764824a80df07cbc829fef9219713443fd875fd0d73fa908743d573c5d97ddb14ba2f5600289e7d4eb1ec88669fc56553c0d978a19da870be3",
+      "fileSize": 751420
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

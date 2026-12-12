@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Replacer",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "swDAEYpN",
+      "slug": "reliable-replacer",
+      "versionId": "HC957JdQ",
+      "versionNumber": "1.9.1+26.2-fabric",
+      "filename": "reliable_replacer-1.9.1+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/swDAEYpN/versions/HC957JdQ/reliable_replacer-1.9.1%2B26.2-fabric.jar",
+      "sha1": "44339b2718382442688464ec3d56b521205c4447",
+      "sha512": "32d70f31d09515681959aea2b082c838c915ea7ad14d2341d4f909b7084713f92c57c9896af56bceb1dcce09f0967f567e3a881559760dfb056619060d1d2e64",
+      "fileSize": 178812
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}
