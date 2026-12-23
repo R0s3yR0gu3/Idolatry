@@ -1,0 +1,85 @@
+{
+    "id": "overworld-kimberlite",
+    "dimensionId": "minecraft:overworld",
+    "spawnChance": 1.0,
+    "placementHeight": {
+        "type": "Const",
+        "value": -60
+    },
+    "shapeBuilder": {
+        "type": "Cylinder",
+        "baseRadius": {
+            "type": "AreaBalanced",
+            "min": 3.0,
+            "max": 10.0
+        },
+        "bottomScale": {
+            "type": "Const",
+            "value": 0.16666667
+        },
+        "depth": {
+            "type": "Const",
+            "value": 192
+        },
+        "bendNoise": {
+            "amplitude": 5.0,
+            "scale": 0.01
+        }
+    },
+    "composition": [
+        {
+            "chance": "primaryChance",
+            "mapping": {
+                "minecraft:stone": "primaryOre",
+                "minecraft:tuff": "primaryOre",
+                "minecraft:gravel": "primaryOre",
+                "minecraft:deepslate": "secondaryOre"
+            }
+        },
+        {
+            "chance": "coalChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:coal_ore",
+                "minecraft:deepslate": "minecraft:deepslate_coal_ore"
+            }
+        },
+        {
+            "chance": "obsidianChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:obsidian",
+                "minecraft:deepslate": "minecraft:obsidian"
+            }
+        },
+        {
+            "chance": "gravelChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:gravel",
+                "minecraft:deepslate": "minecraft:basalt"
+            }
+        },
+        {
+            "chance": "tuffChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:tuff",
+                "minecraft:deepslate": "minecraft:basalt"
+            }
+        },
+        {
+            "chance": "lavaChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:lava",
+                "minecraft:deepslate": "minecraft:lava"
+            }
+        }
+    ],
+    "variables": {
+        "primaryChance": "100",
+        "coalChance": "0",
+        "lavaChance": "0",
+        "obsidianChance": "0",
+        "gravelChance": "0",
+        "tuffChance": "0",
+        "primaryOre": "",
+        "secondaryOre": ""
+    }
+}

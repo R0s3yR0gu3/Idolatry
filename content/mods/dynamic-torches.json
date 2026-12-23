@@ -1,0 +1,23 @@
+{
+  "name": "Dynamic Lights",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "AK1n0IqM",
+      "slug": "dynamic-torches",
+      "versionId": "ctHEjCTK",
+      "versionNumber": "5.5+mod",
+      "filename": "dynamic-torches-5.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/AK1n0IqM/versions/ctHEjCTK/dynamic-torches-5.5.jar",
+      "sha1": "6ff6d81e58300a9c0c4abc471112687deb976bf5",
+      "sha512": "739c76934fd330166ade2ebc81ace7041115c68a06fec4e6660ac34603b9ae1e024b64e0859e6fe738ef98cd9436604cb61327cdedc5f749b4d00b4c5eece28a",
+      "fileSize": 50885
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

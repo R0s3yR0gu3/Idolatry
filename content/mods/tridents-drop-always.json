@@ -1,0 +1,23 @@
+{
+  "name": "Tridents Drop Always",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HDZW8Dc5",
+      "slug": "tridents-drop-always",
+      "versionId": "MqZ9NL5x",
+      "versionNumber": "1.1+mod",
+      "filename": "tridents-drop-always-1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HDZW8Dc5/versions/MqZ9NL5x/tridents-drop-always-1.1.jar",
+      "sha1": "fe98adb9667ad2824bb03db92e19330d9e9c4147",
+      "sha512": "92a62dd91ab808cf787c9acae528b4f1f9616b804d153323ddebb717f70b34448ac57eeb8afe2ad176a663023b0549f52ce1f9b0d7eecc94f76eda7195c65fcd",
+      "fileSize": 4545
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

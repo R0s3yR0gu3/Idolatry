@@ -1,0 +1,23 @@
+{
+  "name": "Let Me Despawn",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vE2FN5qn",
+      "slug": "lmd",
+      "versionId": "j763u7jh",
+      "versionNumber": "1.26.11.1",
+      "filename": "letmedespawn-fabric-26.2-1.26.11.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vE2FN5qn/versions/j763u7jh/letmedespawn-fabric-26.2-1.26.11.1.jar",
+      "sha1": "9a03113cece0c3d804e684505f774a69bafee713",
+      "sha512": "92bbe2c7563752ff47ad6fdaf66fc9f414f8287708e8e1217b8dbf84f095a185e35fb90ac8ded734fdb6a3553ec6d80087272c54e8e58c74611ec3877b499f2e",
+      "fileSize": 30351
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

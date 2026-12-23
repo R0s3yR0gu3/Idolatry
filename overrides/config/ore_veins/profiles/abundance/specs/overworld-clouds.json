@@ -1,0 +1,67 @@
+{
+    "id": "overworld-clouds",
+    "dimensionId": "minecraft:overworld",
+    "spawnChance": 1.0,
+    "placementHeight": {
+        "type": "Uniform",
+        "min": -48,
+        "max": 144
+    },
+    "shapeBuilder": {
+        "type": "Sphere",
+        "baseRadius": {
+            "type": "VolumeBalanced",
+            "min": 8.0,
+            "max": 30.0
+        },
+        "volumeNoise": {
+            "amplitude": 1.0,
+            "offset": 0.4
+        },
+        "filters": [
+            {
+                "type": "RadialDensityFilter",
+                "intensity": 3.0
+            }
+        ]
+    },
+    "composition": [
+        {
+            "chance": "primaryChance",
+            "mapping": {
+                "minecraft:stone": "primaryOre",
+                "minecraft:tuff": "primaryOre",
+                "minecraft:gravel": "primaryOre",
+                "minecraft:deepslate": "secondaryOre"
+            }
+        },
+        {
+            "chance": "tuffChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:tuff",
+                "minecraft:tuff": "minecraft:tuff",
+                "minecraft:gravel": "minecraft:tuff",
+                "minecraft:deepslate": "minecraft:basalt"
+            }
+        },
+        {
+            "chance": "gravelChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:gravel",
+                "minecraft:tuff": "minecraft:gravel",
+                "minecraft:gravel": "minecraft:gravel",
+                "minecraft:deepslate": "minecraft:basalt"
+            }
+        },
+        {
+            "chance": "emptyChance",
+            "mapping": {}
+        }
+    ],
+    "variables": {
+        "primaryChance": "50",
+        "tuffChance": "10",
+        "gravelChance": "30",
+        "emptyChance": "10"
+    }
+}

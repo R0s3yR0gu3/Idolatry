@@ -1,0 +1,26 @@
+{
+  "name": "Sound Physics Remastered",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "qyVF9oeo",
+      "slug": "sound-physics-remastered",
+      "versionId": "WTtmC9hQ",
+      "versionNumber": "fabric-1.5.5+26.2",
+      "filename": "sound-physics-remastered-fabric-1.5.5+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qyVF9oeo/versions/WTtmC9hQ/sound-physics-remastered-fabric-1.5.5%2B26.2.jar",
+      "sha1": "d5042479f4a623095dbbb304c310e8ca421b1f45",
+      "sha512": "f3323419e07393ab8848020e21c24e711f2de729a2715d586ae3c12dd08bd360b39636f85070f5b9716dd63a31e69d5221cf383dd225ef05755b1399dedbd612",
+      "fileSize": 205779
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "9eGKb6K1"
+  ],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Don't Hide My Items",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "eJDtZacf",
+      "slug": "dont-hide-my-items",
+      "versionId": "yekJHEBs",
+      "versionNumber": "1.1.0",
+      "filename": "dhmi-1.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/eJDtZacf/versions/yekJHEBs/dhmi-1.1.0.jar",
+      "sha1": "36a0bf8216232b8b2ee65982e2a49aca06502525",
+      "sha512": "74f8bbafdcfa847fb9fde3ced3a71153ef9e9fdc2f75f3f7bfa6da684751a8ade62bd3946045a9709cd44a4dd74e0f600cca51d771bf400a3666fc8094d55f65",
+      "fileSize": 32512
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

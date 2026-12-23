@@ -1,0 +1,23 @@
+{
+  "name": "No Superflat Slimes",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "IS52Gls1",
+      "slug": "no-superflat-slimes",
+      "versionId": "4ZIifPn9",
+      "versionNumber": "1.4.1",
+      "filename": "noslimesuperflat-fabric-1.4.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/IS52Gls1/versions/4ZIifPn9/noslimesuperflat-fabric-1.4.1.jar",
+      "sha1": "70d43f95023189c4e7fe9ae9d475650e2ff02e9d",
+      "sha512": "2e15bf69796cc78d5a204972917a494ad16292cd2f74317cbd7532f38799bf559b29703eab6369d3f48ee3d5c09662079a1806aa56165d1fd78c3a96efa11192",
+      "fileSize": 3974
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

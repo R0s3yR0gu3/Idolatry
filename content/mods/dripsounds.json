@@ -1,0 +1,23 @@
+{
+  "name": "Drip Sounds",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "T8MMXTpr",
+      "slug": "dripsounds",
+      "versionId": "v5WGAGzi",
+      "versionNumber": "0.6.4+26.2-fabric",
+      "filename": "Drip Sounds-0.6.4+26.2-Fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/T8MMXTpr/versions/v5WGAGzi/Drip%20Sounds-0.6.4%2B26.2-Fabric.jar",
+      "sha1": "8477dedb459d03a5a27c5779296fd48345b1092f",
+      "sha512": "19af66e18d851a4e339bde307eec7c6692af4600da27c080eca33e534841184c464fedd4a7b00d072593cba37f8062fc03a5a1570ed229d48cd9f7a7eb8135c0",
+      "fileSize": 70279
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

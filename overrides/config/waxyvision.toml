@@ -1,0 +1,8 @@
+# Enable/disable the mod. Can also be controlled with a keybinding.
+# default: true
+enabled = true
+# Whether the waxed overlay should only display when the right item is held
+# default: true
+requireItem = true
+# Items that trigger the waxed overlay
+waxItems = ["minecraft:honeycomb"]

@@ -1,0 +1,23 @@
+{
+  "name": "Embers and Icicles",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ItRx1oj3",
+      "slug": "embers-and-icicles",
+      "versionId": "zQScOzNW",
+      "versionNumber": "1.1.1+26.2-fabric",
+      "filename": "embers_and_icicles-1.1.1+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ItRx1oj3/versions/zQScOzNW/embers_and_icicles-1.1.1%2B26.2-fabric.jar",
+      "sha1": "df831c81d4b074dbf48036ad1ae470d7c9341ce5",
+      "sha512": "9aa24a07d2ae44f3ba18de01f8c2d1c9ea54260da42735ffb80c36faf4bd1379072801d9de2811e4266d3319c511669e479d284dd9350c653078f451d115cc07",
+      "fileSize": 5993910
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

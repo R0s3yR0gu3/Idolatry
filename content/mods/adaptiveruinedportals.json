@@ -1,0 +1,23 @@
+{
+  "name": "AdaptiveRuinedPortals",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "LXjMwzlA",
+      "slug": "adaptiveruinedportals",
+      "versionId": "sMql81Md",
+      "versionNumber": "1.2.2",
+      "filename": "adaptive_ruined_portals-fabric-26.2-1.2.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/LXjMwzlA/versions/sMql81Md/adaptive_ruined_portals-fabric-26.2-1.2.2.jar",
+      "sha1": "cb2c550e0b2022754782797720a14d70cb9d6e87",
+      "sha512": "571e83e8aa0a4ee15ef2187d5725e77fe68cea1d253b60d6a619c12cf7ba239963b28a21e8204d2af67b3f3db97e70229b4702be439abd3e4abd19051fb35c6d",
+      "fileSize": 75885
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "SeeU",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "coyNPDey",
+      "slug": "seeu",
+      "versionId": "kKUiM2rh",
+      "versionNumber": "0.9.6",
+      "filename": "seeu-fabric-26.2-0.9.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/coyNPDey/versions/kKUiM2rh/seeu-fabric-26.2-0.9.6.jar",
+      "sha1": "c5827fdd5810c55a15984692f39d2b1d344c10a1",
+      "sha512": "2616f5c60048f365c591919b932d5f8e48d7e23cbff723bde2ad3221050ca0da6b46caa6c21cd13a2f5d3044f9f202791bd25a5c604cc395d24131fe3f14ab13",
+      "fileSize": 140563
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

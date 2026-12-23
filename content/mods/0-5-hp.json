@@ -1,0 +1,23 @@
+{
+  "name": "0,5 HP",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pr39mIZP",
+      "slug": "0-5-hp",
+      "versionId": "fO9PL7gx",
+      "versionNumber": "1.6",
+      "filename": "0.5-hp-v1.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pr39mIZP/versions/fO9PL7gx/0.5-hp-v1.6.jar",
+      "sha1": "b08087c5dd96123951c909e4eaa1fb42b06be0b6",
+      "sha512": "6565faa75ce9d7290dd289a4c9c28891fad7366df88c9fc856e4ec91c92b8c6718a80eb9e9dc814ddec1c60e4726b10f019c5edaabf9a2cac5cb55942a0a1aa0",
+      "fileSize": 15477
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "No Villager Trading",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jGbofqxP",
+      "slug": "no-villager-trading",
+      "versionId": "nBJP5nj0",
+      "versionNumber": "1.0.0",
+      "filename": "no_villager_trading-fabric-26.2-0.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jGbofqxP/versions/nBJP5nj0/no_villager_trading-fabric-26.2-0.1.0.jar",
+      "sha1": "a6757e7aa4bc54016c8dd23771ee9ee047e4f23e",
+      "sha512": "312340d64efef078016f33479735a7f4f9fa49ff303677299d41a4048a8202b1de3ad2b564e97ad4d2f36bae7054297aa332fbf357511b2ed0c5327f5c367a89",
+      "fileSize": 26209
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

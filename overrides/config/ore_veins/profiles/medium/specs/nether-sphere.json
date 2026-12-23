@@ -1,0 +1,39 @@
+{
+    "id": "nether-sphere",
+    "dimensionId": "minecraft:nether",
+    "spawnChance": 1.0,
+    "placementHeight": {
+        "type": "Uniform",
+        "min": 20,
+        "max": 110
+    },
+    "shapeBuilder": {
+        "type": "Sphere",
+        "baseRadius": {
+            "type": "VolumeBalanced",
+            "min": 1.0,
+            "max": 30.0
+        }
+    },
+    "composition": [
+        {
+            "chance": "primaryChance",
+            "mapping": {
+                "minecraft:netherrack": "primaryOre",
+                "byg:brimstone": "brimstoneOre",
+                "byg:blue_netherrack": "blueOre"
+            }
+        },
+        {
+            "chance": "emptyChance",
+            "mapping": {}
+        }
+    ],
+    "variables": {
+        "primaryChance": "50",
+        "emptyChance": "50",
+        "primaryOre": "",
+        "brimstoneOre": "",
+        "blueOre": ""
+    }
+}

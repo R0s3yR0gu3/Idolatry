@@ -1,0 +1,23 @@
+{
+  "name": "0Pack2Reload",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "2hl2n0xu",
+      "slug": "0pack2reload",
+      "versionId": "HN3dsnu9",
+      "versionNumber": "Fabric-26.2-1.1.0",
+      "filename": "0Pack2Reload-Fabric-26.2-1.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/2hl2n0xu/versions/HN3dsnu9/0Pack2Reload-Fabric-26.2-1.1.0.jar",
+      "sha1": "2131c46a4f80ce8bc31d4a11cc5b8e3f6ae51b0b",
+      "sha512": "1a4172d89dda4344f4efdf30ea0a6c7c115e5d81f807ecb1d99d0e543aec892497031830721b6cc0cf7a5ba598f17f6c1b646463926f0739ee4dac7719c9cef8",
+      "fileSize": 4371
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

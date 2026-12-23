@@ -1,0 +1,25 @@
+{
+  "name": "Farmer's Delight Refabricated",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "7vxePowz",
+      "slug": "farmers-delight-refabricated",
+      "versionId": "J6sAZl6u",
+      "versionNumber": "26.2-3.6.30",
+      "filename": "FarmersDelight-26.2-3.6.30+refabricated.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7vxePowz/versions/J6sAZl6u/FarmersDelight-26.2-3.6.30%2Brefabricated.jar",
+      "sha1": "834008079679c9b72617364c140c3be943d76506",
+      "sha512": "c47e5e278b7efaf4cc5e3a2e3207b42db50684342276077e7425714a25000a331d913b7803d9769f12c1ab9c790602c605bace7da32e077ce471de70764d26b5",
+      "fileSize": 3471321
+    }
+  },
+  "dependents": [
+    "BYmvNgRP"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

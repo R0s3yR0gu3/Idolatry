@@ -1,0 +1,23 @@
+{
+  "name": "Keybind Atlas",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "fokFjwwh",
+      "slug": "keybind-atlas",
+      "versionId": "8sLwCSu7",
+      "versionNumber": "3.0.0",
+      "filename": "KeybindAtlas-v3.0.0-mc26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fokFjwwh/versions/8sLwCSu7/KeybindAtlas-v3.0.0-mc26.2-fabric.jar",
+      "sha1": "f142c4b930b9e8a72304cc9000d0414ce942cabe",
+      "sha512": "7d6c5645b4b39afc6a9a13e4a097abc9b97a86edc5323134330fb711ed5828ff61e5bf5d3bd04e2d307a67adf8f7cf4c7c921c57cdece040c8c06f903aaf1c3c",
+      "fileSize": 1307179
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

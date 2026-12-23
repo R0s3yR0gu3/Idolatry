@@ -1,0 +1,23 @@
+{
+  "name": "Nicer Skies",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "gsJ6q45e",
+      "slug": "nicer-skies",
+      "versionId": "cPvuQvGv",
+      "versionNumber": "1.5.0+26.2",
+      "filename": "nicer-skies-1.5.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/gsJ6q45e/versions/cPvuQvGv/nicer-skies-1.5.0%2B26.2.jar",
+      "sha1": "b300dd5747565ff537779db9d9f1af0ace6b4b4e",
+      "sha512": "134c8f2ea00932eaa6f21a740af4244a37ebbb7cfc71ef968bdd679887b9d8815e3e088cea4ffc37d3a230d4dc926fc5faed0484bac54ea408bf52efb580e420",
+      "fileSize": 183344
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

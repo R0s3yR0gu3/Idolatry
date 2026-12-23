@@ -1,18 +1,32 @@
 # NEW server
 
-**Minecraft 26.2 · Fabric 0.20.1**, 132 mods, 7 resource packs
+**Minecraft 26.2 · Fabric 0.20.1**, 185 mods (1 dependency), 8 resource packs
 
 ## Contents
 
+- [0,5 HP](https://modrinth.com/project/0-5-hp) `1.6`
+- [0Pack2Reload](https://modrinth.com/project/0pack2reload) `Fabric-26.2-1.1.0`
+- [AdaptiveRuinedPortals](https://modrinth.com/project/adaptiveruinedportals) `1.2.2`
+- [Advancement Plaques](https://modrinth.com/project/advancement-plaques) `1.7.2`
+- [Almanac](https://modrinth.com/project/almanac) `1.26.11.1`
+- [Ambient Environment](https://modrinth.com/project/ambient-environment) `26.2.1`
+- [AmbientSounds](https://modrinth.com/project/ambientsounds) `6.3.6`
 - [AppleSkin](https://modrinth.com/project/appleskin) `3.0.10+mc26.2`
 - [Asphodel API](https://modrinth.com/project/asphodel-api) `1.4.2+26.2-fabric`
 - [Backslot Mod](https://modrinth.com/project/backslot-mod) `1.2.3`
 - [BaguetteLib](https://modrinth.com/project/baguettelib) `2.0.7`
 - [Balm](https://modrinth.com/project/balm) `26.2.0.10+fabric-26.2`
+- [Better Boat Movement](https://modrinth.com/project/better-boat-movement) `3.2.0-26.1+fabric`
+- [Better Clouds](https://modrinth.com/project/better-clouds) `1.14.4`
+- [Better Create Palettes](https://www.curseforge.com/projects/843493) `Better Create Palettes 1.3 1.20.1.zip`
+- [Better Days](https://modrinth.com/project/betterdays) `26.2-4.1.1.7-FABRIC`
 - [Better Smoke](https://modrinth.com/project/better-smoke) `0.1.2+26.2`
 - [Brush & Juice](https://modrinth.com/project/brush-and-juice) `7.3.1`
 - [ButterBee](https://modrinth.com/project/butterbee) `1.0.8-mod`
 - [Butterfly API](https://modrinth.com/project/butterfly-api) `1.4.0+26.2`
+- [Cave Spider Spawn](https://modrinth.com/project/cave-spider-spawn) `26.2.0-1.5-fabric+forge+neo`
+- [Centered Crosshair](https://modrinth.com/project/centered-crosshair) `1.5.1`
+- [Chat Heads](https://modrinth.com/project/chat-heads) `1.3.3`
 - [Cherished Worlds](https://modrinth.com/project/cherished-worlds) `17.0.0+26.2`
 - [Chimes](https://modrinth.com/project/chimes) `2.1.2`
 - [CliffTree](https://modrinth.com/project/clifftree) `3.3-fabric-26.2`
@@ -26,9 +40,11 @@
 - [Comforts Modernized](https://modrinth.com/project/comforts-modernized) `1.1`
 - [Consumable Optimizer](https://modrinth.com/project/consumableoptimizer) `2.2.3+26.2`
 - [Continents](https://modrinth.com/project/continents) `1.1.14`
+- [Cool Rain](https://modrinth.com/project/coolrain) `1.4.0-26.2`
 - [Cosy Critters & Creepy Crawlies](https://modrinth.com/project/cosy-critters) `v0.3.3+26.2-fabric`
 - [CPVP Begone](https://modrinth.com/project/cpvp-begone) `1.0+mod`
-- [Create Fly](https://modrinth.com/project/create-fly) `26.2-6.0.9-2`
+- [Create Fly](https://modrinth.com/project/create-fly) `26.2-6.0.9-3`
+- [CreativeCore](https://modrinth.com/project/creativecore) `2.14.16`
 - [Cristel Lib](https://modrinth.com/project/cristel-lib) `fabric-26.2-3.1.13`
 - [Crying Portals](https://modrinth.com/project/crying-portals) `26.2.0-3.0-fabric+forge+neo`
 - [Cupboard](https://www.curseforge.com/projects/326652) `cupboard-fabric-26.2-4.2.jar`
@@ -37,8 +53,12 @@
 - [Data Anchor](https://modrinth.com/project/data-anchor) `5.0.0.5-fabric`
 - [deepslate dubble](https://modrinth.com/project/deepslatedubble) `2.0.2+mod`
 - [Deepslate Tweaks](https://modrinth.com/project/deepslate-tweaks) `26.2-2.2.0`
+- [Don't Hide My Items](https://modrinth.com/project/dont-hide-my-items) `1.1.0`
+- [Drip Sounds](https://modrinth.com/project/dripsounds) `0.6.4+26.2-fabric`
 - [Dupe Fix](https://modrinth.com/project/dupefix) `1.1.1+26.2`
+- [Dynamic Lights](https://modrinth.com/project/dynamic-torches) `5.5+mod`
 - [Elytra Physics](https://modrinth.com/project/elytra-physics) `2.6.2_mc26.2`
+- [Embers and Icicles](https://modrinth.com/project/embers-and-icicles) `1.1.1+26.2-fabric`
 - [Enchancement](https://modrinth.com/project/enchancement) `26.2-r9`
 - [End Crystal Particles](https://modrinth.com/project/end-crystal-particles) `v1.0+mod`
 - [Enderscape](https://modrinth.com/project/enderscape) `3.0.6+mc26.2`
@@ -53,6 +73,7 @@
 - [Farcr's Better Dirt - Modded Compat](https://modrinth.com/project/farcrs-better-dirt-modded-compat) `1.1`
 - [Farcr's Re-Crafted](https://modrinth.com/project/farcrs-re-crafted) `2.28.1`
 - [Farcr's Re-Create](https://modrinth.com/project/farcrs-re-create) `V1.6`
+- [Farmer's Delight Refabricated](https://modrinth.com/project/farmers-delight-refabricated) `26.2-3.6.30`
 - [FarmTweaks](https://modrinth.com/project/farmtweaks) `2.3b-26.1`
 - [Fast Noise](https://modrinth.com/project/zfastnoise) `1.1.1+26.2`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `9.0.0-fabric`
@@ -63,17 +84,25 @@
 - [Geckolib](https://modrinth.com/project/geckolib) `5.5.8`
 - [Ghast Pedal! - Continued](https://modrinth.com/project/ghast-pedal-continued) `1.1b+26.2+mod`
 - [Glowing Torchflower](https://modrinth.com/project/glowing-torchflower) `1.4.1`
+- [Greedy Mobs](https://modrinth.com/project/greedy-mobs) `1.2+mod`
 - [Hardcore Revival](https://modrinth.com/project/hardcore-revival) `26.2.0.6+fabric-26.2`
-- [Here 'n' There](https://modrinth.com/project/herenthere) `1.103.0+26.2`
+- [Held Item Info](https://modrinth.com/project/held-item-info) `1.9.2`
 - [Horseman](https://modrinth.com/project/horseman) `1.7.6`
+- [Husks Drop Sand: Renewable Sand](https://modrinth.com/project/alexs-husks-drop-sand) `1.0.0+1.20.2+mod`
 - [Hybrid API [HAPI]](https://modrinth.com/project/hybrid-api) `mc26.2-1.2.1-fabric`
+- [Ice Boat Nerf](https://modrinth.com/project/ice-boat-nerf) `1.3.2+MC26.1-26.3.x`
+- [Iceberg](https://modrinth.com/project/iceberg) `1.4.2.2`
 - [Immersive Horse Riding](https://modrinth.com/project/immersive-horse-riding) `2.0.0`
 - [Immersive Paintings](https://modrinth.com/project/immersive-paintings) `0.8.2+26.2`
-- [Instant Respawn Always](https://modrinth.com/project/instant-respawn-always) `1.0.4`
 - [InvMove](https://modrinth.com/project/invmove) `0.9.6+26.2-fabric`
 - [Iris Shaders](https://modrinth.com/project/iris) `1.11.4+26.2-fabric`
+- [Item Highlighter](https://modrinth.com/project/item-highlighter) `1.2.2`
+- [Keybind Atlas](https://modrinth.com/project/keybind-atlas) `3.0.0`
+- [Kitchen Projectiles](https://modrinth.com/project/kitchen-projectiles) `1.1.1+mc26.2`
 - [Konkrete](https://modrinth.com/project/konkrete) `1.11.1-26.2-fabric`
 - [Lanostry's foxes](https://modrinth.com/project/lanostryfoxes) `4.2`
+- [Lawrence's Ambient Fireflies](https://modrinth.com/project/lawrences-ambient-fireflies) `1.2.0+mod`
+- [Let Me Despawn](https://modrinth.com/project/lmd) `1.26.11.1`
 - [Lithostitched](https://modrinth.com/project/lithostitched) `1.8.0-fabric-26.2`
 - [Logical Efficient Tools](https://modrinth.com/project/logical-efficient-tools) `1.0.2+mod`
 - [Mariposa](https://modrinth.com/project/mariposa) `1.3.2-26.2`
@@ -88,6 +117,14 @@
 - [Mount Armour Recipes](https://modrinth.com/project/mount-armour-recipes) `1.0`
 - [Mount Opacity](https://modrinth.com/project/mountopacity) `1.2.8`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `26.2-2.31-fabric`
+- [MRU](https://modrinth.com/project/mru) `1.0.46+26.2-fabric`
+- [Multi Key Bindings](https://modrinth.com/project/multi-key-bindings) `1.4.1+26.2`
+- [Nicer Skies](https://modrinth.com/project/nicer-skies) `1.5.0+26.2`
+- [No Chat Reports](https://modrinth.com/project/no-chat-reports) `Fabric-MC26.2-v2.20.5`
+- [No More Underground Dirt](https://modrinth.com/project/no-more-underground-dirt) `1.0.1+mod`
+- [No Superflat Slimes](https://modrinth.com/project/no-superflat-slimes) `1.4.1`
+- [No Surface Lava](https://modrinth.com/project/nosurfacelava) `1.2`
+- [No Villager Trading](https://modrinth.com/project/no-villager-trading) `1.0.0`
 - [No Villages](https://modrinth.com/project/no-villages) `1.1.3+mod`
 - [NoFigura](https://modrinth.com/project/nofigura) `0.1.6.10+26.2`
 - [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.8`
@@ -96,39 +133,49 @@
 - [Omnidirectional Movement](https://modrinth.com/project/omnidirectional-movement) `1.2-OVERHAUL+26.2-fabric`
 - [Origins: Legacy](https://modrinth.com/project/origins-legacy) `1.12.20+26.2`
 - [PaintingsGUI](https://modrinth.com/project/paintingsgui) `1.1`
+- [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.4+26.2-fabric`
 - [Phantom Nerf](https://modrinth.com/project/phantoms) `1.0.2+26.2`
 - [Picturesque](https://modrinth.com/project/picturesque) `26.2-1.2.3`
 - [Portfolio](https://modrinth.com/project/portfolio) `1.6.0-fabric`
+- [Presence Footsteps](https://modrinth.com/project/presence-footsteps) `1.13.4+26.2`
 - [Puzzles Lib](https://modrinth.com/project/puzzles-lib) `26.2.5`
 - [Reach Behind](https://modrinth.com/project/reach-behind) `26.2.1`
 - [Recreative](https://modrinth.com/project/recreative) `3.2.0+26.2-fabric`
 - [Reliable Advancements](https://modrinth.com/project/reliable-advancements) `6.4.0+26.2-fabric`
 - [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.1+26.2-fabric`
+- [Reliable Recount](https://modrinth.com/project/o123456789-backport) `1.0.1-26.1.2-fabric`
 - [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.10.1+26.2-fabric`
 - [Reliable Replacer](https://modrinth.com/project/reliable-replacer) `1.9.1+26.2-fabric`
 - [Respawning Animals](https://modrinth.com/project/respawning-animals) `26.2.0`
 - [Respawning Structures](https://www.curseforge.com/projects/969937) `respawningstructures-fabric-26.2-4.6.jar`
 - [Ride Together](https://modrinth.com/project/ride-together) `1.0.3-26.2`
+- [Rooted Trees](https://modrinth.com/project/rooted-trees) `1.1.0`
 - [SafeCrystal](https://modrinth.com/project/safecrystals) `1.1.0`
 - [Scaffolding Drops Nearby](https://modrinth.com/project/scaffolding-drops-nearby) `26.2.0-3.6-fabric+forge+neo`
 - [ScalableLux](https://modrinth.com/project/scalablelux) `0.3.0-alpha.0.3+26.2`
 - [Scholar](https://modrinth.com/project/scholar) `1.2.10`
+- [SeeU](https://modrinth.com/project/seeu) `0.9.6`
 - [Shadow Drop](https://modrinth.com/project/shadow-drop) `3.0.4+26.2-fabric`
 - [ShatterLib | OctoLib](https://modrinth.com/project/shatterbyte-lib) `0.7.0-beta.1+26.2`
 - [Sheep Variety](https://modrinth.com/project/sheep-variety) `26.2.0`
 - [Shield Banner Fix](https://modrinth.com/project/shield-banner-fix) `26.2.0.1`
 - [Shulker Box Tooltip](https://modrinth.com/project/shulkerboxtooltip) `5.4.3+26.2-fabric`
+- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `fabric-2.6.28+26.2`
 - [Skip The End](https://modrinth.com/project/skip-the-end) `3.2.0+26.2`
+- [Skippy Pearls](https://modrinth.com/project/skippy-pearls) `v2.0+universal+Mod`
 - [Sniffer Rework](https://modrinth.com/project/sniffer-rework) `1.0.0+26.2`
 - [Sodium](https://modrinth.com/project/sodium) `mc26.2-0.9.2-fabric`
 - [Sodium Shadowy Path Blocks (SSPB)](https://modrinth.com/project/sodium-shadowy-path-blocks) `7.0.0-fabric`
+- [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `fabric-1.5.5+26.2`
+- [Sounds](https://modrinth.com/project/sound) `2.7.0+26.2-fabric`
 - [Spear Effects](https://modrinth.com/project/spear-effects) `1.1.3+26.2`
 - [StepItUp](https://modrinth.com/project/stepitup) `3.0-26.2-fabric`
 - [Stonecutter Damage](https://modrinth.com/project/stonecutter-damage) `mcmeta-95-107_26.1-26.2+mod`
 - [StrawberryLib](https://modrinth.com/project/strawberrylib) `26.2-r5`
 - [StrengthSpears](https://modrinth.com/project/strengthspears) `1.0.0`
 - [Superb Steeds](https://modrinth.com/project/superb-steeds) `26.2-r2`
-- [Swinging Lanterns](https://modrinth.com/project/swinging-lanterns) `26.2-2.1.2`
+- [Swinging Lanterns & More](https://modrinth.com/project/swinging-lanterns) `26.2-2.1.2`
+- [Tectonic](https://modrinth.com/project/tectonic) `3.0.28-fabric-26.2`
 - [TerraBlender](https://modrinth.com/project/terrablender) `26.2.0.0.2`
 - [Text Placeholder API](https://modrinth.com/project/placeholder-api) `3.1.0-beta.1+26.2`
 - [Thorny Bush Protection](https://modrinth.com/project/thorny-bush-protection) `26.2.0-1.7-fabric+forge+neo`
@@ -136,11 +183,18 @@
 - [TNT Breaks Bedrock](https://modrinth.com/project/tnt-breaks-bedrock) `26.2.0-3.7-fabric+forge+neo`
 - [TNT Logic - Realistic Explosion Physics](https://modrinth.com/project/tnt-logic-realistic-explosion-physics) `2.0.2`
 - [Trails and Trips](https://modrinth.com/project/trails-and-trips) `26.2v2-mod`
+- [Tridents Drop Always](https://modrinth.com/project/tridents-drop-always) `1.1+mod`
 - [Trim Patcher](https://modrinth.com/project/trim-patcher) `2.1-mc26.2-fabric`
+- [True Darkness](https://modrinth.com/project/true-darkness-by-tia) `2.0.0`
+- [voxy](https://modrinth.com/project/voxy) `0.2.19-beta`
+- [Voxygen](https://modrinth.com/project/voxy-worldgen) `2.4.3`
 - [WalksyLib](https://modrinth.com/project/walksylib) `2.0.8+26.2`
+- [Waxable Item Frames](https://modrinth.com/project/waxable-item-frames) `1.0.0+26.2`
 - [WaxedIcons](https://modrinth.com/project/waxedicons) `1.2+26.2`
+- [WaxyVision](https://modrinth.com/project/waxyvision) `1.1.1+mc26.2`
 - [Weaker Spiderwebs](https://modrinth.com/project/weaker-spiderwebs) `26.2.0-4.0-fabric+forge+neo`
 - [Wilder Flowers](https://modrinth.com/project/wilder-flowers) `1.3.1+26.1.2-fabric`
+- [Woodland Mansions](https://modrinth.com/project/woodland-mansions) `1.5`
 - [YetAnotherConfigLib (YACL)](https://modrinth.com/project/yacl) `3.9.7+26.2-fabric`
 - [ZConfig](https://modrinth.com/project/zconfig) `1.0.0+26.x`
 

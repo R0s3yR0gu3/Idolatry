@@ -1,0 +1,52 @@
+# Choose active generation profile.
+# 
+# Built-in profiles:
+#   "easy"   — Try this if you love the idea of rare veins but can't find any ore.
+#               Veins appear frequently, though they never grow too large.
+# 
+#   "medium" — Balanced experience. Challenging to search, high reward when found.
+# 
+#   "hard"   — Extremely rare veins, but they can be colossal.
+#               Recommended if you have prospecting tools — with them,
+#               hard feels like medium or even easy.
+# 
+# Extra profiles (for fun):
+#   "abundance"  — Veins are everywhere, but never huge. For creative or relaxed play.
+#   "starvation" — Almost no veins, but if you find one — it's gigantic. For masochists.
+# 
+# Custom profiles:
+#   Just create a new folder in "config/ore_veins/profiles/" with any name.
+#   It will be automatically populated with default configs when selected.
+#   Example: "my_profile" — then set profile = "my_profile" here.
+# 
+# default = medium
+profile = "medium"
+# Generate ore in overworld if cant exactly define ore-dimension
+# default = false
+forceUseOverworldDimension = false
+# 
+# Specifies the ore generation mode
+# 
+# ORE_VEINS    -- Generates ores using this mod's vein system (default).
+#                 Configure individual veins in: "config/ore_veins/profile/.../*.json"
+#                  See examples at: "config/ore_veins/docs/"
+# 
+# VANILLA      -- Disables mod ore generation. Uses only Minecraft's vanilla
+#                 ore generation.
+# 
+# NO_ORE       -- No ore generation at all.
+# 
+generationMode = "ORE_VEINS"
+
+# Configurations required only for debugging
+[debug]
+    # Saves world-gen configuration to files ".ore-veins/world-gen.report"
+    worldGenReport = true
+    # Saves dimension & biome info to files ".ore-veins/dimension-and-biome.report"
+    dimensionAndBiomeReport = true
+
+    [debug.veinStatisticReport]
+        # Save ore-vein placed blocks statistic into ".ore-veins/last-step.report"
+        enabled = true
+        # Save interval in ms
+        saveIntervalMs = 1000

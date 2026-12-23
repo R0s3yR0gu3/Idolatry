@@ -1,0 +1,23 @@
+{
+  "name": "Centered Crosshair",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xUTHly0N",
+      "slug": "centered-crosshair",
+      "versionId": "2CgJiaPp",
+      "versionNumber": "1.5.1",
+      "filename": "centered-crosshair+26.2-1.5.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xUTHly0N/versions/2CgJiaPp/centered-crosshair%2B26.2-1.5.1.jar",
+      "sha1": "ad3f0d2e1cff30498e425fb67a41f42cc737cc54",
+      "sha512": "1f2927bb0ce163a2fde738d0bc1a0ff2f4ebb687e865c0203802c713b67b8d0337be031b36c3bd9288a71f3daaa8c81a23842a99490dc9eb6c112630562c04cf",
+      "fileSize": 11048
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

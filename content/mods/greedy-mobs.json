@@ -1,0 +1,23 @@
+{
+  "name": "Greedy Mobs",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "hvExpEX3",
+      "slug": "greedy-mobs",
+      "versionId": "cgONZTBL",
+      "versionNumber": "1.2+mod",
+      "filename": "greedy-mobs-1.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hvExpEX3/versions/cgONZTBL/greedy-mobs-1.2.jar",
+      "sha1": "31f6585cf9c46cbbc7ac621d6973079aecb82998",
+      "sha512": "f5eec1f3dffabe9dd5f2b85fc1d5dc19faefd420430a9b87918f95d1f23568fc929f727f7708d2dd1baf9a3b1633ab50e1b8c72c3a4a62f21126750a48defa18",
+      "fileSize": 146256
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

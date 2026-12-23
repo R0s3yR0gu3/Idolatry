@@ -8,7 +8,19 @@
     "com.zurrtum.create.client.ponder.foundation.ui.PonderUI": true,
     "com.zurrtum.create.client.foundation.blockEntity.ValueSettingsScreen": true,
     "com.zurrtum.create.client.content.logistics.packagePort.PackagePortScreen": true,
-    "dev.hybridlabs.fishnships.client.gui.screen.ShipScreen": true
+    "dev.hybridlabs.fishnships.client.gui.screen.ShipScreen": true,
+    "io.github.apace100.origins.screen.ChooseOriginScreen": true,
+    "io.github.apace100.origins.screen.WaitForNextLayerScreen": true,
+    "org.figuramc.figura.gui.screens.WardrobeScreen": true,
+    "org.figuramc.figura.gui.screens.PermissionsScreen": true,
+    "com.evandev.reliable_advancements.gui.screens.EnhancedAdvancementsScreen": true,
+    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true,
+    "net.minecraft.client.gui.screens.options.OptionsScreen": true,
+    "net.minecraft.client.gui.screens.options.controls.ControlsScreen": true,
+    "net.minecraft.client.gui.screens.options.controls.KeyBindsScreen": true,
+    "dev.burning.postmortem.client.StatuePoseScreen": true,
+    "com.evandev.recreative.gui.CreativeTabEditorScreen": true,
+    "com.zurrtum.create.client.content.equipment.blueprint.BlueprintScreen": true
   },
   "hideBackground": {
     "coffee.paintingsgui.client.gui.PaintingSelectorScreen": true,
@@ -16,6 +28,10 @@
     "dev.emi.emi.screen.RecipeScreen": true,
     "dev.burning.commodities.client.GrinderScreen": true,
     "com.zurrtum.create.client.content.logistics.packagePort.PackagePortScreen": true,
-    "dev.hybridlabs.fishnships.client.gui.screen.ShipScreen": true
+    "dev.hybridlabs.fishnships.client.gui.screen.ShipScreen": true,
+    "com.evandev.reliable_advancements.gui.screens.EnhancedAdvancementsScreen": true,
+    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true,
+    "dev.burning.postmortem.client.StatuePoseScreen": true,
+    "com.zurrtum.create.client.content.equipment.blueprint.BlueprintScreen": true
   }
 }

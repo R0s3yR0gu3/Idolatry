@@ -1,0 +1,23 @@
+{
+  "name": "Particle Rain",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "nrikgvxm",
+      "slug": "particle-rain",
+      "versionId": "lqhJvBjN",
+      "versionNumber": "v4.0.4+26.2-fabric",
+      "filename": "particlerain-4.0.4+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/nrikgvxm/versions/lqhJvBjN/particlerain-4.0.4%2B26.2-fabric.jar",
+      "sha1": "53c122fcfcabafd7b0104560a2f340e7ddd51653",
+      "sha512": "d8a25229a94aaf624d8ffa77776630ce65a07f17360163939c8bd0df84da71d4e63f9ba3484f8e736b2002b1e6c8cdb763044ffdd623fde68d9a9d4761c1dc14",
+      "fileSize": 631022
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

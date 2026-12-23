@@ -1,0 +1,11 @@
+[
+    {
+        "dimensionId": "minecraft:overworld",
+        "blocksToRemove": [
+            "blockus:bluestone",
+            "blockus:limestone",
+            "blockus:marble",
+            "blockus:viridite"
+        ]
+    }
+]

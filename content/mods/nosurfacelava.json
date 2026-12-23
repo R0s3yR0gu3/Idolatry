@@ -1,0 +1,23 @@
+{
+  "name": "No Surface Lava",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "wpuEjeop",
+      "slug": "nosurfacelava",
+      "versionId": "rqqF4EvV",
+      "versionNumber": "1.2",
+      "filename": "NoSurfaceLava-1.2+1.21.x-26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/wpuEjeop/versions/rqqF4EvV/NoSurfaceLava-1.2%2B1.21.x-26.3.jar",
+      "sha1": "8d2618b2ab8360053193e1540a27d68894c7aa16",
+      "sha512": "7498d34bc73c4c92d7f0083a612de1574b8dae1d0d75509bfb6676e37acae82685a6105c40200dc87aaccabbf5a16a6cfc49867cb7d33cb66bce0d459fce42ba",
+      "fileSize": 46571
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

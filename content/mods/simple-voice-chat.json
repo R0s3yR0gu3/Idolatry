@@ -1,0 +1,26 @@
+{
+  "name": "Simple Voice Chat",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9eGKb6K1",
+      "slug": "simple-voice-chat",
+      "versionId": "N9zgYMIP",
+      "versionNumber": "fabric-2.6.28+26.2",
+      "filename": "voicechat-fabric-2.6.28+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9eGKb6K1/versions/N9zgYMIP/voicechat-fabric-2.6.28%2B26.2.jar",
+      "sha1": "88b19e48512781d9dd5a58ff6e349acfa9cf9cf3",
+      "sha512": "1e29a2374ff2d74d63521d00836f743413049969e6a002592f82bb1d4f88cb6938bd4b5bdca4e7cff028a86e22aaf28ffea6eb52bfee8556c721d41b7b922fd3",
+      "fileSize": 5595456
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "qyVF9oeo"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Husks Drop Sand: Renewable Sand",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "kRDdIoCc",
+      "slug": "alexs-husks-drop-sand",
+      "versionId": "AOUWGS24",
+      "versionNumber": "1.0.0+1.20.2+mod",
+      "filename": "husks_drop_sand_1.0.0_mod_1.20.2-26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kRDdIoCc/versions/AOUWGS24/husks_drop_sand_1.0.0_mod_1.20.2-26.3.jar",
+      "sha1": "bc73cac56694f9b5c24ccd4a04edaf646b7b129e",
+      "sha512": "874346737a123de6f386c623613b863e8269a5e2a9151e23abdfe0e699e02cbc7a13fdd338304e830aaa72fc1631421f54bfaf1b981e6f595d0ee30b07b26795",
+      "fileSize": 28442
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

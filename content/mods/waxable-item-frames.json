@@ -1,0 +1,23 @@
+{
+  "name": "Waxable Item Frames",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "5l0vNxoO",
+      "slug": "waxable-item-frames",
+      "versionId": "vzXeaEjT",
+      "versionNumber": "1.0.0+26.2",
+      "filename": "waxableitemframes-1.0.0+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5l0vNxoO/versions/vzXeaEjT/waxableitemframes-1.0.0%2B26.2.jar",
+      "sha1": "6b450d790a08b43f1de80424919f00d876a6874c",
+      "sha512": "9109e71b39420213ea1a0afcc41a28a0a75356e8a23c5b35dffa6a1ea7c5cc1d5f57dbdf08b989e787c945d9126a67ca0986ef4e2e92c2b721ac11e3ed6b346f",
+      "fileSize": 14979
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

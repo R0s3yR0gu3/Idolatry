@@ -1,0 +1,57 @@
+{
+    "id": "nether-pipe",
+    "dimensionId": "minecraft:nether",
+    "spawnChance": 1.0,
+    "placementHeight": {
+        "type": "Uniform",
+        "min": 10,
+        "max": 40
+    },
+    "shapeBuilder": {
+        "type": "Cylinder",
+        "baseRadius": {
+            "type": "AreaBalanced",
+            "min": 1.0,
+            "max": 6.0
+        },
+        "depth": {
+            "type": "Const",
+            "value": 96
+        },
+        "bendNoise": {
+            "amplitude": 5.0,
+            "scale": 0.01
+        }
+    },
+    "composition": [
+        {
+            "chance": "primaryChance",
+            "mapping": {
+                "minecraft:air": "primaryOre",
+                "minecraft:netherrack": "primaryOre",
+                "byg:brimstone": "brimstoneOre",
+                "byg:blue_netherrack": "blueOre"
+            }
+        },
+        {
+            "chance": "netherrackChance",
+            "mapping": {
+                "minecraft:air": "minecraft:netherrack",
+                "byg:brimstone": "brimstoneOre",
+                "byg:blue_netherrack": "blueOre"
+            }
+        },
+        {
+            "chance": "emptyChance",
+            "mapping": {}
+        }
+    ],
+    "variables": {
+        "primaryChance": "33",
+        "emptyChance": "33",
+        "netherrackChance": "33",
+        "primaryOre": "",
+        "brimstoneOre": "",
+        "blueOre": ""
+    }
+}

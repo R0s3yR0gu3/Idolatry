@@ -1,0 +1,23 @@
+{
+  "name": "No More Underground Dirt",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "mGyk6KqA",
+      "slug": "no-more-underground-dirt",
+      "versionId": "jCzHRsQ1",
+      "versionNumber": "1.0.1+mod",
+      "filename": "no-more-underground-dirt-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/mGyk6KqA/versions/jCzHRsQ1/no-more-underground-dirt-1.0.1.jar",
+      "sha1": "71ca9d44f1e449e1ecf0a05ea428d610a6d68fa7",
+      "sha512": "4ffb9873e2d725f6002eebdc0c29df7a3d2105052b2a053224694131fa7705915bb5e3c2021a461e945353cd6b45392843536cda0f940561d3f6872a54323bd3",
+      "fileSize": 9976
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

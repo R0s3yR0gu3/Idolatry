@@ -1,0 +1,26 @@
+{
+  "name": "Iceberg",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "5faXoLqX",
+      "slug": "iceberg",
+      "versionId": "c69GepxX",
+      "versionNumber": "1.4.2.2",
+      "filename": "Iceberg-26.2-fabric-1.4.2.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5faXoLqX/versions/c69GepxX/Iceberg-26.2-fabric-1.4.2.2.jar",
+      "sha1": "5a6204dd615ddd11fe76fd0cc076d75e7a56e5e7",
+      "sha512": "898d28ef16643faefdc6e081380d93aca0f53ae648974d4f61a5ac7b450c5d11af457da01061cc6b2a75516fa207caf1c359afab4104940fe1bd030a2bfffe55",
+      "fileSize": 360922
+    }
+  },
+  "dependents": [
+    "9NM0dXub",
+    "cVNW5lr6"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

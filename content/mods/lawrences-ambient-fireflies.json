@@ -1,0 +1,23 @@
+{
+  "name": "Lawrence's Ambient Fireflies",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ZQQtFdbQ",
+      "slug": "lawrences-ambient-fireflies",
+      "versionId": "fKtwWJF6",
+      "versionNumber": "1.2.0+mod",
+      "filename": "lawrences-ambient-fireflies-1.2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZQQtFdbQ/versions/fKtwWJF6/lawrences-ambient-fireflies-1.2.0.jar",
+      "sha1": "b268b10601066e7c56c2758e5a3ef9ee26aab93e",
+      "sha512": "a99263cf0bd8d3ddb6d03fd49d35a7606cc82cc575a979b47c67e11eaf73370c1d5856e5adff79f1a7d5b07ca628c3088f494ec497b07194abcc1abb9cc59571",
+      "fileSize": 39356
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

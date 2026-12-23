@@ -1,0 +1,26 @@
+[
+    {
+        "dimensionId": "minecraft:overworld",
+        "blocksToRemove": [
+            "minecraft:andesite",
+            "minecraft:diorite",
+            "minecraft:granite",
+            "minecraft:calcite",
+            "minecraft:coal_ore",
+            "minecraft:copper_ore",
+            "minecraft:iron_ore",
+            "minecraft:gold_ore",
+            "minecraft:redstone_ore",
+            "minecraft:lapis_ore",
+            "minecraft:diamond_ore"
+        ]
+    },
+    {
+        "dimensionId": "minecraft:nether",
+        "blocksToRemove": [
+            "minecraft:nether_quartz_ore",
+            "minecraft:nether_gold_ore",
+            "minecraft:nether_quartz_ore"
+        ]
+    }
+]

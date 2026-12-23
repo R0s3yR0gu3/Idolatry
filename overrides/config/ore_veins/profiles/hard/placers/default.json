@@ -1,0 +1,109 @@
+[
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "minecraft:andesite"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "minecraft:diorite"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "minecraft:granite"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "minecraft:calcite"
+        }
+    },
+    {
+        "spec": "overworld-lens",
+        "spawnChance": 0.4,
+        "variables": {
+            "primaryOre": "minecraft:coal_ore",
+            "secondaryOre": "minecraft:deepslate_coal_ore",
+            "primaryChance": "40"
+        }
+    },
+    {
+        "spec": "overworld-clouds",
+        "spawnChance": 0.4,
+        "variables": {
+            "primaryOre": "minecraft:copper_ore",
+            "secondaryOre": "minecraft:deepslate_copper_ore"
+        }
+    },
+    {
+        "spec": "overworld-sphere",
+        "spawnChance": 0.4,
+        "variables": {
+            "primaryOre": "minecraft:iron_ore",
+            "secondaryOre": "minecraft:deepslate_iron_ore"
+        }
+    },
+    {
+        "spec": "overworld-falloff",
+        "spawnChance": 0.2,
+        "variables": {
+            "primaryOre": "minecraft:gold_ore",
+            "secondaryOre": "minecraft:deepslate_gold_ore"
+        }
+    },
+    {
+        "spec": "overworld-kimberlite",
+        "spawnChance": 0.03,
+        "variables": {
+            "primaryOre": "minecraft:redstone_ore",
+            "secondaryOre": "minecraft:deepslate_redstone_ore",
+            "primaryChance": "10",
+            "obsidianChance": "30",
+            "tuffChance": "60"
+        }
+    },
+    {
+        "spec": "overworld-sphere",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "minecraft:lapis_ore",
+            "secondaryOre": "minecraft:deepslate_lapis_ore",
+            "primaryChance": "10"
+        }
+    },
+    {
+        "spec": "overworld-kimberlite",
+        "spawnChance": 0.03,
+        "variables": {
+            "primaryOre": "minecraft:diamond_ore",
+            "secondaryOre": "minecraft:deepslate_diamond_ore",
+            "primaryChance": "8",
+            "coalChance": "15",
+            "lavaChance": "2",
+            "obsidianChance": "20",
+            "gravelChance": "25",
+            "tuffChance": "30"
+        }
+    },
+    {
+        "spec": "overworld-kimberlite",
+        "spawnChance": 0.03,
+        "variables": {
+            "primaryOre": "minecraft:coal_ore",
+            "secondaryOre": "minecraft:deepslate_coal_ore",
+            "primaryChance": "25",
+            "obsidianChance": "20",
+            "gravelChance": "25",
+            "tuffChance": "30"
+        }
+    }
+]

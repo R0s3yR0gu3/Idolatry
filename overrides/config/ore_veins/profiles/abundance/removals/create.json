@@ -1,0 +1,13 @@
+[
+    {
+        "dimensionId": "minecraft:overworld",
+        "blocksToRemove": [
+            "create:crimsite",
+            "create:asurine",
+            "create:veridium",
+            "create:scoria",
+            "create:limestone",
+            "create:zinc_ore"
+        ]
+    }
+]

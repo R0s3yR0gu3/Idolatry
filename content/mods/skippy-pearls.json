@@ -1,0 +1,23 @@
+{
+  "name": "Skippy Pearls",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "KM7gMSY1",
+      "slug": "skippy-pearls",
+      "versionId": "b8Qe8dIr",
+      "versionNumber": "v2.0+universal+Mod",
+      "filename": "skippy-pearls-v2.0+universal.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/KM7gMSY1/versions/b8Qe8dIr/skippy-pearls-v2.0%2Buniversal.jar",
+      "sha1": "870dc02aba5c0eb0104c65cd8d961689ec7021ec",
+      "sha512": "eb541f42977652624421fdde0333e047b7ca6633c97cb2ca2ecbb86bbfa5d93aea01c46c58d3b6a8691dccd85e3c28ecf2222fafef06711c8b919d2ef85c8e8a",
+      "fileSize": 13841
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

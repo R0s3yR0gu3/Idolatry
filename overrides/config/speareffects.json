@@ -80,7 +80,7 @@
         "Wind Streaks": {
           "expanded": true,
           "options": {
-            "Wind Streaks Enabled": false,
+            "Wind Streaks Enabled": true,
             "Wind Streak Color": {
               "r": 255,
               "g": 255,
@@ -104,7 +104,7 @@
         "Droplet Trail": {
           "expanded": true,
           "options": {
-            "Droplets Enabled": true,
+            "Droplets Enabled": false,
             "Droplet Color": {
               "r": 150,
               "g": 50,

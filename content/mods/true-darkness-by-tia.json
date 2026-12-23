@@ -1,0 +1,23 @@
+{
+  "name": "True Darkness",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xeh0cv6v",
+      "slug": "true-darkness-by-tia",
+      "versionId": "3resjDVD",
+      "versionNumber": "2.0.0",
+      "filename": "true-darkness-2.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xeh0cv6v/versions/3resjDVD/true-darkness-2.0.0.jar",
+      "sha1": "aec24b34ec1ec84d7e07ed696afeb4fd6115d9b7",
+      "sha512": "d49da09593b1502ced1534bfd04e8da6d9864bbfa8d2f5f882b4650f18d55cfcf5ad497cc2c1bff587fc511c3c088e4bdd21a02e728976171b9443117d653b24",
+      "fileSize": 477688
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

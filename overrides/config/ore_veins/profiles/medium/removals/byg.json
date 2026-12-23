@@ -1,0 +1,8 @@
+[
+    {
+        "dimensionId": "minecraft:nether",
+        "blocksToRemove": [
+            "byg:pendorite_ore"
+        ]
+    }
+]

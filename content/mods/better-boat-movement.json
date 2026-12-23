@@ -1,0 +1,23 @@
+{
+  "name": "Better Boat Movement",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "wTfH1dkt",
+      "slug": "better-boat-movement",
+      "versionId": "YP8ImbNX",
+      "versionNumber": "3.2.0-26.1+fabric",
+      "filename": "better-boat-movement-3.2.0-26.1+fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/wTfH1dkt/versions/YP8ImbNX/better-boat-movement-3.2.0-26.1%2Bfabric.jar",
+      "sha1": "34b2cd98b6cc754667cdae69ac8b22c4025e8a74",
+      "sha512": "476a35f7e41e01797eac51ff667f42ffb0ad515ca4964f4c4c5ace6ea49ac2bc22a0d54cee79aeaffcf925ee445b5decd0f497501278ec66e7800854add478c3",
+      "fileSize": 381075
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Sounds",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ZouiUX7t",
+      "slug": "sound",
+      "versionId": "dxXpKQSG",
+      "versionNumber": "2.7.0+26.2-fabric",
+      "filename": "sounds-2.7.0+26.2-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZouiUX7t/versions/dxXpKQSG/sounds-2.7.0%2B26.2-fabric.jar",
+      "sha1": "dc8fbed415c054a0ac0f1dcba39729f408513bbf",
+      "sha512": "37ea721bf595f61676c671317faa70c4392b614ba9d81496eda7b23f56a1dcd73b8f09eae2f147038b8abdb24dc648ac29625e6b37f0df74757e893ac0b39460",
+      "fileSize": 8149757
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

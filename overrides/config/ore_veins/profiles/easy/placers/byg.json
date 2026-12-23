@@ -1,0 +1,48 @@
+[
+    {
+        "spec": "nether-pipe",
+        "spawnChance": 0.1,
+        "variables": {
+            "primaryOre": "minecraft:nether_quartz_ore",
+            "brimstoneOre": "byg:brimstone_nether_quartz_ore",
+            "blueOre": "byg:blue_nether_quartz_ore",
+            "primaryChance": "20",
+            "emptyChance": "0",
+            "netherrackChance": "80"
+        }
+    },
+    {
+        "spec": "nether-sphere",
+        "spawnChance": 0.4,
+        "variables": {
+            "primaryOre": "minecraft:nether_gold_ore",
+            "brimstoneOre": "byg:brimstone_nether_gold_ore",
+            "blueOre": "byg:blue_nether_gold_ore",
+            "primaryChance": "30",
+            "emptyChance": "70"
+        }
+    },
+    {
+        "spec": "nether-pipe",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "byg:pendorite_ore",
+            "brimstoneOre": "",
+            "blueOre": "",
+            "primaryChance": "30",
+            "emptyChance": "10",
+            "netherrackChance": "60"
+        }
+    },
+    {
+        "spec": "nether-sphere",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "",
+            "brimstoneOre": "byg:anthracite_ore",
+            "blueOre": "",
+            "primaryChance": "40",
+            "emptyChance": "60"
+        }
+    }
+]

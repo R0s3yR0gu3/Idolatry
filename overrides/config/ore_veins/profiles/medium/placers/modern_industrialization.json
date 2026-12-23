@@ -1,0 +1,125 @@
+[
+    {
+        "spec": "overworld-lens",
+        "spawnChance": 0.4,
+        "variables": {
+            "primaryOre": "modern_industrialization:lignite_coal_ore",
+            "secondaryOre": "modern_industrialization:deepslate_lignite_coal_ore",
+            "primaryChance": "40",
+            "emptyChance": "60"
+        }
+    },
+    {
+        "spec": "overworld-lens",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "modern_industrialization:bauxite_ore",
+            "secondaryOre": "modern_industrialization:deepslate_bauxite_ore",
+            "primaryChance": "35"
+        }
+    },
+    {
+        "spec": "overworld-kimberlite",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "modern_industrialization:tin_ore",
+            "secondaryOre": "modern_industrialization:deepslate_tin_ore",
+            "primaryChance": "30",
+            "coalChance": "0",
+            "lavaChance": "0",
+            "obsidianChance": "2",
+            "gravelChance": "68",
+            "tuffChance": "0"
+        }
+    },
+    {
+        "spec": "overworld-falloff",
+        "spawnChance": 0.4,
+        "variables": {
+            "primaryOre": "modern_industrialization:antimony_ore",
+            "secondaryOre": "modern_industrialization:deepslate_antimony_ore",
+            "primaryChance": "25"
+        }
+    },
+    {
+        "spec": "overworld-sphere",
+        "spawnChance": 0.4,
+        "variables": {
+            "primaryOre": "modern_industrialization:nickel_ore",
+            "secondaryOre": "modern_industrialization:deepslate_nickel_ore",
+            "primaryChance": "20"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "modern_industrialization:salt_ore",
+            "secondaryOre": "modern_industrialization:deepslate_salt_ore",
+            "primaryChance": "80"
+        }
+    },
+    {
+        "spec": "overworld-falloff",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "modern_industrialization:lead_ore",
+            "secondaryOre": "modern_industrialization:deepslate_lead_ore",
+            "primaryChance": "40"
+        }
+    },
+    {
+        "spec": "overworld-falloff",
+        "spawnChance": 0.3,
+        "variables": {
+            "primaryOre": "modern_industrialization:uranium_ore",
+            "secondaryOre": "modern_industrialization:deepslate_uranium_ore",
+            "primaryChance": "25"
+        }
+    },
+    {
+        "spec": "overworld-kimberlite",
+        "spawnChance": 0.1,
+        "variables": {
+            "primaryOre": "modern_industrialization:tungsten_ore",
+            "secondaryOre": "modern_industrialization:deepslate_tungsten_ore",
+            "primaryChance": "10",
+            "coalChance": "20",
+            "lavaChance": "0",
+            "obsidianChance": "20",
+            "gravelChance": "25",
+            "tuffChance": "25"
+        }
+    },
+    {
+        "spec": "overworld-kimberlite",
+        "spawnChance": 0.1,
+        "variables": {
+            "primaryOre": "modern_industrialization:mozanite_ore",
+            "secondaryOre": "modern_industrialization:deepslate_mozanite_ore",
+            "primaryChance": "10",
+            "coalChance": "20",
+            "lavaChance": "0",
+            "obsidianChance": "20",
+            "gravelChance": "25",
+            "tuffChance": "25"
+        }
+    },
+    {
+        "spec": "overworld-falloff",
+        "spawnChance": 0.1,
+        "shapeBuilder": {
+            "type": "Sphere",
+            "baseRadius": {
+                "type": "VolumeBalanced",
+                "min": 2.0,
+                "max": 24.0
+            }
+        },
+        "variables": {
+            "primaryOre": "modern_industrialization:iridium_ore",
+            "secondaryOre": "modern_industrialization:deepslate_iridium_ore",
+            "primaryChance": "10"
+        }
+    }
+]

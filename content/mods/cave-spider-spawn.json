@@ -1,0 +1,23 @@
+{
+  "name": "Cave Spider Spawn",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9IUlkb2K",
+      "slug": "cave-spider-spawn",
+      "versionId": "SK0tJ8VW",
+      "versionNumber": "26.2.0-1.5-fabric+forge+neo",
+      "filename": "cavespiderspawn-26.2.0-1.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9IUlkb2K/versions/SK0tJ8VW/cavespiderspawn-26.2.0-1.5.jar",
+      "sha1": "a6499585d5af1c12946aac645e85c78b9777c17b",
+      "sha512": "82eca22a9e6957f32fc36e1a74f5da02e4c3bdf5aae50af3d07d94013f32e673929f786d474c64ebef5857784f48fa46ab2990a5dbbfd970a0ddfed4b0d54b2e",
+      "fileSize": 27068
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

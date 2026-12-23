@@ -1,0 +1,51 @@
+{
+    "id": "overworld-disk",
+    "dimensionId": "minecraft:overworld",
+    "spawnChance": 1.0,
+    "placementHeight": {
+        "type": "Uniform",
+        "min": -48,
+        "max": 144
+    },
+    "shapeBuilder": {
+        "type": "Cylinder",
+        "baseRadius": {
+            "type": "AreaBalanced",
+            "min": 4.0,
+            "max": 96.0
+        },
+        "depth": {
+            "type": "Uniform",
+            "min": 1,
+            "max": 5
+        },
+        "radialNoise": {
+            "scale": 0.01
+        },
+        "heightNoise": {
+            "amplitude": 6.0,
+            "scale": 0.01
+        }
+    },
+    "composition": [
+        {
+            "chance": "primaryChance",
+            "mapping": {
+                "minecraft:stone": "primaryOre",
+                "minecraft:tuff": "primaryOre",
+                "minecraft:gravel": "primaryOre",
+                "minecraft:deepslate": "secondaryOre"
+            }
+        },
+        {
+            "chance": "emptyChance",
+            "mapping": {}
+        }
+    ],
+    "variables": {
+        "primaryChance": "100",
+        "emptyChance": "0",
+        "primaryOre": "",
+        "secondaryOre": ""
+    }
+}

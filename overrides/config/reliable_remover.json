@@ -1,7 +1,7 @@
 {
   "showAttackMessage": true,
   "showHandSwingMessage": true,
-  "showRemovalMessage": true,
+  "showRemovalMessage": false,
   "removeItemsFromCreativeTabs": true,
   "removeItemsFromRecipeViewers": true,
   "removeItemsFromInventories": true,
@@ -23,6 +23,8 @@
   "enableJeiRemoval": false,
   "showJeiToast": true,
   "showJeiChatMessages": true,
-  "reloadAfterRemoval": false,
-  "blacklistedItems": []
+  "reloadAfterRemoval": true,
+  "blacklistedItems": [
+    "create:crafting_blueprint"
+  ]
 }

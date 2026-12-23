@@ -1,0 +1,23 @@
+{
+  "name": "Multi Key Bindings",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "2VF6JEnL",
+      "slug": "multi-key-bindings",
+      "versionId": "lPkyDGdA",
+      "versionNumber": "1.4.1+26.2",
+      "filename": "multi-key-bindings-1.4.1+26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/2VF6JEnL/versions/lPkyDGdA/multi-key-bindings-1.4.1%2B26.2.jar",
+      "sha1": "392efcdc25c8a3cf69f16df1dbd5d1c6f4272550",
+      "sha512": "20d42d32da12eea31bc2bcda8b077134f2fb748806cdb7578f9743019be3dcd0abee131942f06e5c8de1b7b541c5f0cdaf0fb0539e665c1c78627a5beb0520f6",
+      "fileSize": 140244
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

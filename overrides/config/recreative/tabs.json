@@ -1,0 +1,3206 @@
+[
+  {
+    "action": "remove_tab",
+    "tab": [
+      "direbats:all",
+      "create:palettes",
+      "cushionbackport:cushionbackport",
+      "create:base",
+      "enderscape:enderscape",
+      "commodities:commodities"
+    ],
+    "remove_items": [],
+    "add_items": [],
+    "order": []
+  },
+  {
+    "action": "tab_order",
+    "tab": [],
+    "remove_items": [],
+    "add_items": [],
+    "order": [
+      "minecraft:hotbar",
+      "create:palettes",
+      "minecraft:op_blocks",
+      "minecraft:building_blocks",
+      "cushionbackport:cushionbackport",
+      "create:base",
+      "minecraft:colored_blocks",
+      "minecraft:inventory",
+      "minecraft:redstone_blocks",
+      "minecraft:food_and_drinks",
+      "minecraft:search",
+      "minecraft:spawn_eggs",
+      "minecraft:natural_blocks",
+      "minecraft:combat",
+      "enderscape:enderscape",
+      "minecraft:ingredients",
+      "commodities:commodities",
+      "minecraft:functional_blocks",
+      "minecraft:tools_and_utilities",
+      "direbats:all",
+      "farmersdelight:farmersdelight"
+    ]
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:op_blocks"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "create:creative_blaze_cake",
+        "before": "create:handheld_worldshaper"
+      },
+      {
+        "item": "create:handheld_worldshaper",
+        "after": "create:creative_blaze_cake"
+      },
+      {
+        "item": "create:creative_crate",
+        "after": "create:handheld_worldshaper"
+      },
+      {
+        "item": "create:creative_motor",
+        "after": "create:creative_crate"
+      },
+      {
+        "item": "create:creative_fluid_tank",
+        "after": "create:creative_motor"
+      },
+      {
+        "item": "minecraft:enchanting_table",
+        "after": "create:creative_fluid_tank"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:building_blocks"
+    ],
+    "remove_items": [
+      "picturesque:acacia_mosaic",
+      "picturesque:dark_oak_herringbone"
+    ],
+    "add_items": [
+      {
+        "item": "picturesque:white_bricks",
+        "after": "minecraft:bricks"
+      },
+      {
+        "item": "picturesque:light_gray_bricks",
+        "after": "picturesque:white_bricks"
+      },
+      {
+        "item": "picturesque:gray_bricks",
+        "after": "picturesque:light_gray_bricks"
+      },
+      {
+        "item": "picturesque:black_bricks",
+        "after": "picturesque:gray_bricks"
+      },
+      {
+        "item": "picturesque:brown_bricks",
+        "after": "picturesque:black_bricks"
+      },
+      {
+        "item": "picturesque:red_bricks",
+        "after": "picturesque:brown_bricks"
+      },
+      {
+        "item": "picturesque:orange_bricks",
+        "after": "picturesque:red_bricks"
+      },
+      {
+        "item": "picturesque:yellow_bricks",
+        "after": "picturesque:orange_bricks"
+      },
+      {
+        "item": "picturesque:lime_bricks",
+        "after": "picturesque:yellow_bricks"
+      },
+      {
+        "item": "picturesque:green_bricks",
+        "after": "picturesque:lime_bricks"
+      },
+      {
+        "item": "picturesque:cyan_bricks",
+        "after": "picturesque:green_bricks"
+      },
+      {
+        "item": "picturesque:light_blue_bricks",
+        "after": "picturesque:cyan_bricks"
+      },
+      {
+        "item": "picturesque:blue_bricks",
+        "after": "picturesque:light_blue_bricks"
+      },
+      {
+        "item": "picturesque:purple_bricks",
+        "after": "picturesque:blue_bricks"
+      },
+      {
+        "item": "picturesque:magenta_bricks",
+        "after": "picturesque:purple_bricks"
+      },
+      {
+        "item": "picturesque:pink_bricks",
+        "after": "picturesque:magenta_bricks"
+      },
+      {
+        "item": "create:andesite_alloy_block",
+        "after": "minecraft:coal_block"
+      },
+      {
+        "item": "create:andesite_bars",
+        "after": "create:andesite_alloy_block"
+      },
+      {
+        "item": "create:andesite_ladder",
+        "after": "create:andesite_bars"
+      },
+      {
+        "item": "create:andesite_scaffolding",
+        "after": "create:andesite_ladder"
+      },
+      {
+        "item": "create:andesite_casing",
+        "after": "create:andesite_scaffolding"
+      },
+      {
+        "item": "create:andesite_door",
+        "after": "create:andesite_casing"
+      },
+      {
+        "item": "create:zinc_block",
+        "after": "create:andesite_door"
+      },
+      {
+        "item": "create:brass_block",
+        "after": "create:zinc_block"
+      },
+      {
+        "item": "create:brass_bars",
+        "after": "create:brass_block"
+      },
+      {
+        "item": "create:brass_ladder",
+        "after": "create:brass_bars"
+      },
+      {
+        "item": "create:brass_scaffolding",
+        "after": "create:brass_ladder"
+      },
+      {
+        "item": "create:brass_casing",
+        "after": "create:brass_scaffolding"
+      },
+      {
+        "item": "create:brass_door",
+        "after": "create:brass_casing"
+      },
+      {
+        "item": "create:industrial_iron_block",
+        "after": "minecraft:iron_chain"
+      },
+      {
+        "item": "create:weathered_iron_block",
+        "after": "create:industrial_iron_block"
+      },
+      {
+        "item": "create:rose_quartz_block",
+        "after": "minecraft:smooth_quartz"
+      },
+      {
+        "item": "create:small_rose_quartz_tiles",
+        "after": "create:rose_quartz_block"
+      },
+      {
+        "item": "create:rose_quartz_tiles",
+        "after": "create:small_rose_quartz_tiles"
+      },
+      {
+        "item": "create:copper_tiles",
+        "after": "minecraft:oxidized_cut_copper"
+      },
+      {
+        "item": "create:exposed_copper_tiles",
+        "after": "create:copper_tiles"
+      },
+      {
+        "item": "create:weathered_copper_tiles",
+        "after": "create:exposed_copper_tiles"
+      },
+      {
+        "item": "create:oxidized_copper_tiles",
+        "after": "create:weathered_copper_tiles"
+      },
+      {
+        "item": "create:copper_shingles",
+        "after": "create:oxidized_copper_tiles"
+      },
+      {
+        "item": "create:exposed_copper_shingles",
+        "after": "create:copper_shingles"
+      },
+      {
+        "item": "create:weathered_copper_shingles",
+        "after": "create:exposed_copper_shingles"
+      },
+      {
+        "item": "create:oxidized_copper_shingles",
+        "after": "create:weathered_copper_shingles"
+      },
+      {
+        "item": "create:copper_door",
+        "after": "minecraft:oxidized_copper_door"
+      },
+      {
+        "item": "create:copper_table_cloth",
+        "after": "create:copper_door"
+      },
+      {
+        "item": "create:copper_scaffolding",
+        "after": "create:copper_table_cloth"
+      },
+      {
+        "item": "create:copper_ladder",
+        "after": "create:copper_scaffolding"
+      },
+      {
+        "item": "create:waxed_copper_tiles",
+        "after": "minecraft:waxed_oxidized_cut_copper"
+      },
+      {
+        "item": "create:waxed_exposed_copper_tiles",
+        "after": "create:waxed_copper_tiles"
+      },
+      {
+        "item": "create:waxed_weathered_copper_tiles",
+        "after": "create:waxed_exposed_copper_tiles"
+      },
+      {
+        "item": "create:waxed_oxidized_copper_tiles",
+        "after": "create:waxed_weathered_copper_tiles"
+      },
+      {
+        "item": "create:waxed_copper_shingles",
+        "after": "create:waxed_oxidized_copper_tiles"
+      },
+      {
+        "item": "create:waxed_exposed_copper_shingles",
+        "after": "create:waxed_copper_shingles"
+      },
+      {
+        "item": "create:waxed_weathered_copper_shingles",
+        "after": "create:waxed_exposed_copper_shingles"
+      },
+      {
+        "item": "create:waxed_oxidized_copper_shingles",
+        "after": "create:waxed_weathered_copper_shingles"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:colored_blocks"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "picturesque:white_bricks",
+        "after": "minecraft:bricks"
+      },
+      {
+        "item": "picturesque:light_gray_bricks",
+        "after": "picturesque:white_bricks"
+      },
+      {
+        "item": "picturesque:gray_bricks",
+        "after": "picturesque:light_gray_bricks"
+      },
+      {
+        "item": "picturesque:black_bricks",
+        "after": "picturesque:gray_bricks"
+      },
+      {
+        "item": "picturesque:brown_bricks",
+        "after": "picturesque:black_bricks"
+      },
+      {
+        "item": "picturesque:red_bricks",
+        "after": "picturesque:brown_bricks"
+      },
+      {
+        "item": "picturesque:orange_bricks",
+        "after": "picturesque:red_bricks"
+      },
+      {
+        "item": "picturesque:yellow_bricks",
+        "after": "picturesque:orange_bricks"
+      },
+      {
+        "item": "picturesque:lime_bricks",
+        "after": "picturesque:yellow_bricks"
+      },
+      {
+        "item": "picturesque:green_bricks",
+        "after": "picturesque:lime_bricks"
+      },
+      {
+        "item": "picturesque:cyan_bricks",
+        "after": "picturesque:green_bricks"
+      },
+      {
+        "item": "picturesque:light_blue_bricks",
+        "after": "picturesque:cyan_bricks"
+      },
+      {
+        "item": "picturesque:blue_bricks",
+        "after": "picturesque:light_blue_bricks"
+      },
+      {
+        "item": "picturesque:purple_bricks",
+        "after": "picturesque:blue_bricks"
+      },
+      {
+        "item": "picturesque:magenta_bricks",
+        "after": "picturesque:purple_bricks"
+      },
+      {
+        "item": "picturesque:pink_bricks",
+        "after": "picturesque:magenta_bricks"
+      },
+      {
+        "item": "create:white_postbox",
+        "after": "minecraft:pink_shulker_box"
+      },
+      {
+        "item": "create:light_gray_postbox",
+        "after": "create:white_postbox"
+      },
+      {
+        "item": "create:gray_postbox",
+        "after": "create:light_gray_postbox"
+      },
+      {
+        "item": "create:black_postbox",
+        "after": "create:gray_postbox"
+      },
+      {
+        "item": "create:brown_postbox",
+        "after": "create:black_postbox"
+      },
+      {
+        "item": "create:red_postbox",
+        "after": "create:brown_postbox"
+      },
+      {
+        "item": "create:orange_postbox",
+        "after": "create:red_postbox"
+      },
+      {
+        "item": "create:yellow_postbox",
+        "after": "create:orange_postbox"
+      },
+      {
+        "item": "create:lime_postbox",
+        "after": "create:yellow_postbox"
+      },
+      {
+        "item": "create:green_postbox",
+        "after": "create:lime_postbox"
+      },
+      {
+        "item": "create:cyan_postbox",
+        "after": "create:green_postbox"
+      },
+      {
+        "item": "create:light_blue_postbox",
+        "after": "create:cyan_postbox"
+      },
+      {
+        "item": "create:blue_postbox",
+        "after": "create:light_blue_postbox"
+      },
+      {
+        "item": "create:purple_postbox",
+        "after": "create:blue_postbox"
+      },
+      {
+        "item": "create:magenta_postbox",
+        "after": "create:purple_postbox"
+      },
+      {
+        "item": "create:pink_postbox",
+        "after": "create:magenta_postbox"
+      },
+      {
+        "item": "create:white_toolbox",
+        "after": "create:pink_postbox"
+      },
+      {
+        "item": "create:light_gray_toolbox",
+        "after": "create:white_toolbox"
+      },
+      {
+        "item": "create:gray_toolbox",
+        "after": "create:light_gray_toolbox"
+      },
+      {
+        "item": "create:black_toolbox",
+        "after": "create:gray_toolbox"
+      },
+      {
+        "item": "create:brown_toolbox",
+        "after": "create:black_toolbox"
+      },
+      {
+        "item": "create:red_toolbox",
+        "after": "create:brown_toolbox"
+      },
+      {
+        "item": "create:orange_toolbox",
+        "after": "create:red_toolbox"
+      },
+      {
+        "item": "create:yellow_toolbox",
+        "after": "create:orange_toolbox"
+      },
+      {
+        "item": "create:lime_toolbox",
+        "after": "create:yellow_toolbox"
+      },
+      {
+        "item": "create:green_toolbox",
+        "after": "create:lime_toolbox"
+      },
+      {
+        "item": "create:cyan_toolbox",
+        "after": "create:green_toolbox"
+      },
+      {
+        "item": "create:light_blue_toolbox",
+        "after": "create:cyan_toolbox"
+      },
+      {
+        "item": "create:blue_toolbox",
+        "after": "create:light_blue_toolbox"
+      },
+      {
+        "item": "create:purple_toolbox",
+        "after": "create:blue_toolbox"
+      },
+      {
+        "item": "create:magenta_toolbox",
+        "after": "create:purple_toolbox"
+      },
+      {
+        "item": "create:pink_toolbox",
+        "after": "create:magenta_toolbox"
+      },
+      {
+        "item": "create:copper_valve_handle",
+        "after": "minecraft:pink_candle"
+      },
+      {
+        "item": "create:white_valve_handle",
+        "after": "create:copper_valve_handle"
+      },
+      {
+        "item": "create:light_gray_valve_handle",
+        "after": "create:white_valve_handle"
+      },
+      {
+        "item": "create:gray_valve_handle",
+        "after": "create:light_gray_valve_handle"
+      },
+      {
+        "item": "create:black_valve_handle",
+        "after": "create:gray_valve_handle"
+      },
+      {
+        "item": "create:brown_valve_handle",
+        "after": "create:black_valve_handle"
+      },
+      {
+        "item": "create:red_valve_handle",
+        "after": "create:brown_valve_handle"
+      },
+      {
+        "item": "create:orange_valve_handle",
+        "after": "create:red_valve_handle"
+      },
+      {
+        "item": "create:yellow_valve_handle",
+        "after": "create:orange_valve_handle"
+      },
+      {
+        "item": "create:lime_valve_handle",
+        "after": "create:yellow_valve_handle"
+      },
+      {
+        "item": "create:green_valve_handle",
+        "after": "create:lime_valve_handle"
+      },
+      {
+        "item": "create:cyan_valve_handle",
+        "after": "create:green_valve_handle"
+      },
+      {
+        "item": "create:light_blue_valve_handle",
+        "after": "create:cyan_valve_handle"
+      },
+      {
+        "item": "create:blue_valve_handle",
+        "after": "create:light_blue_valve_handle"
+      },
+      {
+        "item": "create:purple_valve_handle",
+        "after": "create:blue_valve_handle"
+      },
+      {
+        "item": "create:magenta_valve_handle",
+        "after": "create:purple_valve_handle"
+      },
+      {
+        "item": "create:pink_valve_handle",
+        "after": "create:magenta_valve_handle"
+      },
+      {
+        "item": "create:white_table_cloth",
+        "after": "minecraft:pink_banner"
+      },
+      {
+        "item": "create:light_gray_table_cloth",
+        "after": "create:white_table_cloth"
+      },
+      {
+        "item": "create:gray_table_cloth",
+        "after": "create:light_gray_table_cloth"
+      },
+      {
+        "item": "create:black_table_cloth",
+        "after": "create:gray_table_cloth"
+      },
+      {
+        "item": "create:brown_table_cloth",
+        "after": "create:black_table_cloth"
+      },
+      {
+        "item": "create:red_table_cloth",
+        "after": "create:brown_table_cloth"
+      },
+      {
+        "item": "create:orange_table_cloth",
+        "after": "create:red_table_cloth"
+      },
+      {
+        "item": "create:yellow_table_cloth",
+        "after": "create:orange_table_cloth"
+      },
+      {
+        "item": "create:lime_table_cloth",
+        "after": "create:yellow_table_cloth"
+      },
+      {
+        "item": "create:green_table_cloth",
+        "after": "create:lime_table_cloth"
+      },
+      {
+        "item": "create:cyan_table_cloth",
+        "after": "create:green_table_cloth"
+      },
+      {
+        "item": "create:light_blue_table_cloth",
+        "after": "create:cyan_table_cloth"
+      },
+      {
+        "item": "create:blue_table_cloth",
+        "after": "create:light_blue_table_cloth"
+      },
+      {
+        "item": "create:purple_table_cloth",
+        "after": "create:blue_table_cloth"
+      },
+      {
+        "item": "create:magenta_table_cloth",
+        "after": "create:purple_table_cloth"
+      },
+      {
+        "item": "create:pink_table_cloth",
+        "after": "create:magenta_table_cloth"
+      },
+      {
+        "item": "cushionbackport:white_cushion",
+        "after": "comforts:sleeping_bag_black"
+      },
+      {
+        "item": "cushionbackport:light_gray_cushion",
+        "after": "cushionbackport:white_cushion"
+      },
+      {
+        "item": "cushionbackport:gray_cushion",
+        "after": "cushionbackport:light_gray_cushion"
+      },
+      {
+        "item": "cushionbackport:black_cushion",
+        "after": "cushionbackport:gray_cushion"
+      },
+      {
+        "item": "cushionbackport:brown_cushion",
+        "after": "cushionbackport:black_cushion"
+      },
+      {
+        "item": "cushionbackport:red_cushion",
+        "after": "cushionbackport:brown_cushion"
+      },
+      {
+        "item": "cushionbackport:orange_cushion",
+        "after": "cushionbackport:red_cushion"
+      },
+      {
+        "item": "cushionbackport:yellow_cushion",
+        "after": "cushionbackport:orange_cushion"
+      },
+      {
+        "item": "cushionbackport:lime_cushion",
+        "after": "cushionbackport:yellow_cushion"
+      },
+      {
+        "item": "cushionbackport:green_cushion",
+        "after": "cushionbackport:lime_cushion"
+      },
+      {
+        "item": "cushionbackport:cyan_cushion",
+        "after": "cushionbackport:green_cushion"
+      },
+      {
+        "item": "cushionbackport:light_blue_cushion",
+        "after": "cushionbackport:cyan_cushion"
+      },
+      {
+        "item": "cushionbackport:blue_cushion",
+        "after": "cushionbackport:light_blue_cushion"
+      },
+      {
+        "item": "cushionbackport:purple_cushion",
+        "after": "cushionbackport:blue_cushion"
+      },
+      {
+        "item": "cushionbackport:magenta_cushion",
+        "after": "cushionbackport:purple_cushion"
+      },
+      {
+        "item": "cushionbackport:pink_cushion",
+        "after": "cushionbackport:magenta_cushion"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:redstone_blocks"
+    ],
+    "remove_items": [
+      "minecraft:rail",
+      "minecraft:powered_rail",
+      "minecraft:detector_rail",
+      "minecraft:minecart",
+      "minecraft:activator_rail",
+      "minecraft:hopper_minecart",
+      "minecraft:chest_minecart",
+      "minecraft:furnace_minecart",
+      "minecraft:tnt_minecart"
+    ],
+    "add_items": [
+      {
+        "item": "create:shaft",
+        "after": "minecraft:redstone"
+      },
+      {
+        "item": "create:belt_connector",
+        "after": "create:shaft"
+      },
+      {
+        "item": "create:cogwheel",
+        "after": "create:belt_connector"
+      },
+      {
+        "item": "create:large_cogwheel",
+        "after": "create:cogwheel"
+      },
+      {
+        "item": "create:chain_conveyor",
+        "after": "create:large_cogwheel"
+      },
+      {
+        "item": "create:hand_crank",
+        "after": "minecraft:redstone_block"
+      },
+      {
+        "item": "create:copper_valve_handle",
+        "after": "create:hand_crank"
+      },
+      {
+        "item": "create:water_wheel",
+        "after": "create:copper_valve_handle"
+      },
+      {
+        "item": "create:large_water_wheel",
+        "after": "create:water_wheel"
+      },
+      {
+        "item": "create:steam_engine",
+        "after": "create:large_water_wheel"
+      },
+      {
+        "item": "create:pulse_repeater",
+        "after": "minecraft:comparator"
+      },
+      {
+        "item": "create:clutch",
+        "after": "create:pulse_repeater"
+      },
+      {
+        "item": "minecraft:redstone_lamp",
+        "after": "minecraft:waxed_oxidized_copper_bulb"
+      },
+      {
+        "item": "create:rose_quartz_lamp",
+        "after": "minecraft:redstone_lamp"
+      },
+      {
+        "item": "enderscape:blinklamp",
+        "after": "create:rose_quartz_lamp"
+      },
+      {
+        "item": "create:analog_lever",
+        "after": "minecraft:lever"
+      },
+      {
+        "item": "create:mechanical_piston",
+        "after": "minecraft:sticky_piston"
+      },
+      {
+        "item": "create:sticky_mechanical_piston",
+        "after": "create:mechanical_piston"
+      },
+      {
+        "item": "create:mechanical_bearing",
+        "after": "create:sticky_mechanical_piston"
+      },
+      {
+        "item": "create:gantry_carriage",
+        "after": "create:mechanical_bearing"
+      },
+      {
+        "item": "create:elevator_pulley",
+        "after": "create:gantry_carriage"
+      },
+      {
+        "item": "create:mechanical_crafter",
+        "after": "minecraft:crafter"
+      },
+      {
+        "item": "create:crushing_wheel",
+        "after": "create:mechanical_crafter"
+      },
+      {
+        "item": "create:chute",
+        "after": "minecraft:hopper"
+      },
+      {
+        "item": "create:item_vault",
+        "after": "minecraft:barrel"
+      },
+      {
+        "item": "create:package_frogport",
+        "after": "create:item_vault"
+      },
+      {
+        "item": "create:packager",
+        "after": "create:package_frogport"
+      },
+      {
+        "item": "create:repackager",
+        "after": "create:packager"
+      },
+      {
+        "item": "create:mechanical_arm",
+        "after": "create:repackager"
+      },
+      {
+        "item": "minecraft:note_block",
+        "after": "minecraft:jukebox"
+      },
+      {
+        "item": "create:content_observer",
+        "after": "minecraft:observer"
+      },
+      {
+        "item": "create:fluid_pipe",
+        "after": "enderscape:puruberry"
+      },
+      {
+        "item": "create:mechanical_pump",
+        "after": "create:fluid_pipe"
+      },
+      {
+        "item": "create:smart_fluid_pipe",
+        "after": "create:mechanical_pump"
+      },
+      {
+        "item": "create:fluid_tank",
+        "after": "create:smart_fluid_pipe"
+      },
+      {
+        "item": "create:spout",
+        "after": "create:fluid_tank"
+      },
+      {
+        "item": "create:portable_fluid_interface",
+        "after": "create:spout"
+      },
+      {
+        "item": "create:track",
+        "after": "create:portable_fluid_interface"
+      },
+      {
+        "item": "create:railway_casing",
+        "after": "create:track"
+      },
+      {
+        "item": "create:controls",
+        "after": "create:railway_casing"
+      },
+      {
+        "item": "create:track_station",
+        "after": "create:controls"
+      },
+      {
+        "item": "create:track_observer",
+        "after": "create:track_station"
+      },
+      {
+        "item": "create:track_signal",
+        "after": "create:track_observer"
+      },
+      {
+        "item": "create:schedule",
+        "after": "create:track_signal"
+      },
+      {
+        "item": "create:mechanical_drill",
+        "after": "create:schedule"
+      },
+      {
+        "item": "create:mechanical_saw",
+        "after": "create:mechanical_drill"
+      },
+      {
+        "item": "create:mechanical_plough",
+        "after": "create:mechanical_saw"
+      },
+      {
+        "item": "create:mechanical_harvester",
+        "after": "create:mechanical_plough"
+      },
+      {
+        "item": "create:mechanical_roller",
+        "after": "create:mechanical_harvester"
+      },
+      {
+        "item": "combustible_depths:soul_ignite",
+        "after": "minecraft:tnt"
+      },
+      {
+        "item": "combustible_depths:ignite",
+        "after": "combustible_depths:soul_ignite"
+      },
+      {
+        "item": "create:peculiar_bell",
+        "after": "combustible_depths:ignite"
+      },
+      {
+        "item": "create:haunted_bell",
+        "after": "create:peculiar_bell"
+      },
+      {
+        "item": "create:desk_bell",
+        "after": "minecraft:bell"
+      },
+      {
+        "item": "create:steam_whistle",
+        "after": "create:desk_bell"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:food_and_drinks"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "farmersdelight:stove",
+        "before": "minecraft:apple"
+      },
+      {
+        "item": "farmersdelight:cooking_pot",
+        "after": "farmersdelight:stove"
+      },
+      {
+        "item": "farmersdelight:skillet",
+        "after": "farmersdelight:cooking_pot"
+      },
+      {
+        "item": "farmersdelight:flint_knife",
+        "after": "farmersdelight:skillet"
+      },
+      {
+        "item": "farmersdelight:copper_knife",
+        "after": "farmersdelight:flint_knife"
+      },
+      {
+        "item": "farmersdelight:iron_knife",
+        "after": "farmersdelight:copper_knife"
+      },
+      {
+        "item": "farmersdelight:golden_knife",
+        "after": "farmersdelight:iron_knife"
+      },
+      {
+        "item": "farmersdelight:diamond_knife",
+        "after": "farmersdelight:golden_knife"
+      },
+      {
+        "item": "farmersdelight:netherite_knife",
+        "after": "farmersdelight:diamond_knife"
+      },
+      {
+        "item": "create:honeyed_apple",
+        "after": "minecraft:apple"
+      },
+      {
+        "item": "farmersdelight:melon_popsicle",
+        "after": "minecraft:melon_slice"
+      },
+      {
+        "item": "farmersdelight:pumpkin_slice",
+        "after": "farmersdelight:melon_popsicle"
+      },
+      {
+        "item": "create:chocolate_glazed_berries",
+        "after": "minecraft:sweet_berries"
+      },
+      {
+        "item": "farmersdelight:stuffed_potato",
+        "after": "minecraft:baked_potato"
+      },
+      {
+        "item": "farmersdelight:tomato",
+        "after": "minecraft:poisonous_potato"
+      },
+      {
+        "item": "farmersdelight:cabbage",
+        "after": "minecraft:beetroot"
+      },
+      {
+        "item": "farmersdelight:cabbage_leaf",
+        "after": "farmersdelight:cabbage"
+      },
+      {
+        "item": "farmersdelight:horse_feed",
+        "after": "farmersdelight:cabbage_leaf"
+      },
+      {
+        "item": "farmersdelight:minced_beef",
+        "after": "minecraft:beef"
+      },
+      {
+        "item": "farmersdelight:beef_patty",
+        "after": "minecraft:cooked_beef"
+      },
+      {
+        "item": "farmersdelight:steak_and_potatoes",
+        "after": "farmersdelight:beef_patty"
+      },
+      {
+        "item": "farmersdelight:ham",
+        "after": "minecraft:porkchop"
+      },
+      {
+        "item": "farmersdelight:cooked_bacon",
+        "after": "minecraft:cooked_porkchop"
+      },
+      {
+        "item": "farmersdelight:mutton_chops",
+        "after": "minecraft:mutton"
+      },
+      {
+        "item": "farmersdelight:cooked_mutton_chops",
+        "after": "minecraft:cooked_mutton"
+      },
+      {
+        "item": "farmersdelight:chicken_cuts",
+        "after": "minecraft:chicken"
+      },
+      {
+        "item": "farmersdelight:cooked_chicken_cuts",
+        "after": "minecraft:cooked_chicken"
+      },
+      {
+        "item": "farmersdelight:cod_slice",
+        "after": "minecraft:cod"
+      },
+      {
+        "item": "farmersdelight:cooked_cod_slice",
+        "after": "minecraft:cooked_cod"
+      },
+      {
+        "item": "farmersdelight:cod_roll",
+        "after": "farmersdelight:cooked_cod_slice"
+      },
+      {
+        "item": "farmersdelight:salmon_slice",
+        "after": "minecraft:salmon"
+      },
+      {
+        "item": "farmersdelight:cooked_salmon_slice",
+        "after": "minecraft:cooked_salmon"
+      },
+      {
+        "item": "farmersdelight:salmon_roll",
+        "after": "farmersdelight:cooked_salmon_slice"
+      },
+      {
+        "item": "farmersdelight:grilled_salmon",
+        "after": "farmersdelight:salmon_roll"
+      },
+      {
+        "item": "farmersdelight:rice_roll_medley_block",
+        "after": "minecraft:pufferfish"
+      },
+      {
+        "item": "farmersdelight:wheat_dough",
+        "after": "farmersdelight:rice_roll_medley_block"
+      },
+      {
+        "item": "farmersdelight:chicken_sandwich",
+        "after": "minecraft:bread"
+      },
+      {
+        "item": "farmersdelight:egg_sandwich",
+        "after": "farmersdelight:chicken_sandwich"
+      },
+      {
+        "item": "farmersdelight:bacon_sandwich",
+        "after": "farmersdelight:egg_sandwich"
+      },
+      {
+        "item": "create:sweet_roll",
+        "after": "farmersdelight:bacon_sandwich"
+      },
+      {
+        "item": "farmersdelight:sweet_berry_cookie",
+        "after": "minecraft:cookie"
+      },
+      {
+        "item": "farmersdelight:honey_cookie",
+        "after": "farmersdelight:sweet_berry_cookie"
+      },
+      {
+        "item": "farmersdelight:cake_slice",
+        "after": "minecraft:cake"
+      },
+      {
+        "item": "farmersdelight:pumpkin_pie_slice",
+        "after": "minecraft:pumpkin_pie"
+      },
+      {
+        "item": "farmersdelight:chocolate_pie",
+        "after": "farmersdelight:pumpkin_pie_slice"
+      },
+      {
+        "item": "farmersdelight:chocolate_pie_slice",
+        "after": "farmersdelight:chocolate_pie"
+      },
+      {
+        "item": "farmersdelight:apple_pie",
+        "after": "farmersdelight:chocolate_pie_slice"
+      },
+      {
+        "item": "farmersdelight:apple_pie_slice",
+        "after": "farmersdelight:apple_pie"
+      },
+      {
+        "item": "farmersdelight:sweet_berry_cheesecake",
+        "after": "farmersdelight:apple_pie_slice"
+      },
+      {
+        "item": "farmersdelight:sweet_berry_cheesecake_slice",
+        "after": "farmersdelight:sweet_berry_cheesecake"
+      },
+      {
+        "item": "create:bar_of_chocolate",
+        "after": "farmersdelight:sweet_berry_cheesecake_slice"
+      },
+      {
+        "item": "farmersdelight:chicken_soup",
+        "after": "minecraft:rabbit_stew"
+      },
+      {
+        "item": "farmersdelight:vegetable_soup",
+        "after": "farmersdelight:chicken_soup"
+      },
+      {
+        "item": "farmersdelight:noodle_soup",
+        "after": "farmersdelight:vegetable_soup"
+      },
+      {
+        "item": "farmersdelight:onion_soup",
+        "after": "farmersdelight:noodle_soup"
+      },
+      {
+        "item": "farmersdelight:pumpkin_soup",
+        "after": "farmersdelight:onion_soup"
+      },
+      {
+        "item": "farmersdelight:bone_broth",
+        "after": "farmersdelight:pumpkin_soup"
+      },
+      {
+        "item": "farmersdelight:beef_stew",
+        "after": "farmersdelight:bone_broth"
+      },
+      {
+        "item": "farmersdelight:fish_stew",
+        "after": "farmersdelight:beef_stew"
+      },
+      {
+        "item": "farmersdelight:baked_cod_stew",
+        "after": "farmersdelight:fish_stew"
+      },
+      {
+        "item": "farmersdelight:glow_berry_custard",
+        "after": {
+          "item": "minecraft:suspicious_stew",
+          "components": {
+            "minecraft:suspicious_stew_effects": [
+              {
+                "id": "minecraft:speed",
+                "duration": 100
+              }
+            ]
+          }
+        }
+      },
+      {
+        "item": "farmersdelight:milk_bottle",
+        "after": "minecraft:milk_bucket"
+      },
+      {
+        "item": "create:builders_tea",
+        "after": "enderscape:drift_jelly_bottle"
+      },
+      {
+        "item": "farmersdelight:apple_cider",
+        "after": "create:builders_tea"
+      },
+      {
+        "item": "farmersdelight:hot_cocoa",
+        "after": "farmersdelight:apple_cider"
+      },
+      {
+        "item": "farmersdelight:melon_juice",
+        "after": "farmersdelight:hot_cocoa"
+      },
+      {
+        "item": "farmersdelight:dog_food",
+        "after": {
+          "item": "minecraft:ominous_bottle",
+          "components": {
+            "minecraft:ominous_bottle_amplifier": 4
+          }
+        }
+      },
+      {
+        "item": "farmersdelight:horse_feed",
+        "after": "farmersdelight:dog_food"
+      },
+      {
+        "item": "create:blaze_cake",
+        "after": "farmersdelight:horse_feed"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "farmersdelight:farmersdelight"
+    ],
+    "remove_items": [
+      "farmersdelight:horse_feed",
+      "farmersdelight:dog_food",
+      "farmersdelight:rice_roll_medley_block",
+      "farmersdelight:gleaming_salad",
+      "farmersdelight:gleaming_salad_block",
+      "farmersdelight:shepherds_pie",
+      "farmersdelight:shepherds_pie_block",
+      "farmersdelight:honey_glazed_ham",
+      "farmersdelight:honey_glazed_ham_block",
+      "farmersdelight:stuffed_pumpkin",
+      "farmersdelight:stuffed_pumpkin_block",
+      "farmersdelight:roast_chicken",
+      "farmersdelight:roast_chicken_block",
+      "farmersdelight:grilled_salmon",
+      "farmersdelight:squid_ink_pasta",
+      "farmersdelight:ratatouille",
+      "farmersdelight:steak_and_potatoes",
+      "farmersdelight:vegetable_noodles",
+      "farmersdelight:roasted_mutton_chops",
+      "farmersdelight:mushroom_rice",
+      "farmersdelight:pasta_with_mutton_chop",
+      "farmersdelight:pasta_with_meatballs",
+      "farmersdelight:bacon_and_eggs",
+      "farmersdelight:onion_soup",
+      "farmersdelight:noodle_soup",
+      "farmersdelight:baked_cod_stew",
+      "farmersdelight:pumpkin_soup",
+      "farmersdelight:fried_rice",
+      "farmersdelight:fish_stew",
+      "farmersdelight:vegetable_soup",
+      "farmersdelight:chicken_soup",
+      "farmersdelight:beef_stew",
+      "farmersdelight:bone_broth",
+      "farmersdelight:cooked_rice",
+      "farmersdelight:kelp_roll_slice",
+      "farmersdelight:kelp_roll",
+      "farmersdelight:cod_roll",
+      "farmersdelight:salmon_roll",
+      "farmersdelight:cabbage_rolls",
+      "farmersdelight:stuffed_potato",
+      "farmersdelight:dumplings",
+      "farmersdelight:mutton_wrap",
+      "farmersdelight:bacon_sandwich",
+      "farmersdelight:hamburger",
+      "farmersdelight:chicken_sandwich",
+      "farmersdelight:egg_sandwich",
+      "farmersdelight:barbecue_stick",
+      "farmersdelight:nether_salad",
+      "farmersdelight:mixed_salad",
+      "farmersdelight:fruit_salad",
+      "farmersdelight:glow_berry_custard",
+      "farmersdelight:melon_popsicle",
+      "farmersdelight:honey_cookie",
+      "farmersdelight:sweet_berry_cookie",
+      "farmersdelight:pumpkin_pie_slice",
+      "farmersdelight:chocolate_pie_slice",
+      "farmersdelight:sweet_berry_cheesecake_slice",
+      "farmersdelight:apple_pie_slice",
+      "farmersdelight:cake_slice",
+      "farmersdelight:chocolate_pie",
+      "farmersdelight:sweet_berry_cheesecake",
+      "farmersdelight:apple_pie",
+      "farmersdelight:pie_crust",
+      "farmersdelight:smoked_ham",
+      "farmersdelight:ham",
+      "farmersdelight:cooked_mutton_chops",
+      "farmersdelight:mutton_chops",
+      "farmersdelight:cooked_salmon_slice",
+      "farmersdelight:salmon_slice",
+      "farmersdelight:cooked_cod_slice",
+      "farmersdelight:cod_slice",
+      "farmersdelight:cooked_bacon",
+      "farmersdelight:bacon",
+      "farmersdelight:cooked_chicken_cuts",
+      "farmersdelight:chicken_cuts",
+      "farmersdelight:beef_patty",
+      "farmersdelight:minced_beef",
+      "farmersdelight:cabbage_leaf",
+      "farmersdelight:pumpkin_slice",
+      "farmersdelight:raw_pasta",
+      "farmersdelight:wheat_dough",
+      "farmersdelight:tomato_sauce",
+      "farmersdelight:melon_juice",
+      "farmersdelight:apple_cider",
+      "farmersdelight:hot_cocoa",
+      "farmersdelight:milk_bottle",
+      "farmersdelight:fried_egg",
+      "farmersdelight:rotten_tomato",
+      "farmersdelight:tomato_seeds",
+      "farmersdelight:cabbage_seeds",
+      "farmersdelight:rice",
+      "farmersdelight:rice_panicle",
+      "farmersdelight:onion",
+      "farmersdelight:tomato",
+      "farmersdelight:cabbage",
+      "farmersdelight:red_mushroom_colony",
+      "farmersdelight:brown_mushroom_colony",
+      "farmersdelight:wild_rice",
+      "farmersdelight:wild_beetroots",
+      "farmersdelight:wild_potatoes",
+      "farmersdelight:wild_carrots",
+      "farmersdelight:wild_tomatoes",
+      "farmersdelight:wild_onions",
+      "farmersdelight:wild_cabbages",
+      "farmersdelight:sandy_shrub",
+      "farmersdelight:tree_bark",
+      "farmersdelight:canvas",
+      "farmersdelight:straw",
+      "farmersdelight:golden_knife",
+      "farmersdelight:netherite_knife",
+      "farmersdelight:diamond_knife",
+      "farmersdelight:iron_knife",
+      "farmersdelight:copper_knife",
+      "farmersdelight:flint_knife",
+      "farmersdelight:pink_hanging_canvas_sign",
+      "farmersdelight:pink_canvas_sign",
+      "farmersdelight:magenta_hanging_canvas_sign",
+      "farmersdelight:magenta_canvas_sign",
+      "farmersdelight:purple_hanging_canvas_sign",
+      "farmersdelight:purple_canvas_sign",
+      "farmersdelight:blue_hanging_canvas_sign",
+      "farmersdelight:blue_canvas_sign",
+      "farmersdelight:light_blue_hanging_canvas_sign",
+      "farmersdelight:light_blue_canvas_sign",
+      "farmersdelight:cyan_hanging_canvas_sign",
+      "farmersdelight:cyan_canvas_sign",
+      "farmersdelight:green_hanging_canvas_sign",
+      "farmersdelight:green_canvas_sign",
+      "farmersdelight:lime_hanging_canvas_sign",
+      "farmersdelight:lime_canvas_sign",
+      "farmersdelight:yellow_hanging_canvas_sign",
+      "farmersdelight:yellow_canvas_sign",
+      "farmersdelight:orange_hanging_canvas_sign",
+      "farmersdelight:orange_canvas_sign",
+      "farmersdelight:red_hanging_canvas_sign",
+      "farmersdelight:red_canvas_sign",
+      "farmersdelight:brown_hanging_canvas_sign",
+      "farmersdelight:brown_canvas_sign",
+      "farmersdelight:black_hanging_canvas_sign",
+      "farmersdelight:black_canvas_sign",
+      "farmersdelight:gray_hanging_canvas_sign",
+      "farmersdelight:gray_canvas_sign",
+      "farmersdelight:light_gray_hanging_canvas_sign",
+      "farmersdelight:light_gray_canvas_sign",
+      "farmersdelight:white_hanging_canvas_sign",
+      "farmersdelight:white_canvas_sign",
+      "farmersdelight:hanging_canvas_sign",
+      "farmersdelight:canvas_sign",
+      "farmersdelight:rope",
+      "farmersdelight:rich_soil_farmland",
+      "farmersdelight:rich_soil",
+      "farmersdelight:organic_compost",
+      "farmersdelight:rope_fence_gate",
+      "farmersdelight:rope_fence",
+      "farmersdelight:canvas_rug",
+      "farmersdelight:half_tatami_mat",
+      "farmersdelight:full_tatami_mat",
+      "farmersdelight:tatami",
+      "farmersdelight:warped_cabinet",
+      "farmersdelight:crimson_cabinet",
+      "farmersdelight:pale_oak_cabinet",
+      "farmersdelight:bamboo_cabinet",
+      "farmersdelight:cherry_cabinet",
+      "farmersdelight:mangrove_cabinet",
+      "farmersdelight:dark_oak_cabinet",
+      "farmersdelight:acacia_cabinet",
+      "farmersdelight:jungle_cabinet",
+      "farmersdelight:birch_cabinet",
+      "farmersdelight:spruce_cabinet",
+      "farmersdelight:oak_cabinet",
+      "farmersdelight:safety_net",
+      "farmersdelight:straw_bale",
+      "farmersdelight:rice_bag",
+      "farmersdelight:rice_bale",
+      "farmersdelight:onion_crate",
+      "farmersdelight:tomato_crate",
+      "farmersdelight:cabbage_crate",
+      "farmersdelight:beetroot_crate",
+      "farmersdelight:potato_crate",
+      "farmersdelight:carrot_crate",
+      "farmersdelight:bamboo_basket",
+      "farmersdelight:wooden_basket",
+      "farmersdelight:cutting_board",
+      "farmersdelight:skillet",
+      "farmersdelight:cooking_pot",
+      "farmersdelight:stove"
+    ],
+    "add_items": [
+      {
+        "item": "minecraft:enchanted_book",
+        "before": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "mob-ai-tweaks:after_burner": 4
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:adrenaline": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:adrenaline": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:after_burner": 4
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "mob-ai-tweaks:after_burner": 4
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:amphibious": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:amphibious": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:apex": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:apex": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:assimilation": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:assimilation": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:auto_loading_holster": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "mob-ai-tweaks:auto_loading_holster": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "farmersdelight:backstabbing": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "farmersdelight:backstabbing": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:beheading": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:beheading": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:berserk": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:berserk": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:blasting_impression": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "mob-ai-tweaks:blasting_impression": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:bouncy": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:bouncy": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:brimstone": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:brimstone": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:bundling": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enderscape:bundling": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:buoy": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:buoy": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:burrowing": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:burrowing": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "create:capacity": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "create:capacity": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:channeling": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "minecraft:channeling": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:chaos": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:chaos": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:dash": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:dash": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:delay": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:delay": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:despise": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "mob-ai-tweaks:despise": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:disarm": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:disarm": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:e_speed": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:e_speed": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:extracting": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:extracting": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:fire_aspect": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "minecraft:fire_aspect": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:frostbite": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:frostbite": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:gale": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:gale": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:grapple": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:grapple": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "clifftree:incubation_curse": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "clifftree:incubation_curse": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:leech": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:leech": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:luck_of_the_sea": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "minecraft:luck_of_the_sea": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:lumberjack": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:lumberjack": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:lunge": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "minecraft:lunge": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:meteor": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:meteor": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:perception": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:perception": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:phasing": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:phasing": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "create:potato_recovery": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "create:potato_recovery": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:rebound": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enderscape:rebound": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:resonance": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enderscape:resonance": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:riptide": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "minecraft:riptide": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:scatter": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:scatter": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:scooping": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:scooping": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:silk_touch": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "minecraft:silk_touch": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:slide": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:slide": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:sticky": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:sticky": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:strafe": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:strafe": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:stun_burst": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enderscape:stun_burst": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:thunderstruck": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:thunderstruck": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:torch": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:torch": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:transdimensional": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enderscape:transdimensional": 1
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:veil": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:veil": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:wardenspine": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:wardenspine": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:warp": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "enchancement:warp": 2
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "origins:water_protection": 4
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "origins:water_protection": 4
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:whispering_edge": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "after": {
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "mob-ai-tweaks:whispering_edge": 3
+            }
+          }
+        },
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:wind_burst": 3
+          }
+        }
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:spawn_eggs"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "minecraft:frogspawn",
+        "after": "minecraft:creaking_heart"
+      },
+      {
+        "item": "minecraft:egg",
+        "after": "minecraft:frogspawn"
+      },
+      {
+        "item": "minecraft:brown_egg",
+        "after": "minecraft:egg"
+      },
+      {
+        "item": "minecraft:blue_egg",
+        "after": "minecraft:brown_egg"
+      },
+      {
+        "item": "minecraft:sniffer_egg",
+        "after": "minecraft:blue_egg"
+      },
+      {
+        "item": "minecraft:turtle_egg",
+        "after": "minecraft:sniffer_egg"
+      },
+      {
+        "item": "direbats:direbat_spawn_egg",
+        "after": "minecraft:bat_spawn_egg"
+      },
+      {
+        "item": "minecraft:villager_spawn_egg",
+        "after": "minecraft:trader_llama_spawn_egg"
+      },
+      {
+        "item": "minecraft:zombie_villager_spawn_egg",
+        "after": "minecraft:wandering_trader_spawn_egg"
+      },
+      {
+        "item": "minecraft:bogged_spawn_egg",
+        "after": "minecraft:stray_spawn_egg"
+      },
+      {
+        "item": "minecraft:drowned_spawn_egg",
+        "after": "minecraft:zombie_horse_spawn_egg"
+      },
+      {
+        "item": "minecraft:zombie_nautilus_spawn_egg",
+        "after": "minecraft:drowned_spawn_egg"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:combat"
+    ],
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "farmersdelight:flint_knife",
+        "after": "minecraft:netherite_sword"
+      },
+      {
+        "item": "farmersdelight:copper_knife",
+        "after": "farmersdelight:flint_knife"
+      },
+      {
+        "item": "farmersdelight:iron_knife",
+        "after": "farmersdelight:copper_knife"
+      },
+      {
+        "item": "farmersdelight:golden_knife",
+        "after": "farmersdelight:iron_knife"
+      },
+      {
+        "item": "farmersdelight:diamond_knife",
+        "after": "farmersdelight:golden_knife"
+      },
+      {
+        "item": "farmersdelight:netherite_knife",
+        "after": "farmersdelight:diamond_knife"
+      },
+      {
+        "item": "minecraft:wooden_axe",
+        "after": "minecraft:netherite_spear"
+      },
+      {
+        "item": "farmersdelight:skillet",
+        "after": "enderscape:dagger"
+      },
+      {
+        "item": "direbats:direbat_fang_arrow",
+        "after": "minecraft:arrow"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:ingredients"
+    ],
+    "remove_items": [
+      "commodities:iron_rod",
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:wind_burst": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:whispering_edge": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "origins:water_protection": 4
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:warp": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:wardenspine": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:veil": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:transdimensional": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:torch": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:thunderstruck": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:stun_burst": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:strafe": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:sticky": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:slide": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:silk_touch": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:scooping": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:scatter": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:riptide": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:resonance": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:rebound": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "create:potato_recovery": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:phasing": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:perception": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:meteor": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:lunge": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:lumberjack": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:luck_of_the_sea": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:leech": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "clifftree:incubation_curse": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:grapple": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:gale": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:frostbite": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:fire_aspect": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:extracting": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:e_speed": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:disarm": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:despise": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:delay": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:dash": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:chaos": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:channeling": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "create:capacity": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:burrowing": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:buoy": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enderscape:bundling": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:brimstone": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:bouncy": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:blasting_impression": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:berserk": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:beheading": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "farmersdelight:backstabbing": 3
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:auto_loading_holster": 1
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:assimilation": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:apex": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:amphibious": 2
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "mob-ai-tweaks:after_burner": 4
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "enchancement:adrenaline": 2
+          }
+        }
+      }
+    ],
+    "add_items": [
+      {
+        "item": "create:raw_zinc",
+        "after": "minecraft:raw_copper"
+      },
+      {
+        "item": "create:crushed_raw_copper",
+        "after": "minecraft:raw_gold"
+      },
+      {
+        "item": "create:crushed_raw_zinc",
+        "after": "create:crushed_raw_copper"
+      },
+      {
+        "item": "create:crushed_raw_iron",
+        "after": "create:crushed_raw_zinc"
+      },
+      {
+        "item": "create:crushed_raw_gold",
+        "after": "create:crushed_raw_iron"
+      },
+      {
+        "item": "minecraft:ancient_debris",
+        "after": "create:crushed_raw_gold"
+      },
+      {
+        "item": "create:rose_quartz",
+        "after": "minecraft:quartz"
+      },
+      {
+        "item": "create:polished_rose_quartz",
+        "after": "create:rose_quartz"
+      },
+      {
+        "item": "minecraft:echo_shard",
+        "after": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "create:zinc_nugget",
+        "after": "minecraft:copper_nugget"
+      },
+      {
+        "item": "create:brass_nugget",
+        "after": "create:zinc_nugget"
+      },
+      {
+        "item": "create:zinc_ingot",
+        "after": "minecraft:copper_ingot"
+      },
+      {
+        "item": "create:brass_ingot",
+        "after": "create:zinc_ingot"
+      },
+      {
+        "item": "create:copper_sheet",
+        "after": "enderscape:shadoline_ingot"
+      },
+      {
+        "item": "create:brass_sheet",
+        "after": "create:copper_sheet"
+      },
+      {
+        "item": "create:iron_sheet",
+        "after": "create:brass_sheet"
+      },
+      {
+        "item": "create:golden_sheet",
+        "after": "create:iron_sheet"
+      },
+      {
+        "item": "create:sturdy_sheet",
+        "after": "create:golden_sheet"
+      },
+      {
+        "item": "create:tree_fertilizer",
+        "after": "minecraft:flint"
+      },
+      {
+        "item": "create:cardboard",
+        "after": "commodities:canvas"
+      },
+      {
+        "item": "direbats:direbat_fang",
+        "after": "minecraft:feather"
+      },
+      {
+        "item": "modestmagic:stardust",
+        "after": "minecraft:heavy_core"
+      },
+      {
+        "item": "create:transmitter",
+        "after": "minecraft:ender_eye"
+      },
+      {
+        "item": "create:electron_tube",
+        "after": "create:transmitter"
+      },
+      {
+        "item": "create:propeller",
+        "after": "create:electron_tube"
+      },
+      {
+        "item": "create:whisk",
+        "after": "create:propeller"
+      },
+      {
+        "item": "create:brass_hand",
+        "after": "create:whisk"
+      },
+      {
+        "item": "create:precision_mechanism",
+        "after": "create:brass_hand"
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "after": "minecraft:dragon_breath"
+      },
+      {
+        "item": "create:experience_nugget",
+        "after": "minecraft:experience_bottle"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:functional_blocks"
+    ],
+    "remove_items": [
+      "minecraft:enchanting_table"
+    ],
+    "add_items": [
+      {
+        "item": "create:millstone",
+        "after": "commodities:grinder"
+      },
+      {
+        "item": "create:mechanical_mixer",
+        "after": "create:millstone"
+      },
+      {
+        "item": "create:mechanical_press",
+        "after": "create:mechanical_mixer"
+      },
+      {
+        "item": "create:mechanical_saw",
+        "after": "create:mechanical_press"
+      },
+      {
+        "item": "modestmagic:altar",
+        "after": "minecraft:jukebox"
+      },
+      {
+        "item": "modestmagic:pedestal",
+        "after": "modestmagic:altar"
+      },
+      {
+        "item": "create:basin",
+        "after": "minecraft:cauldron"
+      },
+      {
+        "item": "create:peculiar_bell",
+        "after": "chimes:glass_bells"
+      },
+      {
+        "item": "create:haunted_bell",
+        "after": "create:peculiar_bell"
+      },
+      {
+        "item": "create:desk_bell",
+        "after": "minecraft:bell"
+      },
+      {
+        "item": "create:flywheel",
+        "after": "minecraft:suspicious_gravel"
+      },
+      {
+        "item": "minecraft:glow_item_frame",
+        "after": "minecraft:item_frame"
+      },
+      {
+        "item": "create:depot",
+        "after": "minecraft:glow_item_frame"
+      },
+      {
+        "item": "immersive_paintings:painting",
+        "after": {
+          "item": "minecraft:painting",
+          "components": {
+            "minecraft:painting/variant": "minecraft:unpacked"
+          }
+        }
+      },
+      {
+        "item": "immersive_paintings:glow_painting",
+        "after": "immersive_paintings:painting"
+      },
+      {
+        "item": "immersive_paintings:graffiti",
+        "after": "immersive_paintings:glow_painting"
+      },
+      {
+        "item": "immersive_paintings:glow_graffiti",
+        "after": "immersive_paintings:graffiti"
+      },
+      {
+        "item": "create:white_toolbox",
+        "after": "minecraft:pink_shulker_box"
+      },
+      {
+        "item": "create:light_gray_toolbox",
+        "after": "create:white_toolbox"
+      },
+      {
+        "item": "create:gray_toolbox",
+        "after": "create:light_gray_toolbox"
+      },
+      {
+        "item": "create:black_toolbox",
+        "after": "create:gray_toolbox"
+      },
+      {
+        "item": "create:brown_toolbox",
+        "after": "create:black_toolbox"
+      },
+      {
+        "item": "create:red_toolbox",
+        "after": "create:brown_toolbox"
+      },
+      {
+        "item": "create:orange_toolbox",
+        "after": "create:red_toolbox"
+      },
+      {
+        "item": "create:yellow_toolbox",
+        "after": "create:orange_toolbox"
+      },
+      {
+        "item": "create:lime_toolbox",
+        "after": "create:yellow_toolbox"
+      },
+      {
+        "item": "create:green_toolbox",
+        "after": "create:lime_toolbox"
+      },
+      {
+        "item": "create:cyan_toolbox",
+        "after": "create:green_toolbox"
+      },
+      {
+        "item": "create:light_blue_toolbox",
+        "after": "create:cyan_toolbox"
+      },
+      {
+        "item": "create:blue_toolbox",
+        "after": "create:light_blue_toolbox"
+      },
+      {
+        "item": "create:purple_toolbox",
+        "after": "create:blue_toolbox"
+      },
+      {
+        "item": "create:magenta_toolbox",
+        "after": "create:purple_toolbox"
+      },
+      {
+        "item": "create:pink_toolbox",
+        "after": "create:magenta_toolbox"
+      }
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:tools_and_utilities"
+    ],
+    "remove_items": [
+      "origins:orb_of_origin",
+      "horseman:copper_horn"
+    ],
+    "add_items": [
+      {
+        "item": "create:chocolate_bucket",
+        "after": "minecraft:milk_bucket"
+      },
+      {
+        "item": "create:honey_bucket",
+        "after": "create:chocolate_bucket"
+      },
+      {
+        "item": "create:wrench",
+        "after": "create:honey_bucket"
+      },
+      {
+        "item": "create:goggles",
+        "after": "minecraft:bone_meal"
+      },
+      {
+        "item": "create:wand_of_symmetry",
+        "after": "enderscape:magnia_attractor"
+      }
+    ],
+    "order": []
+  }
+]

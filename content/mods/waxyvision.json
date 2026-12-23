@@ -1,0 +1,23 @@
+{
+  "name": "WaxyVision",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "eaeywyTd",
+      "slug": "waxyvision",
+      "versionId": "W9KCnbgw",
+      "versionNumber": "1.1.1+mc26.2",
+      "filename": "waxyvision-1.1.1+mc26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/eaeywyTd/versions/W9KCnbgw/waxyvision-1.1.1%2Bmc26.2.jar",
+      "sha1": "8eaf283a6c88e64624a1797313cefe48efbe581c",
+      "sha512": "ae85767f22766d9a1effa4c58b447edf95d7230eb9f868afc1f83e074671f921e657343904321f786a9ddde51fffdd57ab540bd9454e11dc59d86c3e94bf3d9b",
+      "fileSize": 376541
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

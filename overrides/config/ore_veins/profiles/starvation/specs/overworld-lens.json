@@ -1,0 +1,62 @@
+{
+    "id": "overworld-lens",
+    "dimensionId": "minecraft:overworld",
+    "spawnChance": 1.0,
+    "placementHeight": {
+        "type": "Uniform",
+        "min": -48,
+        "max": 144
+    },
+    "shapeBuilder": {
+        "type": "Sphere",
+        "baseRadius": {
+            "type": "VolumeBalanced",
+            "min": 6.0,
+            "max": 90.0
+        },
+        "verticalScale": {
+            "type": "Uniform",
+            "min": 0.2,
+            "max": 0.6
+        }
+    },
+    "composition": [
+        {
+            "chance": "primaryChance",
+            "mapping": {
+                "minecraft:stone": "primaryOre",
+                "minecraft:tuff": "primaryOre",
+                "minecraft:gravel": "primaryOre",
+                "minecraft:deepslate": "secondaryOre"
+            }
+        },
+        {
+            "chance": "tuffChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:tuff",
+                "minecraft:tuff": "minecraft:tuff",
+                "minecraft:gravel": "minecraft:tuff",
+                "minecraft:deepslate": "minecraft:basalt"
+            }
+        },
+        {
+            "chance": "gravelChance",
+            "mapping": {
+                "minecraft:stone": "minecraft:granite",
+                "minecraft:tuff": "minecraft:granite",
+                "minecraft:gravel": "minecraft:granite",
+                "minecraft:deepslate": "minecraft:basalt"
+            }
+        },
+        {
+            "chance": "emptyChance",
+            "mapping": {}
+        }
+    ],
+    "variables": {
+        "primaryChance": "25",
+        "tuffChance": "15",
+        "gravelChance": "50",
+        "emptyChance": "10"
+    }
+}

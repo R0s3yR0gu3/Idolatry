@@ -1,0 +1,47 @@
+[
+    {
+        "spec": "overworld-clouds",
+        "spawnChance": 0.15,
+        "variables": {
+            "primaryOre": "create:scoria",
+            "secondaryOre": "create:scoria",
+            "primaryChance": "100"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "create:crimsite"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "create:asurine"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "create:veridium"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "create:limestone"
+        }
+    },
+    {
+        "spec": "overworld-clouds",
+        "spawnChance": 0.2,
+        "variables": {
+            "primaryOre": "create:zinc_ore",
+            "secondaryOre": "create:deepslate_zinc_ore"
+        }
+    }
+]

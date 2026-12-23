@@ -1,0 +1,30 @@
+[
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "blockus:bluestone"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "blockus:limestone"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "blockus:marble"
+        }
+    },
+    {
+        "spec": "overworld-disk",
+        "spawnChance": 0.05,
+        "variables": {
+            "primaryOre": "blockus:viridite"
+        }
+    }
+]

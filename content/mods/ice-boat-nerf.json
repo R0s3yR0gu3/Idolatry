@@ -1,0 +1,23 @@
+{
+  "name": "Ice Boat Nerf",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Udjno5eL",
+      "slug": "ice-boat-nerf",
+      "versionId": "zB6rx4O7",
+      "versionNumber": "1.3.2+MC26.1-26.3.x",
+      "filename": "ice_boat_nerf-1.3.2+MC26.1-26.3.x.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Udjno5eL/versions/zB6rx4O7/ice_boat_nerf-1.3.2%2BMC26.1-26.3.x.jar",
+      "sha1": "24c23bcc730b9e0c5feb3ef1abba101c896dcc53",
+      "sha512": "4ec54fda44e1230e8fcfb1cd72b2f8b658814eca2c61e0168f086cd6ac9d7935b52e99395f4877e91c5584fd10d7632f3f17a187ca56a64483dc664eee3161f5",
+      "fileSize": 117998
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

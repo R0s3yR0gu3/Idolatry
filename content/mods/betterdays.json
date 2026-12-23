@@ -1,0 +1,23 @@
+{
+  "name": "Better Days",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "tPLE214j",
+      "slug": "betterdays",
+      "versionId": "fOWyja8s",
+      "versionNumber": "26.2-4.1.1.7-FABRIC",
+      "filename": "betterdays-26.2-fabric-4.1.1.7-FABRIC.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/tPLE214j/versions/fOWyja8s/betterdays-26.2-fabric-4.1.1.7-FABRIC.jar",
+      "sha1": "fdf740bc0ef922da8d62b97b6e3f7de92d73e08a",
+      "sha512": "d92d97662952715925ea2eb3f9876307570ad7d423f122661ac9cf173e33eb2b98ab0f548743417cd90cca57a844058e8fc0f42672a135a27aa94fd7814e358e",
+      "fileSize": 971527
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

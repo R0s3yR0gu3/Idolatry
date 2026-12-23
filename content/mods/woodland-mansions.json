@@ -1,0 +1,23 @@
+{
+  "name": "Woodland Mansions",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "z4NIOLjI",
+      "slug": "woodland-mansions",
+      "versionId": "dwJ3ldWv",
+      "versionNumber": "1.5",
+      "filename": "woodland-mansions-v1.5-mc26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/z4NIOLjI/versions/dwJ3ldWv/woodland-mansions-v1.5-mc26.3.jar",
+      "sha1": "e0dd252f21da44aa601b1c00b8e7ffe2cf3ea0d4",
+      "sha512": "9cc3162279f787fed31d1e19e0b9eafb1f7d53c4da76566c7335936e7a6d4663f28c2998884df8f7169e03640d77ed66a04b78a7fcf91857c3adbef8abce0bc8",
+      "fileSize": 827705
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

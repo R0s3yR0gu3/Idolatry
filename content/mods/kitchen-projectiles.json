@@ -1,0 +1,23 @@
+{
+  "name": "Kitchen Projectiles",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "BYmvNgRP",
+      "slug": "kitchen-projectiles",
+      "versionId": "a0VYtHbZ",
+      "versionNumber": "1.1.1+mc26.2",
+      "filename": "kitchenprojectiles-1.1.1+mc26.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/BYmvNgRP/versions/a0VYtHbZ/kitchenprojectiles-1.1.1%2Bmc26.2.jar",
+      "sha1": "d00cfcf46d683e454d0b215ce214dfab2873c669",
+      "sha512": "95d098eb9b148ce670629a77a655fff412a1fade3e7395eb0701e6f23405301c5e091c00a74f232a53167ee25ace7b3f4776ac219381bb9296eff9ac48cc823d",
+      "fileSize": 67873
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

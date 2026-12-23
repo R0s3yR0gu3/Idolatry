@@ -1,0 +1,23 @@
+{
+  "name": "Advancement Plaques",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9NM0dXub",
+      "slug": "advancement-plaques",
+      "versionId": "EULg1tpY",
+      "versionNumber": "1.7.2",
+      "filename": "AdvancementPlaques-26.2-fabric-1.7.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9NM0dXub/versions/EULg1tpY/AdvancementPlaques-26.2-fabric-1.7.2.jar",
+      "sha1": "51758e49e239ae95c504e9705033f664d7eeff3c",
+      "sha512": "b95b524d6d1e71f6d4ae073406855a3a3afd2f2acdaa7cec80647f5f6373463305747dae74c700183d38a28096e2c1f728f3931880130964817335f1a05cf8ac",
+      "fileSize": 196078
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}
